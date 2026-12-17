@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How does a microphone work?",
+  "a": "A diaphragm moves with the pressure changes of sound, and the mic turns that movement into a matching electrical signal, using a coil and magnet, a ribbon, a charged capacitor, a crystal or carbon.",
+  "section": "basics"
+ },
+ {
+  "q": "What is the difference between a dynamic and a condenser mic?",
+  "a": "A dynamic uses a coil moving in a magnetic field and needs no power; a condenser uses a diaphragm and charged backplate as a capacitor and needs phantom power or a battery. Condensers generally offer higher sensitivity and a smoother wide-range response, dynamics ruggedness and high-SPL handling.",
+  "section": "basics"
+ },
+ {
+  "q": "What is phantom power?",
+  "a": "A DC supply of 48 volts, plus or minus 4 volts, sent down pins 2 and 3 of an XLR cable to power condenser mics, standardized in IEC 61938. Balanced dynamic mics ignore it, but Shure warns it can harm ribbon mics.",
+  "section": "basics"
+ },
+ {
+  "q": "What is proximity effect?",
+  "a": "The bass boost a directional mic gives a source as it gets closer, noticeable within about a foot. Omnidirectional mics do not have it.",
+  "section": "basics"
+ },
+ {
+  "q": "Who invented the microphone?",
+  "a": "Several people: Bell's 1876 telephone transmitter, Emile Berliner's loose-contact transmitter of 1877, and the carbon microphones of Thomas Edison and David Edward Hughes in 1878. Hughes never patented his.",
+  "section": "history"
+ },
+ {
+  "q": "Who coined the word microphone?",
+  "a": "Lemelson-MIT says Sir Charles Wheatstone first used it in 1827 and Hughes revived it in 1878; Shure's archive credits Hughes with coining it.",
+  "section": "history"
+ },
+ {
+  "q": "When was the condenser microphone invented?",
+  "a": "E.C. Wente of Bell Labs patented it in 1916; DPA dates the invention to 1914. Neumann's CMV 3 of 1928 was the first mass-produced condenser mic, by Neumann's account.",
+  "section": "history"
+ },
+ {
+  "q": "What kind of microphone is in a phone?",
+  "a": "Usually a MEMS microphone: a silicon capacitor sensor with an on-chip bias supply. Knowles says it shipped its first SiSonic MEMS mic in 2003 and had shipped more than 10 billion by 2017. Electret condensers, invented at Bell Labs in 1962, came first in telephones and hearing aids.",
+  "section": "basics"
+ }
+]

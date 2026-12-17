@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1933-03-12",
+  "label": "First Fireside Chat",
+  "detail": "The first of Franklin D. Roosevelt's about 30 radio chats, on the banking crisis, went out over NBC microphones.",
+  "source_url": "https://si.edu/es/object/nbc-fireside-chat-microphone:nmah_687509",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1944",
+  "label": "BBC's Marconi AXBT ribbon",
+  "detail": "The fourth generation of the BBC's Type A ribbon, made 1944-1959, built because the RCA ribbon was too expensive.",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8430787",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1967",
+  "label": "Negishi's Music Box",
+  "detail": "Shigeichi Negishi built an 8-track sing-along machine with a mic mixer in Tokyo; it later sold as the Sparko Box.",
+  "source_url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1969",
+  "label": "Sony ECM-50 lavalier",
+  "detail": "The peanut-sized electret lavalier that virtually ended the era of big TV mics (one museum dates it around 1975).",
+  "source_url": "https://thebroadcastbridge.com/content/entry/10160/lavalier-microphones-keep-getting-smaller-and-better",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1971",
+  "label": "Inoue's 8JUKE",
+  "detail": "Daisuke Inoue's machine, rented to bars, held 10 cassettes with 40 songs and charged 100 yen a song.",
+  "source_url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/201806/201806_12_en.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1973",
+  "label": "Shure SM7",
+  "detail": "The broadcast and studio dynamic debuted at $257; the SM7B followed in 2001.",
+  "source_url": "https://www.shure.com/en-EU/insights/50-years-in-the-making-the-rise-of-the-mighty-sm7b",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1975",
+  "label": "Sennheiser MKH 416",
+  "detail": "Sennheiser's first phantom-powered shotgun, later a film location sound staple.",
+  "source_url": "https://www.sennheiser.com/en-dk/stories/the-pulse/the-pulse-stories/50-years-of-the-sennheiser-mkh-416-the-legendary-mic-celebrates-its-golden-anniversary",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1991-04",
+  "label": "First noraebang",
+  "detail": "A Busan arcade put karaoke machines, converted from a Japanese model, in three small rooms at 300 won a song.",
+  "source_url": "https://www.koreajoongangdaily.com/lifestyle/sing-sing-a-song-noraebang-turns-20/10858216",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2005-06-28",
+  "label": "Podcasts in iTunes",
+  "detail": "iTunes 4.9 added a podcast directory with over 3,000 free programs.",
+  "source_url": "https://www.apple.com/newsroom/2005/06/28Apple-Takes-Podcasting-Mainstream/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2010-08",
+  "label": "EBU R 128",
+  "detail": "The EBU's loudness recommendation set broadcast audio at -23 LUFS.",
+  "source_url": "https://tech.ebu.ch/loudness",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-09-27",
+  "label": "Shure SM7dB",
+  "detail": "An SM7B with a built-in +18 or +28 dB preamp, at $499.",
+  "source_url": "https://www.mixonline.com/technology/news-products/shure-launches-sm7db-mic-with-integrated-preamp",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-06",
+  "label": "Karaoke becomes an IEEE Milestone",
+  "detail": "The IEEE dedicated a Milestone to Negishi's karaoke machine in Tokyo.",
+  "source_url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone",
+  "era": "2000-now"
+ }
+]

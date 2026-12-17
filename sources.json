@@ -1,0 +1,1424 @@
+[
+ {
+  "n": 1,
+  "key": "his-shure-basics",
+  "title": "Shure: Mic Basics - Transducers, Polar Patterns and Frequency Response",
+  "url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "n": 2,
+  "key": "his-aps-electret",
+  "title": "APS News: Physics History, May 1962 - The Electret Microphone",
+  "url": "https://aps.org/apsnews/2023/04/electret-microphone"
+ },
+ {
+  "n": 3,
+  "key": "his-knowles-guide",
+  "title": "Knowles: SiSonic Design Guide (Application Note AN24)",
+  "url": "https://www.knowles.com/docs/default-source/default-document-library/sisonic-design-guide.pdf?sfvrsn=6"
+ },
+ {
+  "n": 4,
+  "key": "his-sfu",
+  "title": "Simon Fraser University Sonic Studio: Microphone",
+  "url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook/Microphone.html"
+ },
+ {
+  "n": 5,
+  "key": "his-shure-carbon",
+  "title": "Shure: The History of Carbon Microphones and Artifacts from the Shure Archives",
+  "url": "https://www.shure.com/en-EU/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "n": 6,
+  "key": "his-lemelson-hughes",
+  "title": "Lemelson-MIT: David Hughes",
+  "url": "https://lemelson.mit.edu/resources/david-hughes"
+ },
+ {
+  "n": 7,
+  "key": "his-shure-crystal",
+  "title": "Shure: The History of Crystal Microphones and Artifacts from the Shure Archives",
+  "url": "https://shure.com/en-us/insights/the-history-of-crystal-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "n": 8,
+  "key": "his-shure-sm58",
+  "title": "Shure: 10 Things You Might Not Know About the SM58",
+  "url": "https://www.shure.com/en-US/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "n": 9,
+  "key": "his-dpa-wente",
+  "title": "DPA Microphones: Wente microphone",
+  "url": "https://www.dpamicrophones.com/dictionary/w/wente-microphone"
+ },
+ {
+  "n": 10,
+  "key": "his-dpa-phantom",
+  "title": "DPA Microphones: Know the Basics About Phantom Power",
+  "url": "https://dpamicrophones.com/mic-university/know-the-basics-about-phantom-power"
+ },
+ {
+  "n": 11,
+  "key": "his-schoeps-phantom",
+  "title": "Schoeps: Phantom Power P48/P12",
+  "url": "https://schoeps.de/en/knowledge/knowledge-base/technical-basics/phantom-power-p48p12.html"
+ },
+ {
+  "n": 12,
+  "key": "his-neumann-diaphragm",
+  "title": "Neumann: What Is the Difference Between Large and Small Diaphragm Microphones?",
+  "url": "https://www.neumann.com/en-de/knowledge-base/neumann-im-homestudio/homestudio-academy/difference-between-large-and-small-diaphragm-microphones"
+ },
+ {
+  "n": 13,
+  "key": "his-mix-rca44",
+  "title": "Mix: 1931 Harry F. Olson and Les Anderson, RCA Model 44 Ribbon Microphone",
+  "url": "https://www.mixonline.com/technology/1931-harry-f-olson-and-les-anderson-rca-model-44-ribbon-microphone-383622"
+ },
+ {
+  "n": 14,
+  "key": "his-lemelson-electret",
+  "title": "Lemelson-MIT: Gerhard Sessler and James West",
+  "url": "https://lemelson.mit.edu/resources/gerhard-sessler-and-james-west"
+ },
+ {
+  "n": 15,
+  "key": "his-at-mems",
+  "title": "Acoustics Today (Acoustical Society of America): April 2009 issue, page 11",
+  "url": "https://acousticstoday.org/issues/2009AT/Apr2009/files/basic-html/page11.html"
+ },
+ {
+  "n": 16,
+  "key": "his-shure-condenser",
+  "title": "Shure: The History of Condenser Microphones and Artifacts from the Shure Archives",
+  "url": "https://www.shure.com/en-US/insights/the-history-of-condenser-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "n": 17,
+  "key": "his-shure-patterns",
+  "title": "Shure: Microphone Directionality and Polar Pattern Basics",
+  "url": "https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics?sfid=htst"
+ },
+ {
+  "n": 18,
+  "key": "his-shure-shotgun",
+  "title": "Shure: Choosing a Shotgun Microphone - The Long and Short of It",
+  "url": "https://www.shure.com/en-ASIA/insights/choosing-a-shotgun-microphone-the-long-and-short-of-it"
+ },
+ {
+  "n": 19,
+  "key": "his-hyper-pzm",
+  "title": "HyperPhysics (Georgia State University): Pressure Zone Microphone",
+  "url": "https://hyperphysics.gsu.edu/hbase/audio/pzm.html"
+ },
+ {
+  "n": 20,
+  "key": "his-patent-pzm",
+  "title": "Google Patents: US4361736A - Pressure recording process and device",
+  "url": "https://patents.google.com/patent/US4361736"
+ },
+ {
+  "n": 21,
+  "key": "his-bagend",
+  "title": "Bag End: Edward M. Long",
+  "url": "https://bagend.com/the-company/e-m-long/"
+ },
+ {
+  "n": 22,
+  "key": "his-shure-lav",
+  "title": "Shure: How to Choose the Best Lavalier Microphone",
+  "url": "https://www.shure.com/en-US/insights/how-to-choose-the-best-lavalier-microphone"
+ },
+ {
+  "n": 23,
+  "key": "his-dpa-noise",
+  "title": "DPA Microphones: The Basics About Noise in Mics",
+  "url": "https://www.dpamicrophones.com/mic-university/the-basics-about-noise-in-mics"
+ },
+ {
+  "n": 24,
+  "key": "his-neumann-noise",
+  "title": "Neumann: What Is Self-Noise (or Equivalent Noise Level)?",
+  "url": "https://www.neumann.com/en-us/knowledge-base/neumann-im-homestudio/homestudio-academy/what-is-self-noise-or-equivalent-noise-level"
+ },
+ {
+  "n": 25,
+  "key": "his-uga",
+  "title": "University of Georgia Special Collections Libraries: Early History of the Microphone",
+  "url": "https://digilab.libs.uga.edu/scl/exhibits/show/steel_vintage_mics/mic_early_history"
+ },
+ {
+  "n": 26,
+  "key": "his-shure-dynamic",
+  "title": "Shure: The History of Moving-Coil Dynamic Microphones from the Shure Archives",
+  "url": "https://www.shure.com/es-MX/articulos/the-history-of-moving-coil-dynamic-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "n": 27,
+  "key": "his-neumann-products",
+  "title": "Neumann: Product History",
+  "url": "https://www.neumann.com/en-de/history-products"
+ },
+ {
+  "n": 28,
+  "key": "his-loc-berliner",
+  "title": "Library of Congress Information Bulletin: Father of the Gramophone - Emile Berliner and the Birth of Recording (Audrey Fischer, June 2011)",
+  "url": "https://loc.gov/loc/lcib/1106/berliner.html"
+ },
+ {
+  "n": 29,
+  "key": "his-fi-berliner",
+  "title": "The Franklin Institute: Case Files: Emile Berliner",
+  "url": "https://fi.edu/en/news/case-files-emile-berliner"
+ },
+ {
+  "n": 30,
+  "key": "his-sm-edison",
+  "title": "Science Museum Group: Edison carbon button transmitter No. 32, 1878",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co33741/edison-carbon-button-transmitter-no-32-1878-telephone-component"
+ },
+ {
+  "n": 31,
+  "key": "his-sm-hughes",
+  "title": "Science Museum Group: Experimental carbon block microphone, 1878-1890",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co33060/experimental-carbon-block-microphone-1878-1890-microphone"
+ },
+ {
+  "n": 32,
+  "key": "his-ethw-wente",
+  "title": "Engineering and Technology History Wiki (IEEE History Center): Edward C. Wente",
+  "url": "https://ethw.org/Edward_C._Wente"
+ },
+ {
+  "n": 33,
+  "key": "his-loc-jukebox",
+  "title": "Library of Congress: About the National Jukebox",
+  "url": "https://www.loc.gov/jukebox/about"
+ },
+ {
+  "n": 34,
+  "key": "his-shure-history",
+  "title": "Shure: 100 Years of Extraordinary Sound",
+  "url": "https://shure.com/en-us/about-us/history"
+ },
+ {
+  "n": 35,
+  "key": "his-nas-olson",
+  "title": "National Academy of Sciences: Harry Ferdinand Olson, A Biographical Memoir",
+  "url": "https://www.nasonline.org/wp-content/uploads/2024/06/olson-harry.pdf"
+ },
+ {
+  "n": 36,
+  "key": "his-patent-olson",
+  "title": "Google Patents: US1892645A - Sound pick-up device",
+  "url": "https://patents.google.com/patent/US1892645"
+ },
+ {
+  "n": 37,
+  "key": "his-neumann-cmv3",
+  "title": "Neumann: CMV 3",
+  "url": "https://www.neumann.com/en-de/products/historical/cmv-3"
+ },
+ {
+  "n": 38,
+  "key": "his-neumann-about",
+  "title": "Neumann: The Neumann Company",
+  "url": "https://www.neumann.com/en-us/about-us"
+ },
+ {
+  "n": 39,
+  "key": "his-neumann-u47",
+  "title": "Neumann: U 47",
+  "url": "https://www.neumann.com/en-de/products/historical/u-47"
+ },
+ {
+  "n": 40,
+  "key": "his-harman-akg",
+  "title": "Harman Professional: AKG 75th Anniversary Retrospective - C Series Microphones",
+  "url": "https://pro.harman.com/insights/?p=11075"
+ },
+ {
+  "n": 41,
+  "key": "his-sennheiser",
+  "title": "Sennheiser: Our History",
+  "url": "https://www.sennheiser.com/en-ie/about-us/our-history"
+ },
+ {
+  "n": 42,
+  "key": "his-ev",
+  "title": "Electro-Voice: Our History",
+  "url": "https://www.electrovoice.com/our-history"
+ },
+ {
+  "n": 43,
+  "key": "his-neumann-u67",
+  "title": "Neumann: U 67 (1960) - Switchable Condenser Microphone",
+  "url": "https://www.neumann.com/en-us/products/historical/u-67-1960"
+ },
+ {
+  "n": 44,
+  "key": "stu-sossinatra",
+  "title": "Sound On Sound: Classic Tracks: Frank Sinatra 'I've Got You Under My Skin'",
+  "url": "https://www.soundonsound.com/techniques/classic-tracks-frank-sinatra-got-you-under-my-skin"
+ },
+ {
+  "n": 45,
+  "key": "stu-harman",
+  "title": "HARMAN Professional: AKG 75th Anniversary Retrospective: C Series Microphones",
+  "url": "https://pro.harman.com/insights/akg/akg-75th-anniversary-retrospective-c-series-microphones-the-evolution-of-a-studio-icon/"
+ },
+ {
+  "n": 46,
+  "key": "stu-sosd12",
+  "title": "Sound On Sound: AKG D12VR",
+  "url": "https://www.soundonsound.com/reviews/akg-d12vr"
+ },
+ {
+  "n": 47,
+  "key": "stu-psw251",
+  "title": "ProSoundWeb: Telefunken Celebrates 50th Anniversary of the ELA M 251",
+  "url": "https://www.prosoundweb.com/telefuken-celebrates-50th-anniversary-of-the-ela-m-251/"
+ },
+ {
+  "n": 48,
+  "key": "stu-sosbeatles",
+  "title": "Sound On Sound: Classic Tracks: The Beatles 'While My Guitar Gently Weeps'",
+  "url": "https://www.soundonsound.com/techniques/classic-tracks-beatles-while-my-guitar-gently-weeps"
+ },
+ {
+  "n": 49,
+  "key": "stu-shure57",
+  "title": "Shure: The Swiss Army Knife of Microphones: The SM57",
+  "url": "https://www.shure.com/en-us/insights/the-swiss-army-knife-of-microphones-the-sm57"
+ },
+ {
+  "n": 50,
+  "key": "stu-sosfuture",
+  "title": "Sound On Sound: Inside Track: Future 'Draco'",
+  "url": "https://www.soundonsound.com/techniques/inside-track-future-draco"
+ },
+ {
+  "n": 51,
+  "key": "stu-sm7",
+  "title": "Shure: The Shure SM7B aka the SM57 on Steroids: The History and the Facts",
+  "url": "https://www.shure.com/en-US/performance-production/louder/the-shure-sm7b-aka-the-sm57-on-steroids-the-history-and-the-facts"
+ },
+ {
+  "n": 52,
+  "key": "stu-neu47",
+  "title": "Neumann: U 47 - Switchable Condenser Microphone",
+  "url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "n": 53,
+  "key": "stu-mixc12",
+  "title": "Mix: 1953 AKG C12 Multipattern Tube Microphone",
+  "url": "https://www.mixonline.com/technology/1953-akg-c12-multipattern-tube-microphone-383591"
+ },
+ {
+  "n": 54,
+  "key": "stu-mixu87",
+  "title": "Mix: 1967 Neumann U87",
+  "url": "https://www.mixonline.com/technology/1967-neumann-u87-383659"
+ },
+ {
+  "n": 55,
+  "key": "stu-rw67",
+  "title": "Radio World: Neumann Reissues U 67",
+  "url": "https://www.radioworld.com/tech-and-gear/neumann-reissues-u-67"
+ },
+ {
+  "n": 56,
+  "key": "stu-shureplace",
+  "title": "Shure: Microphone Choice and Placement Secrets for Recording",
+  "url": "https://www.shure.com/en-US/insights/microphone-choice-and-placement-secrets-for-recording"
+ },
+ {
+  "n": 57,
+  "key": "stu-mix57",
+  "title": "Mix: 1965 Shure SM57 Dynamic Microphone",
+  "url": "https://www.mixonline.com/technology/1965-shure-sm57-dynamic-microphone-383596"
+ },
+ {
+  "n": 58,
+  "key": "stux-livedesign",
+  "title": "Live Design: The Electro-Voice RE20 Turns 50",
+  "url": "https://www.livedesignonline.com/gear/electro-voice-re20-iconic-microphone-turns-50"
+ },
+ {
+  "n": 59,
+  "key": "stu-re20",
+  "title": "ProSoundWeb: Electro-Voice Kicks Off 50th Anniversary Celebrations for the RE20 at NAB 2019",
+  "url": "https://www.prosoundweb.com/electro-voice-kicks-off-50th-anniversary-celebrations-for-the-re20-at-nab-2019/"
+ },
+ {
+  "n": 60,
+  "key": "stu-shureguide",
+  "title": "Shure: Microphone Techniques for Live Sound Reinforcement (2007)",
+  "url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "n": 61,
+  "key": "stu-spark",
+  "title": "SPARK Museum of Electrical Invention: Now Hear This",
+  "url": "https://www.sparkmuseum.org/now-hear-this/"
+ },
+ {
+  "n": 62,
+  "key": "stu-royer",
+  "title": "Royer Labs: About",
+  "url": "https://royerlabs.com/about/"
+ },
+ {
+  "n": 63,
+  "key": "stu-reverb",
+  "title": "Reverb: The Most Expensive Mics Ever Sold on Reverb | From the Archives",
+  "url": "https://reverb.com/news/from-the-archives-vintage-mics"
+ },
+ {
+  "n": 64,
+  "key": "stu-mixwa47",
+  "title": "Mix: Review: Warm Audio WA-47 Tube Condenser Microphone",
+  "url": "https://www.mixonline.com/technology/review-warm-audio-wa-47-tube-condenser-microphone"
+ },
+ {
+  "n": 65,
+  "key": "stu-uasphere",
+  "title": "Universal Audio: Universal Audio Announces Asset Purchase Agreement with Townsend Labs Inc.",
+  "url": "https://www.uaudio.com/blogs/press/universal-audio-announces-asset-purchase-agreement-with-townsend-labs-inc"
+ },
+ {
+  "n": 66,
+  "key": "stu-sossphere",
+  "title": "Sound On Sound: Universal Audio Sphere DLX & Sphere LX",
+  "url": "https://www.soundonsound.com/reviews/universal-audio-sphere-dlx-sphere-lx"
+ },
+ {
+  "n": 67,
+  "key": "stux-sosvms",
+  "title": "Sound On Sound: Slate Digital Virtual Microphone System",
+  "url": "https://www.soundonsound.com/reviews/slate-digital-virtual-microphone-system"
+ },
+ {
+  "n": 68,
+  "key": "stu-ucsb",
+  "title": "Discography of American Historical Recordings: Columbia Repertoire History: Popular Recordings, 1925-1934",
+  "url": "https://adpprod2.library.ucsb.edu/index.php/resources/detail/120"
+ },
+ {
+  "n": 69,
+  "key": "stu-case",
+  "title": "Physics Today: The vocal microphone: Technology and practice",
+  "url": "https://physicstoday.aip.org/quick-study/the-vocal-microphone-technology-and-practice"
+ },
+ {
+  "n": 70,
+  "key": "stu-otm",
+  "title": "WNYC On the Media: Thanks For Everything, Bing",
+  "url": "https://www.wnycstudios.org/story/299003-thanks-everything-bing/"
+ },
+ {
+  "n": 71,
+  "key": "stu-jstor",
+  "title": "JSTOR Daily: The Gender Politics of the First Boy Bands",
+  "url": "https://daily.jstor.org/the-gender-politics-of-the-first-boy-bands"
+ },
+ {
+  "n": 72,
+  "key": "stu-pbs",
+  "title": "PBS American Masters: Michael Feinstein interview",
+  "url": "https://www.pbs.org/wnet/americanmasters/archive/interview/michael-feinstein"
+ },
+ {
+  "n": 73,
+  "key": "stu-npr02",
+  "title": "NPR: Bing Crosby's Legacy",
+  "url": "https://www.npr.org/2002/10/14/1151660/bing-crosbys-legacy"
+ },
+ {
+  "n": 74,
+  "key": "stu-mixbillie",
+  "title": "Mix: Finneas on Producing Billie Eilish's Number One Album in His Bedroom",
+  "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+ },
+ {
+  "n": 75,
+  "key": "stu-athist",
+  "title": "Audio-Technica: Our Story",
+  "url": "https://audio-technica.com/en-gb/our-story"
+ },
+ {
+  "n": 76,
+  "key": "stu-sonic",
+  "title": "Sonicstate: NAMM: Cardioid Condenser Mic For Home Studios",
+  "url": "https://www.sonicstate.com/news/2005/01/20/namm-cardoid-condenser-mic-for-home-studios/"
+ },
+ {
+  "n": 77,
+  "key": "stu-sospop",
+  "title": "Sound On Sound: Pop Shields: Why You Need Them",
+  "url": "https://www.soundonsound.com/sound-advice/pop-shields-why-you-need-them"
+ },
+ {
+  "n": 78,
+  "key": "stu-neupop",
+  "title": "Neumann: How to Protect Your Microphone Against Pops",
+  "url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/how-to-protect-your-microphone-against-pops"
+ },
+ {
+  "n": 79,
+  "key": "stu-grammy",
+  "title": "Recording Academy: Dr. Andy Hildebrand Honored With Recording Academy Special Merit Award",
+  "url": "https://www.grammy.com/news/dr-andy-hildebrand-honored-recording-academy-special-merit-award"
+ },
+ {
+  "n": 80,
+  "key": "stu-nprtune",
+  "title": "NPR: 25 years ago, Cher released a song that would change the sound of pop music",
+  "url": "https://www.npr.org/2023/10/19/1207028349/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music"
+ },
+ {
+  "n": 81,
+  "key": "stu-berklee",
+  "title": "Berklee: A Sonic History of Auto-Tune According to T-Pain",
+  "url": "https://www.berklee.edu/news/sonic-history-auto-tune-according-t-pain"
+ },
+ {
+  "n": 82,
+  "key": "stu-rbmafirkins",
+  "title": "Red Bull Music Academy Daily: Seth Firkins on Being Future's Vocal Producer and the Power of Auto-Tune",
+  "url": "https://daily.redbullmusicacademy.com/2017/08/seth-firkins-interview"
+ },
+ {
+  "n": 83,
+  "key": "stu-xxl",
+  "title": "XXL: Here Are the Many Times Lil Wayne's Recording Process Was Captured on Video",
+  "url": "https://www.xxlmag.com/lil-wayne-recording-process/"
+ },
+ {
+  "n": 84,
+  "key": "stu-bmi",
+  "title": "BMI: Punch-In Primer",
+  "url": "https://www.bmi.com/news/entry/punch-in-primer"
+ },
+ {
+  "n": 85,
+  "key": "stu-rbmavocals",
+  "title": "Red Bull Music Academy Daily: Modern Approaches, Hip-Hop: Vocals",
+  "url": "https://daily.redbullmusicacademy.com/2017/12/modern-approaches-hip-hop-vocals"
+ },
+ {
+  "n": 86,
+  "key": "stu-mixhome",
+  "title": "Mix: Recording Hip-Hop Production at Home During the Pandemic",
+  "url": "https://www.mixonline.com/recording/recording-hip-hop-production-home-pandemic-covid-19-roddy-ricch-ynb-cordae-young-thug"
+ },
+ {
+  "n": 87,
+  "key": "stg-sm58ten",
+  "title": "Shure: 10 Things You Might Not Know About the SM58",
+  "url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "n": 88,
+  "key": "stg-unidyne",
+  "title": "Shure: The Unidyne III and Ernie Seeler",
+  "url": "https://www.shure.com/en-ASIA/insights/the-unidyne-iii-and-ernie-seeler"
+ },
+ {
+  "n": 89,
+  "key": "stg-sm58at60",
+  "title": "Shure: After 60 Years, The Shure SM58 Remains the Sound of Live Music",
+  "url": "https://www.shure.com/en-in/newsroom/the-shure-sm58-remains-the-sound-of-live-music"
+ },
+ {
+  "n": 90,
+  "key": "stg-feedback",
+  "title": "Shure: How to Control Feedback in a Sound System",
+  "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "n": 91,
+  "key": "stg-linecheck",
+  "title": "ProSoundWeb: On Three, You Lift: Methods Behind The Madness",
+  "url": "https://www.prosoundweb.com/on-three-you-lift-methods-behind-the-madness/"
+ },
+ {
+  "n": 92,
+  "key": "stg-monhist",
+  "title": "ProSoundWeb: Hear At Last: A History Of Stage Monitoring",
+  "url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "n": 93,
+  "key": "stg-futuresonics",
+  "title": "Mix: 1985: Future Sonics Ear Monitors First In-Ear Monitoring System",
+  "url": "https://www.mixonline.com/technology/1985-future-sonics-ear-monitors-first-ear-monitoring-system-383726"
+ },
+ {
+  "n": 94,
+  "key": "stg-theater",
+  "title": "Shure: Top Mic Placement Tips for Theater",
+  "url": "https://www.shure.com/en-US/insights/top-mic-placement-tips-for-theater"
+ },
+ {
+  "n": 95,
+  "key": "stg-hamilton",
+  "title": "Mix: 'Hamilton' Brings Hip-Hop to Broadway",
+  "url": "https://www.mixonline.com/live-sound/hamilton-brings-hip-hop-broadway-426678"
+ },
+ {
+  "n": 96,
+  "key": "stg-moulin",
+  "title": "AudioTechnology: Moulin Rouge! The Musical Live",
+  "url": "https://www.audiotechnology.com/features/moulin-rouge-the-musical-live"
+ },
+ {
+  "n": 97,
+  "key": "stg-leerman",
+  "title": "ProSoundWeb: Through The Years: A Look At Notable Microphone Developments",
+  "url": "https://www.prosoundweb.com/through-the-years-a-look-at-notable-microphone-developments/4/"
+ },
+ {
+  "n": 98,
+  "key": "stg-kick",
+  "title": "Shure: How to Get a Great Kick Drum Sound Using Two Shure Mics",
+  "url": "https://www.shure.com/en-US/insights/how-to-get-a-great-kick-drum-sound-using-two-shure-mics"
+ },
+ {
+  "n": 99,
+  "key": "stg-x-sosdrums",
+  "title": "Sound On Sound: Engineering Drums Live: Part One",
+  "url": "https://www.soundonsound.com/techniques/engineering-drums-live-part-one"
+ },
+ {
+  "n": 100,
+  "key": "stg-sennhist",
+  "title": "Sennheiser: Our History",
+  "url": "https://newsroom.sennheiser.com/our-history-296698"
+ },
+ {
+  "n": 101,
+  "key": "stg-km",
+  "title": "König & Meyer: 70 Years of Innovation History",
+  "url": "https://www.k-m.de/brand/us/70-years-of-innovation-history/"
+ },
+ {
+  "n": 102,
+  "key": "stg-receivers",
+  "title": "Shure: DIY Wireless, Part 3: Receivers",
+  "url": "https://www.shure.com/en-US/insights/diy-wireless-part-3-receivers"
+ },
+ {
+  "n": 103,
+  "key": "stg-wicked",
+  "title": "Sports Video Group: Broadway Smash Wicked Takes Sennheiser's Wireless Receivers and Transmitters Along for its Second North American Tour",
+  "url": "https://www.sportsvideo.org/2011/07/19/broadway-smash-wicked-takes-sennheisers-wireless-receivers-and-transmitters-along-for-its-second-north-american-tour/"
+ },
+ {
+  "n": 104,
+  "key": "stg-vagabond",
+  "title": "Shure: How Shure Developed the Vagabond \"88\" as its First Wireless Microphone",
+  "url": "https://www.shure.com/en-US/insights/the-vagabond-88-microphone-wireless-wizardry-before-its-time"
+ },
+ {
+  "n": 105,
+  "key": "stg-senn50",
+  "title": "Mix: Sennheiser Celebrates 50 Years of Wireless Microphones",
+  "url": "https://www.mixonline.com/technology/sennheiser-celebrates-50-years-wireless-microphones-382643"
+ },
+ {
+  "n": 106,
+  "key": "stg-imd",
+  "title": "Shure: All About Wireless: Intermodulation Distortion",
+  "url": "https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion"
+ },
+ {
+  "n": 107,
+  "key": "stg-fcc700",
+  "title": "FCC: Wireless Microphones",
+  "url": "https://www.fcc.gov/general/wireless-microphone"
+ },
+ {
+  "n": 108,
+  "key": "stg-fr2010",
+  "title": "Federal Register: Revisions to Rules Authorizing the Operation of Low Power Auxiliary Stations in the 698-806 MHz Band",
+  "url": "https://www.federalregister.gov/documents/2010/01/22/2010-1216/revisions-to-rules-authorizing-the-operation-of-low-power-auxiliary-stations-in-the-698-806-mhz-band"
+ },
+ {
+  "n": 109,
+  "key": "stg-auction",
+  "title": "RCR Wireless News: FCC 600 MHz incentive auction closes at nearly $19.8B",
+  "url": "https://www.rcrwireless.com/20170331/5g/fcc-600-mhz-incentive-auction-closes-nearly-19-8b"
+ },
+ {
+  "n": 110,
+  "key": "stg-x-closingpn",
+  "title": "Federal Register (FCC): Incentive Auction Task Force and Media Bureau Announce Procedures for the Post-Incentive Auction Broadcast Transition",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2017-05-24/html/2017-10628.htm"
+ },
+ {
+  "n": 111,
+  "key": "stg-sblvii",
+  "title": "Sports Video Group: Super Bowl LVII: Phoenix, State Farm Stadium Raise RF Coordination to New Level",
+  "url": "https://www.sportsvideo.org/2023/01/18/super-bowl-lvii-phoenix-state-farm-stadium-raise-rf-coordination-to-new-level/"
+ },
+ {
+  "n": 112,
+  "key": "stg-fcc600",
+  "title": "FCC: Transition Period for 600 MHz Band Operations",
+  "url": "https://www.fcc.gov/node/228899"
+ },
+ {
+  "n": 113,
+  "key": "stg-disclosure",
+  "title": "TV Tech: FCC Issues 600 MHz Wireless Mic Cessation Disclosure",
+  "url": "https://www.tvtechnology.com/news/fcc-issues-600-mhz-wireless-mic-cessation-disclosure"
+ },
+ {
+  "n": 114,
+  "key": "stg-fccops",
+  "title": "FCC: Operation of Wireless Microphones",
+  "url": "https://www.fcc.gov/sites/default/files/operation_of_wireless_microphones.pdf"
+ },
+ {
+  "n": 115,
+  "key": "stg-part74",
+  "title": "Federal Register: Revisions to Rules Regarding Low Power Auxiliary Stations, Including Wireless Microphones",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2014-07-14/pdf/2014-14865.pdf"
+ },
+ {
+  "n": 116,
+  "key": "stg-ofcom38",
+  "title": "Ofcom: Programme Making and Special Events - high power PMSE applications in the lower two megahertz of Channel 38 (606-614 MHz)",
+  "url": "https://www.ofcom.org.uk/spectrum/radio-equipment/pmse-channel-38"
+ },
+ {
+  "n": 117,
+  "key": "stg-ofcompmse",
+  "title": "Ofcom: Statement: PMSE clearing the 700 MHz band",
+  "url": "https://www.ofcom.org.uk/spectrum/frequencies/support-pmse-equipment-owners"
+ },
+ {
+  "n": 118,
+  "key": "stg-ofcom700",
+  "title": "Ofcom: The biggest Ofcom project you've probably never heard of",
+  "url": "https://www.ofcom.org.uk/news-centre/2020/completion-of-the-700-mhz-clearance-programme"
+ },
+ {
+  "n": 119,
+  "key": "stg-eu2017",
+  "title": "European Parliament Legislative Train: Decision on Spectrum coordination",
+  "url": "https://www.europarl.europa.eu/legislative-train/theme-connected-digital-single-market/file-spectrum-coordination"
+ },
+ {
+  "n": 120,
+  "key": "stg-eu2026",
+  "title": "Council of the European Union: Report from the Commission on the use of the 470-694 MHz (sub-700 MHz) frequency band in the EU",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-12267-2026-INIT/en/pdf"
+ },
+ {
+  "n": 121,
+  "key": "stg-axient",
+  "title": "Shure: Shure Introduces Axient Digital Wireless System",
+  "url": "https://www.shure.com/en-US/newsroom/shure-introduces-axient-digital-wireless-system"
+ },
+ {
+  "n": 122,
+  "key": "stg-eurovision",
+  "title": "Shure: Shure Axient Digital Runs the Show at Eurovision Song Contest 2023",
+  "url": "https://www.shure.com/en-US/newsroom/shure-axient-r-digital-runs-the-show-at-eurovision-song-contest-2023"
+ },
+ {
+  "n": 123,
+  "key": "stg-utopia",
+  "title": "Mix: Wrangling the RF of David Byrne's American Utopia",
+  "url": "https://www.mixonline.com/live-sound/wrangling-american-utopias-rf-on-broadway"
+ },
+ {
+  "n": 124,
+  "key": "stg-sb2015",
+  "title": "TV Tech (Radio World): Super Bowl RF: 3,500 Frequencies for 10,000 Radios",
+  "url": "https://www.tvtechnology.com/news/super-bowl-rf-3500-frequencies-for-10000-radios"
+ },
+ {
+  "n": 125,
+  "key": "stg-sbliv",
+  "title": "ProSoundWeb: Plan, Plan & Plan Again: Inside The Wireless Frequency Coordination Effort At Super Bowl LIV",
+  "url": "https://www.prosoundweb.com/plan-plan-plan-again-inside-the-wireless-frequency-coordination-effort-at-super-bowl-liv/2/"
+ },
+ {
+  "n": 126,
+  "key": "stg-sblviii",
+  "title": "Shure: Shure Wireless \"Key to Halftime Show\" and Captures the Big Game's Biggest Moments",
+  "url": "https://www.shure.com/en-us/newsroom/shure-wireless-key-to-halftime-show-and-captures-the-big-game-s-biggest-moments"
+ },
+ {
+  "n": 127,
+  "key": "stg-sblix",
+  "title": "Shure: Shure Wireless Powers Super Bowl LIX",
+  "url": "https://www.shure.com/es-ES/noticias/shure-wireless-powers-super-bowl-lix"
+ },
+ {
+  "n": 128,
+  "key": "stg-x-ofcomsummer",
+  "title": "Ofcom: Looking ahead to a summer of spectrum",
+  "url": "https://www.ofcom.org.uk/news-centre/2023/looking-ahead-to-a-summer-of-spectrum"
+ },
+ {
+  "n": 129,
+  "key": "brd-neumann-prox",
+  "title": "Neumann: What is the proximity effect?",
+  "url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/what-is-the-proximity-effect"
+ },
+ {
+  "n": 130,
+  "key": "brd-bb-prox",
+  "title": "The Broadcast Bridge: Using Proximity Effect to Create Deeper Bass",
+  "url": "https://thebroadcastbridge.com/content/entry/9357/using-proximity-effect-to-create-deeper-bass"
+ },
+ {
+  "n": 131,
+  "key": "brd-coutant44",
+  "title": "Coutant.org: RCA Type 44-BX Ribbon Microphone",
+  "url": "https://coutant.org/rca44bx/"
+ },
+ {
+  "n": 132,
+  "key": "brd-coutant77",
+  "title": "Coutant.org: RCA Type 77-DX",
+  "url": "https://coutant.org/rca77dx/index.html"
+ },
+ {
+  "n": 133,
+  "key": "brd-fdrlib",
+  "title": "FDR Presidential Library and Museum: NBC Radio Microphone Used by President Roosevelt",
+  "url": "https://fdr.artifacts.archives.gov/objects/13208/nbc-radio-microphone-used-by-president-roosevelt"
+ },
+ {
+  "n": 134,
+  "key": "brd-si-fireside",
+  "title": "Smithsonian National Museum of American History: NBC Fireside Chat Microphone",
+  "url": "https://si.edu/es/object/nbc-fireside-chat-microphone:nmah_687509"
+ },
+ {
+  "n": 135,
+  "key": "brd-axbt",
+  "title": "Science Museum Group: B.B.C. Marconi AXBT ribbon microphone, 1944-1959",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8430787"
+ },
+ {
+  "n": 136,
+  "key": "brd-ev",
+  "title": "Electro-Voice: Broadcast and Interview Microphones",
+  "url": "https://www.electrovoice.com/products/microphone-family-pages/broadcast-interview"
+ },
+ {
+  "n": 137,
+  "key": "brd-shure50",
+  "title": "Shure: 50 Years in the Making - The Rise of the Mighty SM7B",
+  "url": "https://www.shure.com/en-EU/insights/50-years-in-the-making-the-rise-of-the-mighty-sm7b"
+ },
+ {
+  "n": 138,
+  "key": "brd-mix-sm7db",
+  "title": "Mix: Shure Launches SM7dB Mic with Integrated Preamp",
+  "url": "https://www.mixonline.com/technology/news-products/shure-launches-sm7db-mic-with-integrated-preamp"
+ },
+ {
+  "n": 139,
+  "key": "brd-shure-story",
+  "title": "Shure: The SM7B Story",
+  "url": "https://shure.com/en-us/stories/the-sm7b-story"
+ },
+ {
+  "n": 140,
+  "key": "brd-bb-lav",
+  "title": "The Broadcast Bridge: Lavalier Microphones Keep Getting Smaller and Better",
+  "url": "https://thebroadcastbridge.com/content/entry/10160/lavalier-microphones-keep-getting-smaller-and-better"
+ },
+ {
+  "n": 141,
+  "key": "brd-play-ecm51",
+  "title": "The Strong National Museum of Play: How That Microphone Became a Game Show Staple",
+  "url": "https://www.museumofplay.org/?p=25776"
+ },
+ {
+  "n": 142,
+  "key": "brd-sm-ecm50",
+  "title": "Science Museum Group: Electret lapel microphone type ECM 50",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co35843/electret-lapel-microphone-type-ecm-50-with-case-a"
+ },
+ {
+  "n": 143,
+  "key": "brd-senn416",
+  "title": "Sennheiser: 50 Years of the Sennheiser MKH 416",
+  "url": "https://www.sennheiser.com/en-dk/stories/the-pulse/the-pulse-stories/50-years-of-the-sennheiser-mkh-416-the-legendary-mic-celebrates-its-golden-anniversary"
+ },
+ {
+  "n": 144,
+  "key": "brd-apple2005",
+  "title": "Apple Newsroom: Apple Takes Podcasting Mainstream",
+  "url": "https://www.apple.com/newsroom/2005/06/28Apple-Takes-Podcasting-Mainstream/"
+ },
+ {
+  "n": 145,
+  "key": "brd-tc-blue2023",
+  "title": "TechCrunch: Blue owned the consumer podcast mic market, now the brand is being phased out",
+  "url": "https://techcrunch.com/2023/06/09/blue-owned-the-consumer-podcast-mic-market-now-the-brand-is-being-phased-out"
+ },
+ {
+  "n": 146,
+  "key": "brd-engadget-yeti",
+  "title": "Engadget: Yeti USB condenser mic gets certified by THX, fellow Yetis",
+  "url": "https://www.engadget.com/2009-11-10-yeti-usb-condenser-mic-gets-certified-by-thx-fellow-yetis.html"
+ },
+ {
+  "n": 147,
+  "key": "brd-tc-blue2018",
+  "title": "TechCrunch: Logitech is buying Blue Microphones",
+  "url": "https://techcrunch.com/?p=1683094"
+ },
+ {
+  "n": 148,
+  "key": "brd-dial2025",
+  "title": "SSRS and Edison Research: The Infinite Dial 2025",
+  "url": "https://ssrs.com/insights/the-infinite-dial-2025/"
+ },
+ {
+  "n": 149,
+  "key": "brd-fcc-calm",
+  "title": "FCC: Loud Commercials",
+  "url": "https://www.fcc.gov/general/loud-commercials-0"
+ },
+ {
+  "n": 150,
+  "key": "brd-ebu",
+  "title": "EBU Technology and Innovation: Loudness",
+  "url": "https://tech.ebu.ch/loudness"
+ },
+ {
+  "n": 151,
+  "key": "brd-ebu-s2",
+  "title": "EBU: Loudness in Streaming, Supplement 2 to EBU R 128",
+  "url": "https://knowledgehub.ebu.ch/files/live/sites/tech/files/shared/r/r128s2v1_0.pdf"
+ },
+ {
+  "n": 152,
+  "key": "brd-spotify",
+  "title": "Spotify for Artists: Loudness normalization on Spotify",
+  "url": "https://support.spotify.com/artists/article/loudness-normalization/"
+ },
+ {
+  "n": 153,
+  "key": "brd-npr-fessenden",
+  "title": "NPR: Marking a Radio Centennial",
+  "url": "https://www.npr.org/2006/12/24/6669973/marking-a-radio-centennial"
+ },
+ {
+  "n": 154,
+  "key": "brd-fcc-kdka",
+  "title": "FCC: Celebrating 100 Years of Commercial Radio",
+  "url": "https://www.fcc.gov/news-events/blog/2020/11/02/celebrating-100-years-commercial-radio"
+ },
+ {
+  "n": 155,
+  "key": "brd-smm-xmas",
+  "title": "National Science and Media Museum blog: The history of the Royal Family's Christmas Day broadcasts",
+  "url": "https://blog.scienceandmediamuseum.org.uk/the-history-of-the-royal-familys-christmas-day-broadcasts/"
+ },
+ {
+  "n": 156,
+  "key": "brd-nara-hindenburg",
+  "title": "National Archives: Eyewitness - Scenes From Hell",
+  "url": "https://www.archives.gov/exhibits/eyewitness/html.php?section=5"
+ },
+ {
+  "n": 157,
+  "key": "brd-state-reagan",
+  "title": "Office of the Historian, US Department of State: Editorial Note (FRUS 1981-88, Vol. IV, Doc. 263)",
+  "url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d263"
+ },
+ {
+  "n": 158,
+  "key": "brd-wipo",
+  "title": "WIPO Magazine: The Father of Karaoke",
+  "url": "https://www.wipo.int/en/web/wipo-magazine/articles/the-father-of-karaoke-36671"
+ },
+ {
+  "n": 159,
+  "key": "brd-govjp",
+  "title": "Government of Japan, Highlighting Japan: From Japan to the world",
+  "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/201806/201806_12_en.html"
+ },
+ {
+  "n": 160,
+  "key": "brd-scmp",
+  "title": "South China Morning Post: He invented karaoke, saw it take off, then walked away - Daisuke Inoue",
+  "url": "https://www.scmp.com/lifestyle/entertainment/article/3096290/he-invented-karaoke-saw-it-take-then-walked-away-daisuke"
+ },
+ {
+  "n": 161,
+  "key": "brd-ieee-karaoke",
+  "title": "IEEE Spectrum: The Karaoke Machine's Surprising Origin",
+  "url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone"
+ },
+ {
+  "n": 162,
+  "key": "brd-npr-negishi",
+  "title": "NPR: Karaoke inventor Shigeichi Negishi dies at 100",
+  "url": "https://www.npr.org/2024/03/15/1238840404/karaoke-inventor-shigeichi-negishi-dead"
+ },
+ {
+  "n": 163,
+  "key": "brd-nippon",
+  "title": "Nippon.com: Karaoke - Past, Present, and Future",
+  "url": "https://www.nippon.com/en/japan-topics/g01173/"
+ },
+ {
+  "n": 164,
+  "key": "brd-npr-ig",
+  "title": "NPR: Karaoke's Creator Wins Ig Nobel Prize",
+  "url": "https://www.npr.org/2004/10/01/4057291/karaokes-creator-wins-ig-nobel-prize"
+ },
+ {
+  "n": 165,
+  "key": "brd-cbc-negishi",
+  "title": "CBC Music: Shigeichi Negishi, inventor of first karaoke machine, dead at 100",
+  "url": "https://www.cbc.ca/music/shigeichi-negishi-inventor-of-first-karaoke-machine-dead-100-1.7145584"
+ },
+ {
+  "n": 166,
+  "key": "brd-harvard-ig",
+  "title": "Harvard Gazette: Singing along with the Ig Nobels",
+  "url": "https://news.harvard.edu/gazette/story/2004/10/singing-along-with-the-ig-nobels"
+ },
+ {
+  "n": 167,
+  "key": "brd-99pi",
+  "title": "99% Invisible: Karaoke Videos",
+  "url": "https://99percentinvisible.org/episode/670-karaoke-videos/"
+ },
+ {
+  "n": 168,
+  "key": "brd-jad-norae",
+  "title": "Korea JoongAng Daily: Sing, sing a song - Noraebang turns 20",
+  "url": "https://www.koreajoongangdaily.com/lifestyle/sing-sing-a-song-noraebang-turns-20/10858216"
+ },
+ {
+  "n": 169,
+  "key": "brd-kt-norae",
+  "title": "The Korea Times: Korea sees significant decline in karaoke rooms amid changing social trends",
+  "url": "https://www.koreatimes.co.kr/southkorea/society/20241009/korea-sees-significant-decline-in-karaoke-rooms-amid-changing-social-trends"
+ },
+ {
+  "n": 170,
+  "key": "brd-fp-myway",
+  "title": "Foreign Policy: About that deadly My Way karaoke",
+  "url": "https://foreignpolicy.com/2010/02/09/about-that-deadly-my-way-karaoke/"
+ },
+ {
+  "n": 171,
+  "key": "brd-pri-myway",
+  "title": "The World (PRI): Sinatra's My Way - Deadly karaoke in Philippines",
+  "url": "https://theworld.org/stories/2010-02-10/sinatras-my-way-deadly-karaoke-philippines"
+ },
+ {
+  "n": 172,
+  "key": "brd-gwr-solo",
+  "title": "Guinness World Records: Longest marathon karaoke",
+  "url": "https://www.guinnessworldrecords.com/world-records/longest-marathon-karaoke"
+ },
+ {
+  "n": 173,
+  "key": "brd-gwr-multi",
+  "title": "Guinness World Records: Longest marathon karaoke by multiple participants",
+  "url": "https://www.guinnessworldrecords.com/world-records/longest-marathon-karaoke-by-multiple-participants"
+ },
+ {
+  "n": 174,
+  "key": "brd-singstar",
+  "title": "VideoGamer: SingStar reaches 20 million lifetime sales",
+  "url": "https://www.videogamer.com/news/singstar-reaches-20-million-lifetime-sales"
+ },
+ {
+  "n": 175,
+  "key": "brd-tc-smule",
+  "title": "TechCrunch: Music Startup Smule Promises To Get More Social, Starting With Its New Karaoke App Sing",
+  "url": "https://techcrunch.com/?p=624712"
+ },
+ {
+  "n": 176,
+  "key": "brd-apple-sing",
+  "title": "Apple Newsroom: Apple introduces Apple Music Sing",
+  "url": "https://www.apple.com/uk/newsroom/2022/12/apple-introduces-apple-music-sing/"
+ },
+ {
+  "n": 177,
+  "key": "cul-blackpast",
+  "title": "BlackPast: MC (Emcee), Master of Ceremonies",
+  "url": "https://www.blackpast.org/aah/mc-emcee-master-ceremonies"
+ },
+ {
+  "n": 178,
+  "key": "cul-rs",
+  "title": "Rolling Stone: Kool Herc and the History (and Mystery) of Hip-Hop's First Day",
+  "url": "https://www.rollingstone.com/music/music-features/kool-herc-hip-hop-50-august-11-1973-1234802035/"
+ },
+ {
+  "n": 179,
+  "key": "cul-npr-herc",
+  "title": "NPR: 50 years ago, teenagers partied in the Bronx - and gave rise to hip-hop",
+  "url": "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop"
+ },
+ {
+  "n": 180,
+  "key": "cul-mw",
+  "title": "Merriam-Webster: What Does 'Mic Drop' Mean?",
+  "url": "https://www.merriam-webster.com/wordplay/what-does-mic-drop-mean"
+ },
+ {
+  "n": 181,
+  "key": "cul-vice",
+  "title": "VICE: Did Eddie Murphy Invent the Mic Drop?",
+  "url": "https://www.vice.com/en/article/did-eddie-murphy-invent-the-mic-drop/"
+ },
+ {
+  "n": 182,
+  "key": "cul-slate",
+  "title": "Slate: A history of the mic drop: When did people start dropping the mic?",
+  "url": "https://www.slate.com/blogs/browbeat/2013/01/25/a_history_of_the_mic_drop_when_did_people_start_dropping_the_mic.html"
+ },
+ {
+  "n": 183,
+  "key": "cul-pbs",
+  "title": "PBS NewsHour: WATCH: Obama drops the mic at final White House Correspondents' Dinner",
+  "url": "https://www.pbs.org/newshour/politics/watch-obama-drops-the-mic-at-final-white-house-correspondents-dinner"
+ },
+ {
+  "n": 184,
+  "key": "cul-loc-coffee",
+  "title": "Library of Congress Folklife Today: Coffeehouses: Folk Music, Culture, and Counterculture",
+  "url": "https://blogs.loc.gov/folklife/2014/04/coffeehouses-folk-music-culture-and-counterculture/"
+ },
+ {
+  "n": 185,
+  "key": "cul-iowa-gerdes",
+  "title": "University of Iowa Downtown Pop Underground: Gerde's Folk City",
+  "url": "https://dsps.lib.uiowa.edu/downtownpopunderground/place/gerdes-folk-city/"
+ },
+ {
+  "n": 186,
+  "key": "cul-nuyorican",
+  "title": "Nuyorican Poets Cafe: About",
+  "url": "https://nuyorican.org/about-1"
+ },
+ {
+  "n": 187,
+  "key": "cul-shure-55",
+  "title": "Shure: The 55S and Super 55: Long Live the King",
+  "url": "https://www.shure.com/en-US/insights/the-55sh-long-live-the-king"
+ },
+ {
+  "n": 188,
+  "key": "cul-scmp",
+  "title": "South China Morning Post: Microphone of the stars? Why the 'Elvis Mic' has been favoured by singers and public figures since 1939",
+  "url": "https://www.scmp.com/postmag/design-interiors/article/3297409/microphone-stars-why-elvis-mic-has-been-favoured-singers-and-public-figures-1939"
+ },
+ {
+  "n": 189,
+  "key": "cul-nps",
+  "title": "National Park Service: March History",
+  "url": "https://www.nps.gov/nama/mow-history.htm"
+ },
+ {
+  "n": 190,
+  "key": "culx-npr-march",
+  "title": "NPR via WABE: One Historic March, Countless Striking Moments",
+  "url": "https://www.wabe.org/one-historic-march-countless-striking-moments/"
+ },
+ {
+  "n": 191,
+  "key": "cul-ncc",
+  "title": "National Constitution Center: 10 fascinating facts about the I Have A Dream speech",
+  "url": "https://constitutioncenter.org/blog/10-fascinating-facts-about-the-i-have-a-dream-speech"
+ },
+ {
+  "n": 192,
+  "key": "cul-loc-radio",
+  "title": "Library of Congress Now See Hear!: Tuning in the March on Washington",
+  "url": "https://blogs.loc.gov/now-see-hear/2020/08/tuning-in-the-march-on-washington/"
+ },
+ {
+  "n": 193,
+  "key": "cul-aj-ows",
+  "title": "Al Jazeera: #OWS: The human mic",
+  "url": "https://www.aljazeera.com/features/2011/10/10/ows-the-human-mic"
+ },
+ {
+  "n": 194,
+  "key": "cul-npr-ows",
+  "title": "NPR: Battle Cry: Occupy's Messaging Tactics Catch On",
+  "url": "https://www.npr.org/2011/12/06/142999617/battle-cry-occupys-messaging-tactics-catch-on"
+ },
+ {
+  "n": 195,
+  "key": "cul-history",
+  "title": "HISTORY: Reagan jokes about bombing Russia",
+  "url": "https://www.history.com/this-day-in-history/august-11/reagan-jokes-about-bombing-russia"
+ },
+ {
+  "n": 196,
+  "key": "cul-ap-hotmic",
+  "title": "Associated Press via News4JAX: This conversation is being recorded: Trump's hot mic moment is the latest in a long global list",
+  "url": "https://www.news4jax.com/news/world/2025/08/19/this-conversation-is-being-recorded-trumps-hot-mic-moment-is-the-latest-in-a-long-global-list/"
+ },
+ {
+  "n": 197,
+  "key": "cul-aj-obama",
+  "title": "Al Jazeera: Obama downplays Medvedev open mic gaffe",
+  "url": "https://www.aljazeera.com/news/2012/3/27/obama-downplays-medvedev-open-mic-gaffe"
+ },
+ {
+  "n": 198,
+  "key": "cul-time-hotmic",
+  "title": "TIME: Obama Wants Some Space - Top 10 Hot Mic Moments",
+  "url": "https://content.time.com/time/specials/packages/article/0,28804,1821563_1821568,00.html"
+ },
+ {
+  "n": 199,
+  "key": "cul-npr-brown",
+  "title": "NPR: Is The Mike On? Britain's Gordon Brown Is The Latest To Pay The Price",
+  "url": "https://www.npr.org/sections/politicaljunkie/2010/04/29/126390690/is-the-mike-on-gordon-brown-is-the-latest-to-suffer"
+ },
+ {
+  "n": 200,
+  "key": "cul-yole-2022",
+  "title": "Edge AI and Vision Alliance (Yole Group): An Analysis of Consumer MEMS Microphones",
+  "url": "https://www.edge-ai-vision.com/2022/10/an-analysis-of-consumer-mems-microphones/"
+ },
+ {
+  "n": 201,
+  "key": "cul-knowles-1b",
+  "title": "Electronic Specifier: Knowles Acoustics Ships 1 Billionth SiSonic MEMS Microphone",
+  "url": "https://www.electronicspecifier.com/news/analysis/knowles-acoustics-ships-1-billionth-sisonic-mems-microphone/"
+ },
+ {
+  "n": 202,
+  "key": "cul-knowles-3b",
+  "title": "Silicon Semiconductor: Knowles Ships Three Billionth SiSonic Silicon MEMS Microphone",
+  "url": "https://siliconsemiconductor.net/article/75198/Knowles_Ships_Three_Billionth_SiSonic_Silicon_MEMS_Microphone"
+ },
+ {
+  "n": 203,
+  "key": "cul-yole-2025",
+  "title": "Yole Group: Microphones, Microspeakers and Audio Processing 2025",
+  "url": "https://www.yolegroup.com/product/report/microphones-microspeakers-and-audio-solutions-2025/"
+ },
+ {
+  "n": 204,
+  "key": "cul-invensense",
+  "title": "InvenSense (via Mouser): AN-1140 Microphone Array Beamforming",
+  "url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "n": 205,
+  "key": "cul-knowles-sale",
+  "title": "Knowles: Knowles Corporation Completes the Sale of Its Consumer MEMS Microphone Business to Syntiant",
+  "url": "https://investor.knowles.com/news/news-details/2024/Knowles-Corporation-Completes-the-Sale-of-Its-Consumer-MEMS-Microphone-Business-to-Syntiant/default.aspx"
+ },
+ {
+  "n": 206,
+  "key": "cul-amazon-7mic",
+  "title": "Amazon: Amazon Makes the High-Performance 7-Mic Voice Processing Technology from Amazon Echo Available to Third Party Device Makers",
+  "url": "https://press.aboutamazon.com/uk/2017/4/amazon-makes-the-high-performance-7-mic-voice-processing-technology-from-amazon-echo-available-to-third-party-device-makers"
+ },
+ {
+  "n": 207,
+  "key": "cul-homepod",
+  "title": "Apple Newsroom: HomePod reinvents music in the home",
+  "url": "https://www.apple.com/newsroom/2017/06/homepod-reinvents-music-in-the-home/"
+ },
+ {
+  "n": 208,
+  "key": "cul-airpods",
+  "title": "Apple Newsroom: Apple reveals new AirPods Pro, available October 30",
+  "url": "https://apple.com/newsroom/2019/10/apple-reveals-new-airpods-pro-available-october-30"
+ },
+ {
+  "n": 209,
+  "key": "cul-macbook",
+  "title": "Apple Newsroom: Apple introduces 16-inch MacBook Pro",
+  "url": "https://www.apple.com/newsroom/2019/11/apple-introduces-16-inch-macbook-pro-the-worlds-best-pro-notebook/"
+ },
+ {
+  "n": 210,
+  "key": "cul-apple-indicator",
+  "title": "Apple Support: About the orange and green indicators in your iPhone status bar",
+  "url": "https://support.apple.com/108331"
+ },
+ {
+  "n": 211,
+  "key": "cul-android",
+  "title": "Android Open Source Project: Privacy indicators",
+  "url": "https://source.android.com/docs/core/permissions/privacy-indicators"
+ },
+ {
+  "n": 212,
+  "key": "cul-apple-disconnect",
+  "title": "Apple Platform Security: Hardware microphone disconnect",
+  "url": "https://support.apple.com/guide/security/secbbd20b00b/web"
+ },
+ {
+  "n": 213,
+  "key": "cul-doj-amazon",
+  "title": "US Department of Justice: Amazon Agrees to Injunctive Relief and $25 Million Civil Penalty for Alleged Violations of Children's Privacy Law",
+  "url": "https://www.justice.gov/opa/pr/amazon-agrees-injunctive-relief-and-25-million-civil-penalty-alleged-violations-childrens"
+ },
+ {
+  "n": 214,
+  "key": "culx-edpb-vva",
+  "title": "European Data Protection Board: Guidelines 02/2021 on Virtual Voice Assistants, version 2.0",
+  "url": "https://www.edpb.europa.eu:443/system/files/2021-07/edpb_guidelines_202102_on_vva_v2.0_adopted_en.pdf"
+ },
+ {
+  "n": 215,
+  "key": "cul-nidcd-ha",
+  "title": "NIDCD: Hearing Aids",
+  "url": "https://www.nidcd.nih.gov/health/hearing-aids"
+ },
+ {
+  "n": 216,
+  "key": "cul-who",
+  "title": "World Health Organization: Deafness and hearing loss",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+ },
+ {
+  "n": 217,
+  "key": "cul-nidcd-otc",
+  "title": "NIDCD: FDA's New Category of Hearing Aids Advances Hearing Health Care",
+  "url": "https://www.nidcd.nih.gov/about/nidcd-director-message/fdas-new-category-hearing-aids-advances-hearing-health-care"
+ },
+ {
+  "n": 218,
+  "key": "cul-shure-hist",
+  "title": "Shure: 100 Years of Extraordinary Sound",
+  "url": "https://www.shure.com/en-US/About-Us/History"
+ },
+ {
+  "n": 219,
+  "key": "cul-shure-100",
+  "title": "Shure: Shure Celebrates 100 Years of Audio Innovation",
+  "url": "https://www.shure.com/en-US/newsroom/shure-celebrates-100-years-of-audio-innovation"
+ },
+ {
+  "n": 220,
+  "key": "cul-shure-juarez",
+  "title": "Shure: Shure Opens Additional Manufacturing Facility in Juarez",
+  "url": "https://www.shure.com/en-US/newsroom/shure-opens-additional-manufacturing-facility-in-juarez"
+ },
+ {
+  "n": 221,
+  "key": "cul-sonova",
+  "title": "Sonova: Sonova completes acquisition of the Sennheiser Consumer Division and forms a new business",
+  "url": "https://www.sonova.com/en/sonova-completes-acquisition-sennheiser-consumer-division-and-forms-new-business"
+ },
+ {
+  "n": 222,
+  "key": "cul-akg-orf",
+  "title": "ORF Wien: Kopfhörerspezialist AKG sperrt zu",
+  "url": "https://wien.orf.at/v2/news/stories/2799814/"
+ },
+ {
+  "n": 223,
+  "key": "cul-samsung",
+  "title": "Samsung Newsroom: Samsung Electronics Completes Acquisition of HARMAN",
+  "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+ },
+ {
+  "n": 224,
+  "key": "cul-austrian",
+  "title": "Sound On Sound: Austrian Audio - Martin Seidl | Podcast",
+  "url": "https://www.soundonsound.com/music-business/austrian-audio-martin-seidl-podcast"
+ },
+ {
+  "n": 225,
+  "key": "cul-dpa",
+  "title": "DPA Microphones: Our Company",
+  "url": "https://www.dpamicrophones.com/our-company/"
+ },
+ {
+  "n": 226,
+  "key": "cul-lewitt",
+  "title": "LEWITT: About Us",
+  "url": "https://lewitt-audio.com/about-us"
+ },
+ {
+  "n": 227,
+  "key": "cul-rode",
+  "title": "RODE: Who We Are",
+  "url": "https://rode.com/en-us/about/about-rode"
+ },
+ {
+  "n": 228,
+  "key": "cul-keenfinity",
+  "title": "KEENFINITY Group: Sale of KEENFINITY Group from Bosch completed",
+  "url": "https://www.keenfinity-group.com/us/en/news/press-room/sale-of-keenfinity-group-from-bosch-completed/"
+ },
+ {
+  "n": 229,
+  "key": "culx-radioworld-telex",
+  "title": "Radio World: Bosch Buys Telex, Parent of EV",
+  "url": "https://www.radioworld.com/news-and-business/bosch-buys-telex-parent-of-ev"
+ },
+ {
+  "n": 230,
+  "key": "cul-beyer-sale",
+  "title": "Music Business Worldwide: Headphone maker Beyerdynamic sold to China's Cosonic for $139m",
+  "url": "https://www.musicbusinessworldwide.com/headphone-maker-beyerdynamic-sold-to-chinas-cosonic-for-139m/"
+ },
+ {
+  "n": 231,
+  "key": "cul-beyer",
+  "title": "beyerdynamic: Our Story",
+  "url": "https://global.beyerdynamic.com/company/about-us/story"
+ },
+ {
+  "n": 232,
+  "key": "cul-schoeps",
+  "title": "SCHOEPS: Company History",
+  "url": "https://schoeps.de/en/about-schoeps/company-history.html"
+ },
+ {
+  "n": 233,
+  "key": "culx-mix-royer",
+  "title": "Mix: Royer Labs Acquired",
+  "url": "https://www.mixonline.com/business/royer-labs-acquired"
+ },
+ {
+  "n": 234,
+  "key": "cul-blue",
+  "title": "MacRumors: Logitech Acquires Blue Microphones",
+  "url": "https://www.macrumors.com/2018/07/31/logitech-acquires-blue-microphones/"
+ },
+ {
+  "n": 235,
+  "key": "culx-audioxpress-blue",
+  "title": "audioXpress: Logitech Acquires Blue Microphones",
+  "url": "https://www.audioxpress.com/news/logitech-acquires-blue-microphones"
+ },
+ {
+  "n": 236,
+  "key": "his-loc-bell",
+  "title": "Library of Congress: Collection Highlights - Alexander Graham Bell Family Papers",
+  "url": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/collection-highlights/"
+ },
+ {
+  "n": 237,
+  "key": "hisx-knowles-ir",
+  "title": "Knowles Corporation investor relations: Knowles Discusses Audio Trends That Will Shape Consumer Device Designs at Mobile World Congress (February 27, 2017)",
+  "url": "https://investor.knowles.com/news/news-details/2017/Knowles-Discusses-Audio-Trends-That-Will-Shape-Consumer-Device-Designs-at-Mobile-World-Congress-02-27-2017/default.aspx"
+ }
+]

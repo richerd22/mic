@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Transducer",
+  "definition": "A device that converts one form of energy into another; a microphone converts acoustic energy into electrical energy.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Dynamic microphone",
+  "definition": "A moving-coil mic: a diaphragm attached to a voice coil moves within a magnet's field and generates the signal, with no power needed.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Ribbon microphone",
+  "definition": "A mic whose moving conductor is a thin corrugated aluminum strip, typically a few microns thick, suspended between two magnetic pole pieces.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Condenser microphone",
+  "definition": "A mic in which a conductive diaphragm sits close to an electrically charged backplate; sound changes the spacing between them, producing the signal. It needs phantom power or a battery.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Phantom power (P48)",
+  "definition": "The standard DC supply for condenser mics over XLR: +48 volts, plus or minus 4 volts, on pins 2 and 3, with pin 1 at 0 volts, defined in IEC 61938.",
+  "section": "basics",
+  "source_url": "https://dpamicrophones.com/mic-university/know-the-basics-about-phantom-power"
+ },
+ {
+  "term": "Electret",
+  "definition": "A dielectric film, such as Teflon, that keeps a permanent electrical polarization, letting a condenser-type mic work without an external polarizing voltage.",
+  "section": "basics",
+  "source_url": "https://lemelson.mit.edu/resources/gerhard-sessler-and-james-west"
+ },
+ {
+  "term": "MEMS microphone",
+  "definition": "A silicon microphone in which a compliant diaphragm and a rigid perforated backplate form a capacitor, paired with an ASIC that supplies bias and buffers the signal.",
+  "section": "basics",
+  "source_url": "https://www.knowles.com/docs/default-source/default-document-library/sisonic-design-guide.pdf?sfvrsn=6"
+ },
+ {
+  "term": "Polar pattern",
+  "definition": "A map of a microphone's sensitivity to sound arriving from different directions.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics?sfid=htst"
+ },
+ {
+  "term": "Cardioid",
+  "definition": "A heart-shaped pattern, most sensitive at the front and least at 180 degrees, picking up about one-third the ambient sound of an omni.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Supercardioid",
+  "definition": "A pattern with a 115-degree front pickup angle and its null at 125 degrees.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Hypercardioid",
+  "definition": "A pattern with a 105-degree front pickup angle and its null at 110 degrees, narrower at the front than a supercardioid.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics?sfid=htst"
+ },
+ {
+  "term": "Figure-8 (bidirectional)",
+  "definition": "A pattern equally sensitive front and rear, about 90 degrees each, and least sensitive at the sides.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics?sfid=htst"
+ },
+ {
+  "term": "Proximity effect",
+  "definition": "The rise in bass response of a directional mic as the source gets closer, noticeable within about a foot; omnis have none.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Self-noise",
+  "definition": "The signal a microphone produces by itself with no sound source present, usually stated as an A-weighted equivalent noise level in dB.",
+  "section": "basics",
+  "source_url": "https://www.dpamicrophones.com/mic-university/the-basics-about-noise-in-mics"
+ },
+ {
+  "term": "Interference tube",
+  "definition": "The slotted tube in front of a shotgun mic's capsule; off-axis sound entering the slots arrives out of phase and cancels.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-ASIA/insights/choosing-a-shotgun-microphone-the-long-and-short-of-it"
+ },
+ {
+  "term": "Pressure zone microphone (PZM)",
+  "definition": "A boundary mic with a miniature condenser mounted face-down just above a surface, so direct and reflected sound add in phase.",
+  "section": "basics",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/audio/pzm.html"
+ },
+ {
+  "term": "Lavalier",
+  "definition": "A small clip-on or lapel mic; the name comes from the French for a pendant necklace.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-choose-the-best-lavalier-microphone"
+ },
+ {
+  "term": "Carbon transmitter",
+  "definition": "An early mic in which sound pressure on carbon varies its electrical resistance; its response runs about 300 to 3,000 Hz.",
+  "section": "history",
+  "source_url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook/Microphone.html"
+ },
+ {
+  "term": "Piezoelectric (crystal) microphone",
+  "definition": "A mic in which a bent crystal, originally Rochelle salt, produces a voltage; Rochelle salt was vulnerable to heat and humidity.",
+  "section": "history",
+  "source_url": "https://shure.com/en-us/insights/the-history-of-crystal-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "term": "Uniphase",
+  "definition": "Benjamin Bauer's acoustic network, begun in 1937, that gave a single moving-coil element a cardioid pattern in Shure's Unidyne.",
+  "section": "history",
+  "source_url": "https://www.shure.com/en-US/insights/10-things-might-not-know-sm58"
+ }
+]

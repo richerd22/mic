@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1953",
+  "label": "Shure Vagabond 88",
+  "detail": "Shure shows a handheld wireless mic system working in the 2 MHz band at the Electronic Parts Show in Chicago.",
+  "source_url": "https://www.shure.com/en-US/insights/the-vagabond-88-microphone-wireless-wizardry-before-its-time",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1957",
+  "label": "Sennheiser Microport",
+  "detail": "Sennheiser's company history credits Labor W with the Microport wireless system for professional TV, developed with NDR and Telefunken.",
+  "source_url": "https://newsroom.sennheiser.com/our-history-296698",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1959",
+  "label": "Unidyne III 545",
+  "detail": "Shure's 545 PA mic debuts the Unidyne III cartridge that later powers the SM57 and SM58.",
+  "source_url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1966",
+  "label": "Folding mic stand",
+  "detail": "König & Meyer designs the folding-base model 210/2 mic stand.",
+  "source_url": "https://www.k-m.de/brand/us/70-years-of-innovation-history/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1985",
+  "label": "First wedgeless stage",
+  "detail": "Todd Rundgren's Utopia tour plays with every member on Future Sonics in-ear monitors.",
+  "source_url": "https://www.mixonline.com/technology/1985-future-sonics-ear-monitors-first-ear-monitoring-system-383726",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1989",
+  "label": "Wireless at Super Bowl XXIII",
+  "detail": "Broadcasters use wireless mics at the Super Bowl for the first time.",
+  "source_url": "https://www.tvtechnology.com/news/super-bowl-rf-3500-frequencies-for-10000-radios",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2010-06-12",
+  "label": "US 700 MHz deadline",
+  "detail": "Wireless mics and in-ears must be off 698-806 MHz in the US.",
+  "source_url": "https://www.fcc.gov/general/wireless-microphone",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-04-13",
+  "label": "600 MHz auction closes",
+  "detail": "The FCC formally closes the broadcast incentive auction; bidding had ended March 30, 2017.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2017-05-24/html/2017-10628.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-04-24",
+  "label": "Axient Digital",
+  "detail": "Shure announces Axient Digital at the NAB Show, with up to 47 channels per 6 MHz TV channel.",
+  "source_url": "https://www.shure.com/en-US/newsroom/shure-introduces-axient-digital-wireless-system",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-05-01",
+  "label": "UK PMSE leaves 700 MHz",
+  "detail": "UK wireless mic users lose access to the 700 MHz band.",
+  "source_url": "https://www.ofcom.org.uk/spectrum/frequencies/support-pmse-equipment-owners",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-07-13",
+  "label": "US 600 MHz deadline",
+  "detail": "Wireless mics must leave 617-652 and 663-698 MHz in the US.",
+  "source_url": "https://www.fcc.gov/node/228899",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-07-23",
+  "label": "EU sub-700 MHz report",
+  "detail": "The European Commission reports no uniform EU answer yet for 470-694 MHz after 2030.",
+  "source_url": "https://data.consilium.europa.eu/doc/document/ST-12267-2026-INIT/en/pdf",
+  "era": "2000-now"
+ }
+]

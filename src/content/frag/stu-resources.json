@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Neumann: Product History",
+  "url": "https://www.neumann.com/en-dk/history-products",
+  "why": "The maker's own dated timeline of every Neumann model from the 1928 CMV 3 on."
+ },
+ {
+  "title": "Shure: Microphone Techniques for Live Sound Reinforcement (2007)",
+  "url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf",
+  "why": "Shure's placement guide, with the 3-to-1 rule and instrument-by-instrument positions."
+ },
+ {
+  "title": "Sound On Sound: Classic Tracks: Frank Sinatra 'I've Got You Under My Skin'",
+  "url": "https://www.soundonsound.com/techniques/classic-tracks-frank-sinatra-got-you-under-my-skin",
+  "why": "Session-level detail on Sinatra at Capitol from his engineer."
+ },
+ {
+  "title": "Physics Today: The vocal microphone: Technology and practice",
+  "url": "https://physicstoday.aip.org/quick-study/the-vocal-microphone-technology-and-practice",
+  "why": "A recording professor explains how ribbon mics and proximity effect produced the crooner."
+ },
+ {
+  "title": "Sound On Sound: Inside Track: Future 'Draco'",
+  "url": "https://www.soundonsound.com/techniques/inside-track-future-draco",
+  "why": "A modern rap vocal chain and Auto-Tune monitoring, described by the engineer who built it."
+ },
+ {
+  "title": "Reverb: The Most Expensive Mics Ever Sold on Reverb",
+  "url": "https://reverb.com/news/from-the-archives-vintage-mics",
+  "why": "Actual sale prices and dates for vintage tube mics."
+ }
+]

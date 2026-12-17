@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do radio DJs sound so deep on air?",
+  "a": "Mostly the proximity effect: a directional mic boosts the low end as the mouth gets closer, and ribbon mics, usually figure-8, show it most. Overdone, it turns speech muddy.",
+  "section": "broadcast"
+ },
+ {
+  "q": "Why does the Shure SM7B need so much gain?",
+  "a": "Some audio interfaces cannot provide enough gain for it, so users push levels and hear noise. Shure's 2023 SM7dB adds a built-in preamp of +18 or +28 dB.",
+  "section": "broadcast"
+ },
+ {
+  "q": "What is a lavalier microphone?",
+  "a": "A small mic clipped to clothing. Sony's electret ECM-50, usually dated to 1969 (one museum says about 1975), shrank the form to peanut size.",
+  "section": "broadcast"
+ },
+ {
+  "q": "Why are TV commercials no longer louder than shows in the US?",
+  "a": "Under the CALM Act, FCC rules effective December 13, 2012, require commercials to have the same average volume as the programs they accompany.",
+  "section": "broadcast"
+ },
+ {
+  "q": "Who invented karaoke?",
+  "a": "Shigeichi Negishi built a sing-along machine in 1967 and Daisuke Inoue built the 8JUKE in 1971; neither patented it, and other Japanese inventors built similar machines in the same years.",
+  "section": "karaoke"
+ },
+ {
+  "q": "What does karaoke mean?",
+  "a": "It combines the Japanese kara, empty, with oke, from okesutora, orchestra.",
+  "section": "karaoke"
+ },
+ {
+  "q": "What is a noraebang?",
+  "a": "The Korean karaoke room, or song room. The first opened in Busan in 1991, and South Korea had 25,990 in July 2024.",
+  "section": "karaoke"
+ },
+ {
+  "q": "What is the longest karaoke marathon?",
+  "a": "Guinness lists 101 hours, 59 minutes and 15 seconds by Leonardo Polverelli in Pesaro, Italy, in 2011.",
+  "section": "karaoke"
+ }
+]

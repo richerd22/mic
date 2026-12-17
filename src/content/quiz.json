@@ -1,0 +1,170 @@
+[
+ {
+  "q": "What did Bell write in his notebook on March 10, 1876?",
+  "options": [
+   "\"Hello, world\"",
+   "\"Mr. Watson - Come here - I want to see you\"",
+   "\"Testing, one two\"",
+   "\"What hath God wrought\""
+  ],
+  "answer": 1,
+  "why": "The Library of Congress holds the notebook entry.",
+  "section": "history"
+ },
+ {
+  "q": "Who unveiled the carbon microphone in 1878 and refused to patent it?",
+  "options": [
+   "Thomas Edison",
+   "David Edward Hughes",
+   "Emile Berliner",
+   "Edward Wente"
+  ],
+  "answer": 1,
+  "why": "The Science Museum says the microphone's development \"owes much\" to Hughes.",
+  "section": "history"
+ },
+ {
+  "q": "What does a condenser mic need that a dynamic doesn't?",
+  "options": [
+   "A magnet",
+   "Power - phantom power or a battery",
+   "A ribbon",
+   "A pop filter"
+  ],
+  "answer": 1,
+  "why": "Its capsule needs a polarizing charge and its output is tiny, so it carries active electronics.",
+  "section": "basics"
+ },
+ {
+  "q": "Why is it called phantom power?",
+  "options": [
+   "It was invented in a theater",
+   "It is \"invisible\" to balanced mics that don't need it",
+   "It only works at night",
+   "It has no voltage"
+  ],
+  "answer": 1,
+  "why": "It rides on the same cable as the audio.",
+  "section": "basics"
+ },
+ {
+  "q": "Which pattern hears equally from front and back but not the sides?",
+  "options": [
+   "Cardioid",
+   "Omni",
+   "Figure 8",
+   "Supercardioid"
+  ],
+  "answer": 2,
+  "why": "A classic ribbon is open on both faces, which is why the RCA 44A was bidirectional.",
+  "section": "basics"
+ },
+ {
+  "q": "What did Bruce Swedien put a C414 EB on for \"Billie Jean\"?",
+  "options": [
+   "Michael Jackson's vocal",
+   "The first and second violins",
+   "The kick drum",
+   "The bass"
+  ],
+  "answer": 1,
+  "why": "HARMAN's account; Reinhold Mack used C414 EBs on Freddie Mercury's layered vocals for One Vision.",
+  "section": "studio"
+ },
+ {
+  "q": "Which year did the SM58 arrive?",
+  "options": [
+   "1949",
+   "1959",
+   "1966",
+   "1975"
+  ],
+  "answer": 2,
+  "why": "Its Unidyne III cartridge also went into the SM57 in 1965.",
+  "section": "stage"
+ },
+ {
+  "q": "Which US president was the first to use the SM57 at a podium, per Shure?",
+  "options": [
+   "John F. Kennedy",
+   "Lyndon Johnson",
+   "Richard Nixon",
+   "Ronald Reagan"
+  ],
+  "answer": 1,
+  "why": "Every US president since has spoken into one.",
+  "section": "studio"
+ },
+ {
+  "q": "What made crooning possible?",
+  "options": [
+   "Bigger orchestras",
+   "Electrical recording and the microphone",
+   "Megaphones",
+   "Louder theaters"
+  ],
+  "answer": 1,
+  "why": "After 1925 a soft, close voice could carry, and Bing Crosby became crooning's biggest star.",
+  "section": "voice"
+ },
+ {
+  "q": "Why did US wireless mic users have to move frequencies after 2017?",
+  "options": [
+   "New noise rules",
+   "The 600 MHz band was auctioned for mobile broadband",
+   "Sunspots",
+   "A ban on UHF"
+  ],
+  "answer": 1,
+  "why": "The FCC formally closed the auction on April 13, 2017, and set a transition for mic users.",
+  "section": "wireless"
+ },
+ {
+  "q": "Who built the 8JUKE in 1971?",
+  "options": [
+   "Daisuke Inoue",
+   "Akio Morita",
+   "Shigeichi Negishi",
+   "Roberto del Rosario"
+  ],
+  "answer": 0,
+  "why": "Shigeichi Negishi had built his Music Box in 1967, four years earlier.",
+  "section": "karaoke"
+ },
+ {
+  "q": "What is a noraebang?",
+  "options": [
+   "A Korean karaoke room",
+   "A Japanese mic maker",
+   "A broadcast standard",
+   "A pop filter"
+  ],
+  "answer": 0,
+  "why": "Korea's singing rooms began in Busan in 1991 and now number more than 25,000.",
+  "section": "karaoke"
+ },
+ {
+  "q": "What kind of mic is in most phones?",
+  "options": [
+   "Ribbon",
+   "Carbon",
+   "MEMS, built on a silicon chip",
+   "Tube condenser"
+  ],
+  "answer": 2,
+  "why": "Knowles says it had shipped more than 10 billion SiSonic MEMS mics by 2017.",
+  "section": "everywhere"
+ },
+ {
+  "q": "What did Rudy Vallee use to be heard before he had a microphone?",
+  "options": [
+   "A megaphone",
+   "A trumpet",
+   "A loudspeaker",
+   "Nothing"
+  ],
+  "answer": 0,
+  "why": "He had a soft voice and played with loud bands.",
+  "section": "voice"
+ }
+]

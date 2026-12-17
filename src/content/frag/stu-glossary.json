@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Proximity effect",
+  "definition": "The bass boost a directional microphone adds as the source moves closer, noticeable within about 2 feet.",
+  "section": "voice",
+  "source_url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "term": "Plosive",
+  "definition": "A consonant such as P or B that releases a blast of air, which can thump or overload a microphone at close range.",
+  "section": "voice",
+  "source_url": "https://www.soundonsound.com/sound-advice/pop-shields-why-you-need-them"
+ },
+ {
+  "term": "Pop filter (pop shield)",
+  "definition": "A fabric or metal mesh screen set a few inches in front of a mic that breaks up plosive air blasts while letting sound through.",
+  "section": "voice",
+  "source_url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/how-to-protect-your-microphone-against-pops"
+ },
+ {
+  "term": "Crooning",
+  "definition": "A soft, close, conversational singing style of the late 1920s and 1930s, made possible by the microphone and radio.",
+  "section": "voice",
+  "source_url": "https://daily.jstor.org/the-gender-politics-of-the-first-boy-bands"
+ },
+ {
+  "term": "Electrical recording",
+  "definition": "Recording through a microphone and amplifier instead of an acoustic horn, adopted by Columbia and Victor in summer 1925.",
+  "section": "voice",
+  "source_url": "https://adpprod2.library.ucsb.edu/index.php/resources/detail/120"
+ },
+ {
+  "term": "Auto-Tune",
+  "definition": "Pitch-correction software released by Antares in spring 1997, used both to fix notes and, since Cher's Believe in 1998, as an audible effect.",
+  "section": "voice",
+  "source_url": "https://www.grammy.com/news/dr-andy-hildebrand-honored-recording-academy-special-merit-award"
+ },
+ {
+  "term": "Punch-in",
+  "definition": "Recording over one section of a take, starting just before a mistake and stopping just after, a fix that dates from the early magnetic tape era.",
+  "section": "voice",
+  "source_url": "https://www.bmi.com/news/entry/punch-in-primer"
+ },
+ {
+  "term": "Phantom power",
+  "definition": "DC power sent to a condenser mic down its own cable; Neumann introduced 48-volt phantom powering in 1966.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/technology/1967-neumann-u87-383659"
+ },
+ {
+  "term": "Tube (valve) microphone",
+  "definition": "A condenser mic with a vacuum tube amplifier inside, such as the U 47 with its Telefunken VF 14 tube.",
+  "section": "studio",
+  "source_url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "term": "Polar pattern",
+  "definition": "The shape of a mic's pickup - cardioid, omni or figure-8; the AKG C12 could select nine.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/technology/1953-akg-c12-multipattern-tube-microphone-383591"
+ },
+ {
+  "term": "Capsule",
+  "definition": "The part of a microphone that converts sound into an electrical signal, such as the K 47 in the U 47 or the CK-12 in the C12.",
+  "section": "studio",
+  "source_url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "term": "Ribbon microphone",
+  "definition": "A mic built around a ribbon element rather than a diaphragm and coil; RCA's bidirectional 44A of 1931 is the classic example.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/technology/1931-harry-f-olson-and-les-anderson-rca-model-44-ribbon-microphone-383622"
+ },
+ {
+  "term": "3-to-1 rule",
+  "definition": "Spacing multiple mics at least three times as far apart as each is from its source, to reduce comb filtering.",
+  "section": "studio",
+  "source_url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "term": "Comb filtering",
+  "definition": "Tonal coloring caused when the same sound reaches a recording by two paths at slightly different times, such as two nearby mics.",
+  "section": "studio",
+  "source_url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "term": "Modeling microphone",
+  "definition": "A mic whose dual-capsule outputs are processed in software to imitate other microphones, with the choice changeable after recording.",
+  "section": "studio",
+  "source_url": "https://www.uaudio.com/blogs/press/universal-audio-announces-asset-purchase-agreement-with-townsend-labs-inc"
+ },
+ {
+  "term": "Unidyne III",
+  "definition": "The Shure dynamic cartridge developed by Ernie Seeler, introduced in the Model 545 in 1959 and used in the SM57 and SM58.",
+  "section": "studio",
+  "source_url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "term": "Presence peak",
+  "definition": "A built-in boost in a mic's upper frequencies, like the 4 kHz peak AKG gave the D112 for kick drum attack.",
+  "section": "studio",
+  "source_url": "https://www.soundonsound.com/reviews/akg-d12vr"
+ },
+ {
+  "term": "Comping",
+  "definition": "Building a final vocal from pieces of several takes; Future skips it: when he does a take, that's the take.",
+  "section": "voice",
+  "source_url": "https://www.soundonsound.com/techniques/inside-track-future-draco"
+ }
+]

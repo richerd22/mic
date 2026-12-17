@@ -1,0 +1,122 @@
+[
+ {
+  "name": "beyerdynamic",
+  "founded": "1924",
+  "place": "Berlin, Germany (rebuilt in Heilbronn after World War II)",
+  "known_for": "M 19 dynamic mic (1939), DT 48 headphones",
+  "owner": "Cosonic Intelligent Technologies (2025)",
+  "source_url": "https://global.beyerdynamic.com/company/about-us/story"
+ },
+ {
+  "name": "Shure",
+  "founded": "1925",
+  "place": "Chicago, Illinois, USA",
+  "known_for": "Unidyne 55, SM57, SM58",
+  "owner": "Not stated",
+  "source_url": "https://www.shure.com/en-US/About-Us/History"
+ },
+ {
+  "name": "Electro-Voice",
+  "founded": "1927",
+  "place": "South Bend, Indiana, USA",
+  "known_for": "RE20, 642 Cardiline, Model 664",
+  "owner": "KEENFINITY Group, owned by Triton (2025)",
+  "source_url": "https://www.electrovoice.com/our-history"
+ },
+ {
+  "name": "Neumann",
+  "founded": "1928",
+  "place": "Berlin, Germany",
+  "known_for": "U 47, U 87",
+  "owner": "Sennheiser Group (since 1991)",
+  "source_url": "https://www.neumann.com/en-us/about-us"
+ },
+ {
+  "name": "Sennheiser",
+  "founded": "1945",
+  "place": "Wennebostel, near Hanover, Germany",
+  "known_for": "MD 82 shotgun (1956), MD 441, Evolution Wireless",
+  "owner": "Led by the Sennheiser family; consumer division sold to Sonova (2022)",
+  "source_url": "https://www.sennheiser.com/en-ie/about-us/our-history"
+ },
+ {
+  "name": "Knowles",
+  "founded": "1946",
+  "place": "Itasca, Illinois, USA (headquarters)",
+  "known_for": "SiSonic MEMS microphones (first shipped 2003)",
+  "owner": "Knowles Corporation; consumer MEMS mic business sold to Syntiant (2024)",
+  "source_url": "https://investor.knowles.com/news/news-details/2024/Knowles-Corporation-Completes-the-Sale-of-Its-Consumer-MEMS-Microphone-Business-to-Syntiant/default.aspx"
+ },
+ {
+  "name": "AKG",
+  "founded": "1947",
+  "place": "Vienna, Austria",
+  "known_for": "Microphones from 1947, headphones from 1949",
+  "owner": "Harman (since 1993 or 1994), part of Samsung since 2017",
+  "source_url": "https://wien.orf.at/v2/news/stories/2799814/"
+ },
+ {
+  "name": "Schoeps",
+  "founded": "1948",
+  "place": "Durlach, Karlsruhe, Germany",
+  "known_for": "Colette modular condenser system (1974)",
+  "owner": "Privately owned; Ulrich Schoeps majority shareholder",
+  "source_url": "https://schoeps.de/en/about-schoeps/company-history.html"
+ },
+ {
+  "name": "Audio-Technica",
+  "founded": "1962",
+  "place": "Shinjuku, Tokyo, Japan",
+  "known_for": "AT-1 cartridge, AT-800 mics (1978), 20 Series with the AT2020 (2004)",
+  "owner": "Family business (Matsushita family)",
+  "source_url": "https://audio-technica.com/en-gb/our-story"
+ },
+ {
+  "name": "RODE (Freedman Electronics)",
+  "founded": "1967",
+  "place": "Sydney, Australia",
+  "known_for": "NT1, VideoMic, RODECaster Pro",
+  "owner": "The Freedman Group, Australian-owned",
+  "source_url": "https://rode.com/en-us/about/about-rode"
+ },
+ {
+  "name": "DPA Microphones",
+  "founded": "1992",
+  "place": "Denmark",
+  "known_for": "4006, 4061 miniature mic, d:facto",
+  "owner": "Not stated; majority stakeholder of Austrian Audio since 2025",
+  "source_url": "https://www.dpamicrophones.com/our-company/"
+ },
+ {
+  "name": "Royer Labs",
+  "founded": "1998",
+  "place": "Burbank, California, USA (headquarters)",
+  "known_for": "R-121 ribbon mic",
+  "owner": "Sounds Great Holdings (March 2026)",
+  "source_url": "https://royerlabs.com/about/"
+ },
+ {
+  "name": "LEWITT",
+  "founded": "2009",
+  "place": "Vienna, Austria",
+  "known_for": "Studio and stage microphones",
+  "owner": "Not stated",
+  "source_url": "https://lewitt-audio.com/about-us"
+ },
+ {
+  "name": "Austrian Audio",
+  "founded": "2017",
+  "place": "Austria",
+  "known_for": "OC818 multi-pattern condenser",
+  "owner": "DPA majority stake (2025)",
+  "source_url": "https://www.soundonsound.com/music-business/austrian-audio-martin-seidl-podcast"
+ },
+ {
+  "name": "Blue Microphones",
+  "founded": "1995",
+  "place": "Westlake Village, California, USA (headquarters, 2018)",
+  "known_for": "Yeti, Snowball USB mics",
+  "owner": "Logitech (2018)",
+  "source_url": "https://www.audioxpress.com/news/logitech-acquires-blue-microphones"
+ }
+]

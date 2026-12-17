@@ -1,0 +1,218 @@
+[
+ {
+  "name": "CMV 3",
+  "maker": "Neumann",
+  "year": 1928,
+  "type": "condenser",
+  "known_for": "The \"Neumann Bottle,\" which Neumann calls the first mass-produced condenser microphone",
+  "source_url": "https://www.neumann.com/en-dk/history-products"
+ },
+ {
+  "name": "44A",
+  "maker": "RCA",
+  "year": 1931,
+  "type": "ribbon",
+  "known_for": "Bidirectional ribbon by Harry Olson and Les Anderson, praised for its smooth tone; Bing Crosby and Bob Hope were photographed working both sides of a 44B",
+  "source_url": "https://www.mixonline.com/technology/1931-harry-f-olson-and-les-anderson-rca-model-44-ribbon-microphone-383622"
+ },
+ {
+  "name": "Unidyne Model 55",
+  "maker": "Shure",
+  "year": 1939,
+  "type": "dynamic",
+  "known_for": "Used Ben Bauer's Uniphase acoustical network; Shure traces the SM58's internal design back to it",
+  "source_url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "name": "U 47",
+  "maker": "Neumann",
+  "year": 1949,
+  "type": "condenser (tube)",
+  "known_for": "Neumann calls it the first switchable-pattern condenser mic (cardioid and omni); made from 1949 to 1965",
+  "source_url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "name": "C12",
+  "maker": "AKG",
+  "year": 1953,
+  "type": "condenser (tube)",
+  "known_for": "Remote-controlled multi-pattern tube mic designed for Austrian radio; 21 were set up for the We Are the World sessions in 1985",
+  "source_url": "https://pro.harman.com/insights/akg/akg-75th-anniversary-retrospective-c-series-microphones-the-evolution-of-a-studio-icon/"
+ },
+ {
+  "name": "D12",
+  "maker": "AKG",
+  "year": 1953,
+  "type": "dynamic",
+  "known_for": "Described by Sound On Sound as the first dynamic cardioid; started as a vocal mic and was taken up by radio, theater and studios",
+  "source_url": "https://www.soundonsound.com/reviews/akg-d12vr"
+ },
+ {
+  "name": "MD 82",
+  "maker": "Sennheiser",
+  "year": 1956,
+  "type": "shotgun",
+  "known_for": "Listed by Sennheiser as the first shotgun microphone",
+  "source_url": "https://newsroom.sennheiser.com/our-history-296698"
+ },
+ {
+  "name": "U 48",
+  "maker": "Neumann",
+  "year": 1957,
+  "type": "condenser (tube)",
+  "known_for": "U 47 variant with cardioid and figure-8; Neumann says Sinatra's famous Capitol mic was actually a U 48",
+  "source_url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "name": "Unidyne III Model 545",
+  "maker": "Shure",
+  "year": 1959,
+  "type": "dynamic",
+  "known_for": "First home of the Unidyne III cartridge; James Brown and Mick Jagger used it at the T.A.M.I. Show in 1964",
+  "source_url": "https://www.shure.com/en-us/insights/the-swiss-army-knife-of-microphones-the-sm57"
+ },
+ {
+  "name": "C24",
+  "maker": "AKG",
+  "year": 1959,
+  "type": "condenser (tube, stereo)",
+  "known_for": "Stereo version of the C12 with two stacked capsules",
+  "source_url": "https://www.mixonline.com/technology/1953-akg-c12-multipattern-tube-microphone-383591"
+ },
+ {
+  "name": "U 67",
+  "maker": "Neumann",
+  "year": 1960,
+  "type": "condenser (tube)",
+  "known_for": "Three-pattern tube mic; Neumann announced a reissue to original specifications in January 2018 at $6,999",
+  "source_url": "https://www.radioworld.com/tech-and-gear/neumann-reissues-u-67"
+ },
+ {
+  "name": "MD 421",
+  "maker": "Sennheiser",
+  "year": 1960,
+  "type": "dynamic",
+  "known_for": "Five-position bass roll-off; a studio staple on toms, guitar cabinets and broadcast",
+  "source_url": "https://www.sennheiser.com/en-au/stories/the-pulse/the-pulse-stories/the-sonic-chameleon-why-the-md-421-remains-an-industry-favorite"
+ },
+ {
+  "name": "ELA M 251",
+  "maker": "Telefunken",
+  "year": 1960,
+  "type": "condenser (tube)",
+  "known_for": "Built around the AKG CK-12 capsule; fewer than 2,000 original ELA M systems are thought to have been made",
+  "source_url": "https://www.prosoundweb.com/telefuken-celebrates-50th-anniversary-of-the-ela-m-251/"
+ },
+ {
+  "name": "SM57",
+  "maker": "Shure",
+  "year": 1965,
+  "type": "dynamic",
+  "known_for": "Snare drums and guitar amps; first used for a US president in 1965, with Lyndon Johnson",
+  "source_url": "https://www.shure.com/en-us/insights/the-swiss-army-knife-of-microphones-the-sm57"
+ },
+ {
+  "name": "SM58",
+  "maker": "Shure",
+  "year": 1966,
+  "type": "dynamic",
+  "known_for": "Handheld vocal counterpart of the SM57 on the Unidyne III cartridge; Shure says it faced discontinuation in 1970",
+  "source_url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "name": "SM5",
+  "maker": "Shure",
+  "year": 1966,
+  "type": "dynamic (broadcast boom)",
+  "known_for": "Broadcast boom dynamic introduced in 1966; its SM5B version was discontinued in 1986",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/the-shure-sm7b-aka-the-sm57-on-steroids-the-history-and-the-facts"
+ },
+ {
+  "name": "U 87",
+  "maker": "Neumann",
+  "year": 1967,
+  "type": "condenser (solid-state)",
+  "known_for": "Transistorized follow-up to the U 67 with a battery option; the U 87 Ai version is still made",
+  "source_url": "https://www.mixonline.com/technology/1967-neumann-u87-383659"
+ },
+ {
+  "name": "RE20",
+  "maker": "Electro-Voice",
+  "year": 1969,
+  "type": "dynamic",
+  "known_for": "Variable-D dynamic that became a favorite for broadcast announcers; marked its 50th anniversary in 2019",
+  "source_url": "https://www.livedesignonline.com/gear/electro-voice-re20-iconic-microphone-turns-50"
+ },
+ {
+  "name": "C414",
+  "maker": "AKG",
+  "year": 1971,
+  "type": "condenser (solid-state)",
+  "known_for": "Multi-pattern condenser; a C414 EB recorded the violins on Michael Jackson's Billie Jean",
+  "source_url": "https://pro.harman.com/insights/akg/akg-75th-anniversary-retrospective-c-series-microphones-the-evolution-of-a-studio-icon/"
+ },
+ {
+  "name": "SM7",
+  "maker": "Shure",
+  "year": 1973,
+  "type": "dynamic",
+  "known_for": "Used on most of Michael Jackson's Thriller vocals; the SM7B is used in broadcast and recording",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/the-shure-sm7b-aka-the-sm57-on-steroids-the-history-and-the-facts"
+ },
+ {
+  "name": "D112",
+  "maker": "AKG",
+  "year": 1986,
+  "type": "dynamic",
+  "known_for": "Kick drum mic with a 4 kHz presence peak for beater attack",
+  "source_url": "https://www.soundonsound.com/reviews/akg-d12vr"
+ },
+ {
+  "name": "AT4033",
+  "maker": "Audio-Technica",
+  "year": 1991,
+  "type": "condenser",
+  "known_for": "Studio condenser Audio-Technica says was named best microphone of the year at the AES convention",
+  "source_url": "https://audio-technica.com/en-gb/our-story"
+ },
+ {
+  "name": "TLM 103",
+  "maker": "Neumann",
+  "year": 1997,
+  "type": "condenser",
+  "known_for": "Conceived, Neumann says, as an affordable alternative to the U 87",
+  "source_url": "https://www.neumann.com/en-dk/history-products"
+ },
+ {
+  "name": "R-121",
+  "maker": "Royer Labs",
+  "year": 1998,
+  "type": "ribbon",
+  "known_for": "David Royer's first ribbon mic, designed in 1997; Royer Labs opened in May 1998",
+  "source_url": "https://royerlabs.com/about/"
+ },
+ {
+  "name": "AT2020",
+  "maker": "Audio-Technica",
+  "year": 2004,
+  "type": "condenser",
+  "known_for": "Home studio condenser used on Billie Eilish's early vocals; Audio-Technica dates the 20 Series to 2004, and it was shown at NAMM in January 2005 at $169 MSRP",
+  "source_url": "https://audio-technica.com/en-gb/our-story"
+ },
+ {
+  "name": "Snowball",
+  "maker": "Blue",
+  "year": 2005,
+  "type": "condenser (USB)",
+  "known_for": "Blue's USB mics, with the later Yeti, became synonymous with amateur podcasting; Logitech bought Blue in 2018",
+  "source_url": "https://techcrunch.com/2023/06/09/blue-owned-the-consumer-podcast-mic-market-now-the-brand-is-being-phased-out"
+ },
+ {
+  "name": "MV7",
+  "maker": "Shure",
+  "year": 2020,
+  "type": "dynamic (USB and XLR)",
+  "known_for": "Shure's first hybrid XLR/USB mic, drawing on SM7B engineering, for podcasting and streaming",
+  "source_url": "https://www.shure.com/en-US/newsroom/shure-mv7-podcast-microphone-takes-recording-and-streaming-to-the-next-level"
+ }
+]

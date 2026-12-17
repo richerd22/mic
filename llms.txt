@@ -1,0 +1,55 @@
+# The Mic: how microphones work - dynamic, condenser and ribbon mics, the SM58, the U47, wireless, podcasting, karaoke and the mic drop
+
+> An independent, cited field guide to the microphone: how mics turn sound into electricity, their history from the telephone to the condenser, studio mics, how the mic changed singing, the stage and the SM58, wireless and spectrum, broadcast and podcasts, karaoke, mic culture and the mics in every phone.
+
+Independent cited field guide, 23,228 words, 237 sources, updated December 2026. Independent. Not affiliated with any maker, label, broadcaster or brand. General information. General information, not legal advice.
+
+## Sections
+- [How a microphone works](https://mic.cold.fyi/basics/): A microphone is a transducer, a device that turns one kind of energy into another: a diaphragm, a thin skin that moves with the air, drives a matching electrical signal. Dynamic mics do it with a coil and a magnet, condensers with a charged capacitor that needs power, ribbons with a strip of foil a few microns thick, and the electret and MEMS (silicon-chip) capsules in phones are condensers that carry their own charge or make it on a chip. From there, four specs decide how a mic behaves in a real room: its polar pattern, or which directions it hears; proximity effect, the bass that builds up close; sensitivity, how much signal it gives; and self-noise, the faint signal it makes on its own.
+- [From the telephone to the condenser](https://mic.cold.fyi/history/): The microphone started as the telephone's transmitter in 1876 and 1877, became practical with carbon in 1878, and was reinvented for broadcasting and recording as a condenser (patented by Bell Labs' E.C. Wente in 1916), a ribbon (RCA, 1931) and a moving-coil dynamic (Western Electric, 1931). Neumann's bottle-shaped CMV 3 of 1928 and its U 47 of 1949 defined the studio condenser, and Shure's Unidyne line ran from the Model 55 of 1939 to the SM58 of 1966. By the late 1960s the electret, phantom power and solid-state mics were all in place.
+- [Mics in the studio](https://mic.cold.fyi/studio/): A handful of microphones built between 1931 and 1973 - the RCA 44, the Neumann U 47, U 67 and U 87, the AKG C12 and C414, the Telefunken ELA M 251, the Shure SM57 and SM7 - still turn up in session after session on vocals, drums and amps. Originals are scarce, the top vintage sales on Reverb's June 2022 list ran from $18,750 to $35,000, and a whole industry of reissues, clones and modeling mics has grown up around chasing the sound for less.
+- [How the mic changed singing](https://mic.cold.fyi/voice/): Before the microphone, a singer had to fill a room or a recording horn; after electrical recording arrived in 1925, a soft voice could carry, and crooners like Rudy Vallee and Bing Crosby built careers on singing close and quiet. Every vocal habit since, from Sinatra's control at Capitol to the pop filter's mesh screen, the pitch-correcting Auto-Tune in a rapper's headphones and the bedroom booth, is a way of working with a mic a few inches from the mouth.
+- [The mic on stage](https://mic.cold.fyi/stage/): The live stage runs on directional dynamic mics, and the Shure SM58, introduced in 1966 and still in production, is the one its maker calls the most recognizable live vocal mic. It nearly got canceled in 1970 before Las Vegas engineers adopted it, and its end-address cardioid design helped push louder systems into bigger rooms. Everything else on stage - monitors, the line check, the theater body mic, the kick drum mic - is about getting a clean voice or instrument into the PA without the PA screaming back.
+- [Wireless mics and the radio spectrum](https://mic.cold.fyi/wireless/): A wireless mic is a small radio transmitter talking to a receiver tuned to the same frequency, and every one of them has to share the airwaves with TV stations, phone networks and every other mic in the building. In the US, mics were pushed out of the 700 MHz band by June 12, 2010 and out of most of the 600 MHz band by July 13, 2020; the UK lost its 700 MHz access on May 1, 2020, and Europe is still deciding what happens to its UHF band after 2030. Big shows survive on frequency coordination - deciding which mic sits on which frequency - which is part math and part diplomacy.
+- [Radio, TV and the podcast mic](https://mic.cold.fyi/broadcast/): Broadcast voices are built as much by the microphone as by the throat. A directional mic swells the low end as a talker leans in, and radio has managed that effect with switchable ribbons since the 1930s and with heavy dynamic (moving-coil) mics like the Electro-Voice RE20 and Shure SM7 since around 1970. Television shrank the mic onto a lapel and hung a shotgun over the set, podcasting gave a 1973 studio dynamic a second life, and loudness rules now decide how loud all of it comes out of the speaker.
+- [Karaoke](https://mic.cold.fyi/karaoke/): Karaoke is a microphone, a backing track and a lyric sheet, and two Japanese men built working versions within four years of each other: Shigeichi Negishi's Music Box in 1967 and Daisuke Inoue's 8JUKE in 1971, neither of them patented. From coin machines in bars it moved into rented rooms in the 1980s, onto laserdisc screens, into more than 25,000 Korean singing rooms and finally into phones, where a streaming app can now pull the singer's voice down on demand.
+- [The mic in culture](https://mic.cold.fyi/culture/): The microphone became a symbol the moment people started fighting over who got to hold it. The hip-hop MC grew out of Bronx DJs talking over records in 1973, the mic drop moved from comedy specials and rap shows to a president's farewell in 2016, and the hot mic has caught world leaders off guard for more than 40 years.
+- [Billions of mics: phones, speakers and the room](https://mic.cold.fyi/everywhere/): MEMS microphones, condenser mics etched into silicon chips, ship by the billion into phones, earbuds, laptops and smart speakers. Grouped into arrays, they let a speaker hear a voice across a loud room and let earbuds cancel the noise around you, and phone and laptop makers now publish how their devices show or cut off the mic.
+- [Who makes microphones](https://mic.cold.fyi/makers/): The big microphone names are old and mostly European, American or Japanese: Beyer in 1924, Shure in 1925, Electro-Voice in 1927, Neumann in 1928, Sennheiser in 1945, AKG in 1947, Audio-Technica in 1962, RODE's parent in 1967. Several of them changed hands in the last decade, and the chips in phones come from a different set of companies entirely.
+
+## Tools and data
+- Microphone types: dynamic, condenser, ribbon, MEMS and the rest: https://mic.cold.fyi/types/ (data https://mic.cold.fyi/types.json)
+- Famous microphones: the models and what each is known for: https://mic.cold.fyi/mics/ (data https://mic.cold.fyi/mics.json)
+- Famous microphone moments: broadcasts, stages, studios and karaoke: https://mic.cold.fyi/moments/ (data https://mic.cold.fyi/moments.json)
+- Who makes microphones: the companies, where they started and who owns them: https://mic.cold.fyi/makers/ (data https://mic.cold.fyi/makers.json)
+- https://mic.cold.fyi/sections.json, https://mic.cold.fyi/sources.json, https://mic.cold.fyi/timeline.json
+- Everything on one page: https://mic.cold.fyi/all/
+
+## Sister guides
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,72 @@
+[
+ {
+  "date": "1925",
+  "label": "Electrical recording arrives",
+  "detail": "Columbia and Victor switch to microphone recording in the summer, and soft-voiced singers come into vogue.",
+  "source_url": "https://adpprod2.library.ucsb.edu/index.php/resources/detail/120",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1929-05",
+  "label": "Vallee's megaphone",
+  "detail": "Rudy Vallee's stage megaphone is inscribed as made between shows at the N.Y. Palace.",
+  "source_url": "https://www.sparkmuseum.org/now-hear-this/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1965",
+  "label": "Shure SM57",
+  "detail": "The Unidyne III dynamic that became a common snare and guitar amp mic.",
+  "source_url": "https://www.shure.com/en-us/insights/the-swiss-army-knife-of-microphones-the-sm57",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1967",
+  "label": "Neumann U 87",
+  "detail": "Solid-state follow-up to the U 67, with a battery option because phantom power was not yet everywhere.",
+  "source_url": "https://www.mixonline.com/technology/1967-neumann-u87-383659",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1969",
+  "label": "Electro-Voice RE20",
+  "detail": "The Variable-D broadcast dynamic debuts.",
+  "source_url": "https://www.livedesignonline.com/gear/electro-voice-re20-iconic-microphone-turns-50",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1982",
+  "label": "Thriller on an SM7",
+  "detail": "Bruce Swedien records most of Michael Jackson's Thriller vocals on a Shure SM7.",
+  "source_url": "https://www.shure.com/en-US/performance-production/louder/the-shure-sm7b-aka-the-sm57-on-steroids-the-history-and-the-facts",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1985",
+  "label": "21 C12s for We Are the World",
+  "detail": "Quincy Jones's A&M sessions use 21 AKG C12s in a U-shaped setup.",
+  "source_url": "https://pro.harman.com/insights/akg/akg-75th-anniversary-retrospective-c-series-microphones-the-evolution-of-a-studio-icon/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1998-10-19",
+  "label": "Cher's Believe",
+  "detail": "The first hit to use Auto-Tune as an audible instrument is released.",
+  "source_url": "https://www.npr.org/2023/10/19/1207028349/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2018-01",
+  "label": "U 67 reissue announced",
+  "detail": "Neumann announces a reissue of the tube U 67, built to original specifications, at $6,999.",
+  "source_url": "https://www.radioworld.com/tech-and-gear/neumann-reissues-u-67",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-06-11",
+  "label": "UA buys Townsend Labs",
+  "detail": "Universal Audio announces it is acquiring the assets of the Sphere modeling mic maker.",
+  "source_url": "https://www.uaudio.com/blogs/press/universal-audio-announces-asset-purchase-agreement-with-townsend-labs-inc",
+  "era": "2000-now"
+ }
+]

@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wireless mics and the radio spectrum | The Mic</title><meta name="description" content="A wireless mic is a small radio transmitter talking to a receiver tuned to the same frequency, and every one of them has to share the airwaves with TV stations, phone networks and every other mic in the building. In the US, mics were pushed out of the 700 MHz band by June 12, 2010 and out of most of"><link rel="canonical" href="https://mic.cold.fyi/wireless/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#111214"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Wireless mics and the radio spectrum | The Mic"><meta property="og:description" content="A wireless mic is a small radio transmitter talking to a receiver tuned to the same frequency, and every one of them has to share the airwaves with TV stations, phone networks and every other mic in the building. In the US, mics were pushed out of the 700 MHz band by June 12, 2010 and out of most of"><meta property="og:url" content="https://mic.cold.fyi/wireless/">
+<meta property="og:image" content="https://mic.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('mic-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Wireless mics and the radio spectrum", "description": "A wireless mic is a small radio transmitter talking to a receiver tuned to the same frequency, and every one of them has to share the airwaves with TV stations, phone networks and every other mic in the building. In the US, mics were pushed out of the 700 MHz band by June 12, 2010 and out of most of", "url": "https://mic.cold.fyi/wireless/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-17", "image": "https://mic.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Mic: how microphones work", "url": "https://mic.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Mic", "item": "https://mic.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "Wireless mics and the radio spectrum", "item": "https://mic.cold.fyi/wireless/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can wireless mics still use the 600 MHz band in the US?", "acceptedAnswer": {"@type": "Answer", "text": "Not most of it. Since July 13, 2020 mics must stay out of 617-652 and 663-698 MHz; licensed mics may use 653-657 MHz and unlicensed mics 614-616 and 657-663 MHz."}}, {"@type": "Question", "name": "Do you need a license for a wireless mic in the US?", "acceptedAnswer": {"@type": "Answer", "text": "Most users operate unlicensed under FCC power limits. Licenses are for broadcast station licensees, networks, cable operators, and sound companies or venues that routinely use 50 or more wireless mics. General information only; the FCC's pages are the current word."}}, {"@type": "Question", "name": "How many frequencies are used at the Super Bowl?", "acceptedAnswer": {"@type": "Answer", "text": "In 2015 the NFL's lead game day coordinator counted about 3,500 frequencies serving about 10,000 radios. For Super Bowl LVII in 2023, nearly 1,000 channels were coordinated."}}]}</script><style>@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-black-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Mic: brushed chrome, a black foam windscreen and an ON AIR red. Heavy grotesk like a studio door sign. The hub's instrument is a pickup-pattern explorer. */
+:root{
+  color-scheme:light;
+  --bg:#f1f1ef; --paper:#fbfbfa; --paper2:#e2e2df; --ink:#111214; --muted:#575a60; --line:rgba(17,18,20,.15); --beam:#d0261c; --beam-ink:#ffffff; --red:#d0261c; --blue:#3a4a63; --link:#b01f16; --hl:#ffe1dc; --glow:rgba(0,0,0,0); --case:#111214; --case2:#1d1f23; --etch:#c9ccd1;
+  --f-display:"Archivo Black","Arial Black","Helvetica Neue",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#111214; --paper:#18191c; --paper2:#222429; --ink:#eef0f2; --muted:#9a9ea6; --line:rgba(238,240,242,.13); --beam:#ff4a3f; --beam-ink:#1a0806; --red:#ff4a3f; --blue:#9fb3d1; --link:#ff8378; --hl:#3d1714; --glow:rgba(0,0,0,0); --case:#0a0b0c; --case2:#141518; --etch:#c9ccd1}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#111214; --paper:#18191c; --paper2:#222429; --ink:#eef0f2; --muted:#9a9ea6; --line:rgba(238,240,242,.13); --beam:#ff4a3f; --beam-ink:#1a0806; --red:#ff4a3f; --blue:#9fb3d1; --link:#ff8378; --hl:#3d1714; --glow:rgba(0,0,0,0); --case:#0a0b0c; --case2:#141518; --etch:#c9ccd1}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.2rem,11vw,7.4rem)/.9 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.pp{max-width:32rem;width:100%;margin:0 auto;display:grid;gap:.8rem}
+#ppc{display:block;width:100%;height:auto;aspect-ratio:1;max-width:100%;background:var(--case);border-radius:50%;box-shadow:0 0 0 6px var(--case2),0 0 0 7px rgba(201,204,209,.35),0 24px 50px rgba(0,0,0,.35);cursor:grab;touch-action:none}
+#ppc:active{cursor:grabbing}
+.pp-ctl{display:grid;gap:.6rem}
+.pp-pat{display:grid;grid-template-columns:repeat(4,1fr);gap:.35rem}
+.pp-pat button{font:600 .7rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.75rem .3rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:3px;cursor:pointer;min-height:2.75rem}
+.pp-pat button[aria-checked="true"]{background:var(--beam);color:var(--beam-ink);border-color:var(--beam)}
+.pp-meter{height:.9rem;background:var(--paper2);border-radius:2px;overflow:hidden}
+#pp-bar{display:block;height:100%;width:50%;background:linear-gradient(90deg,#3bb273 0 65%,#f2c14e 65% 85%,var(--beam) 85%);background-size:var(--mw,32rem) 100%;transition:width .08s linear}
+#pp-db{font:600 .78rem/1 var(--f-mono);letter-spacing:.12em;text-align:right;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){#pp-bar{transition:none}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.5rem,3.8vw,2.5rem)/1.1 var(--f-display);text-transform:none;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.3rem/1.15 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:repeating-linear-gradient(90deg,var(--etch) 0 2px,transparent 2px 6px);background-repeat:no-repeat;background-size:100% 2px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Mic</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">How a microphone works</span><span class="td">11 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From the telephone to the condenser</span><span class="td">9 min</span></a></li><li><a href="/studio/"><span class="tn">03</span><span class="tt">Mics in the studio</span><span class="td">12 min</span></a></li><li><a href="/voice/"><span class="tn">04</span><span class="tt">How the mic changed singing</span><span class="td">8 min</span></a></li><li><a href="/stage/"><span class="tn">05</span><span class="tt">The mic on stage</span><span class="td">9 min</span></a></li><li><a href="/wireless/" aria-current=page class=on><span class="tn">06</span><span class="tt">Wireless mics and the radio spectrum</span><span class="td">9 min</span></a></li><li><a href="/broadcast/"><span class="tn">07</span><span class="tt">Radio, TV and the podcast mic</span><span class="td">9 min</span></a></li><li><a href="/karaoke/"><span class="tn">08</span><span class="tt">Karaoke</span><span class="td">10 min</span></a></li><li><a href="/culture/"><span class="tn">09</span><span class="tt">The mic in culture</span><span class="td">8 min</span></a></li><li><a href="/everywhere/"><span class="tn">10</span><span class="tt">Billions of mics: phones, speakers and the room</span><span class="td">6 min</span></a></li><li><a href="/makers/"><span class="tn">11</span><span class="tt">Who makes microphones</span><span class="td">8 min</span></a></li><li><a href="/types/"><span class="tn">DB</span><span class="tt">Mic types</span><span class="td"></span></a></li><li><a href="/mics/"><span class="tn">DB</span><span class="tt">Microphones</span><span class="td"></span></a></li><li><a href="/moments/"><span class="tn">DB</span><span class="tt">Mic moments</span><span class="td"></span></a></li><li><a href="/makers/"><span class="tn">DB</span><span class="tt">Makers</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">06</span> · about 9 min · updated December 2026</p>
+<h1>Wireless mics and the radio spectrum</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-does-a-wireless-microphone-work">How does a wireless microphone work?</a></li><li><a href="#what-is-frequency-coordination-and-why-do-wireless-mics-interfere-with">What is frequency coordination, and why do wireless mics interfere with each other?</a></li><li><a href="#why-did-wireless-mics-lose-the-700-mhz-band-in-the-us">Why did wireless mics lose the 700 MHz band in the US?</a></li><li><a href="#what-happened-to-wireless-mics-in-the-600-mhz-band">What happened to wireless mics in the 600 MHz band?</a></li><li><a href="#do-you-need-a-license-to-use-a-wireless-mic-in-the-us">Do you need a license to use a wireless mic in the US?</a></li><li><a href="#how-do-the-uk-and-europe-handle-wireless-mic-spectrum">How do the UK and Europe handle wireless mic spectrum?</a></li><li><a href="#what-does-digital-wireless-change">What does digital wireless change?</a></li><li><a href="#how-many-wireless-mics-does-a-broadway-show-use">How many wireless mics does a Broadway show use?</a></li><li><a href="#how-is-wireless-handled-at-the-super-bowl-and-eurovision">How is wireless handled at the Super Bowl and Eurovision?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A wireless mic is a small radio transmitter talking to a receiver tuned to the same frequency, and every one of them has to share the airwaves with TV stations, phone networks and every other mic in the building. In the US, mics were pushed out of the 700 MHz band by June 12, 2010 and out of most of the 600 MHz band by July 13, 2020; the UK lost its 700 MHz access on May 1, 2020, and Europe is still deciding what happens to its UHF band after 2030. Big shows survive on frequency coordination - deciding which mic sits on which frequency - which is part math and part diplomacy.</p>
+<h3 id="how-does-a-wireless-microphone-work">How does a wireless microphone work?<a class="anchor" href="#how-does-a-wireless-microphone-work" aria-label="Link to this">#</a></h3>
+<p>A transmitter in the mic or in a bodypack sends the audio over radio, and a receiver tunes to that frequency, pulls the audio back out and sends it to the desk.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup> In Shure's words, the receiver has to "accept the radio signal from the antennas, tune to the specific frequency being used by the transmitter," then extract the audio.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup> Transmitters come as handhelds and bodypacks.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup></p>
+<p>Two antennas are standard. Virtually all receivers use diversity reception: reflections off walls and floors cause fades that can mean noise or momentary dropouts, so the receiver switches, silently, to whichever antenna is delivering better audio.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup> Better receivers scan the band themselves, find frequencies clear of TV stations and other mics, and set themselves there; on upscale models you sync the transmitter by holding it to an infrared window.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup> Anthony Jones of the Wicked touring crew described that IR pairing in 2011: "You just enter the frequency into the receiver, hold the transmitter next to it."<sup class="fn"><a href="#src-103" data-n="103">103</a></sup></p>
+<p>The idea is older than rock and roll. Shure showed the Vagabond 88 at the Electronic Parts Show in Chicago in 1953; it worked in the 2 MHz band, coupled inductively to an antenna wire run around the edge of the stage, and covered about 500 to 1,000 square feet.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup> Its spec sheet promised up to 12 hours on two hearing-aid batteries, and it retailed at $700, which Shure puts at roughly $8,100 in today's money.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup> Fragile vacuum tubes, a high price and low demand ended production around 1960.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup> Shure's 1950s ads called it "the first practical wireless microphone system ever developed," though the company's own historian points to earlier commercial wireless mics at a British holiday ice show in 1947 and a major league baseball game in 1951.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup></p>
+<p>In Germany, Sennheiser's company history credits Labor W with the Microport, a wireless system for professional TV introduced in 1957 and developed with broadcaster NDR and Telefunken.<sup class="fn"><a href="#src-100" data-n="100">100</a></sup> The first transmitter needed a tube and several batteries; the much smaller transistor SK 1002 pocket transmitter replaced it in 1958, and the Mikroport line, made with Telefunken, transmitted on two channels licensed by the German postal authorities.<sup class="fn"><a href="#src-105" data-n="105">105</a></sup> Sennheiser's SER 20 of 1988 was its first product with a PLL synthesizer, the change that let the Mikroport line move into the UHF (ultra high frequency) band, the same stretch of spectrum as the TV channels wireless mics share today.<sup class="fn"><a href="#src-105" data-n="105">105</a></sup></p>
+<h3 id="what-is-frequency-coordination-and-why-do-wireless-mics-interfere-with">What is frequency coordination, and why do wireless mics interfere with each other?<a class="anchor" href="#what-is-frequency-coordination-and-why-do-wireless-mics-interfere-with" aria-label="Link to this">#</a></h3>
+<p>Coordination is picking a set of frequencies that will not trip over each other or anything else on the air. The trouble is intermodulation. When several radio signals pass through nonlinear circuits, such as a transmitter's output stage or a receiver's input, they generate extra frequencies that were never tuned.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup> Third-order products land at twice one frequency minus the other, so two mics on 590 and 595 MHz can create signals at 585 and 600 MHz, and a third mic parked on either will suffer.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup></p>
+<p>Past two or three transmitters, the products can't be worked out in your head.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup> Shure builds preset compatible frequency groups into its systems and recommends software such as its Wireless Workbench for higher channel counts, and it says most manufacturers keep at least 250 kHz between any third-order product and any working carrier.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup> Intermodulation gets stronger as transmitter power rises and as transmitters get closer together.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup></p>
+<h3 id="why-did-wireless-mics-lose-the-700-mhz-band-in-the-us">Why did wireless mics lose the 700 MHz band in the US?<a class="anchor" href="#why-did-wireless-mics-lose-the-700-mhz-band-in-the-us" aria-label="Link to this">#</a></h3>
+<p>The FCC cleared 698 to 806 MHz for public safety communications and wireless broadband, and wireless mics, in-ear monitors, intercoms and cueing gear had to retune or be replaced by June 12, 2010.<sup class="fn"><a href="#src-107" data-n="107">107</a></sup> The Report and Order was adopted January 14, 2010, and set the deadline at one year after the end of the digital TV transition.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup> It also banned making, importing or selling 700 MHz equipment, required a consumer disclosure at the point of sale, and could force users off within 60 days in markets where a new licensee gave notice it was starting up.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup> The FCC's own list of who had to act ran to theaters, churches, schools, conference centers and theme parks.<sup class="fn"><a href="#src-107" data-n="107">107</a></sup></p>
+<h3 id="what-happened-to-wireless-mics-in-the-600-mhz-band">What happened to wireless mics in the 600 MHz band?<a class="anchor" href="#what-happened-to-wireless-mics-in-the-600-mhz-band" aria-label="Link to this">#</a></h3>
+<p>The government sold it. Bidding in the FCC's broadcast incentive auction ended on March 30, 2017, about a year after it began, with nearly $19.8 billion in proceeds, more than $10 billion of it going to broadcasters who gave up spectrum.<sup class="fn"><a href="#src-109" data-n="109">109</a></sup> The FCC formally closed the auction with a public notice on April 13, 2017.<sup class="fn"><a href="#src-110" data-n="110">110</a></sup> The resulting TV channel repack, finished in 2020, moved nearly 1,200 US stations.<sup class="fn"><a href="#src-111" data-n="111">111</a></sup></p>
+<p>Wireless mics had until July 13, 2020 to leave 617 to 652 MHz and 663 to 698 MHz, and had to stop earlier anywhere a new 600 MHz licensee switched on.<sup class="fn"><a href="#src-112" data-n="112">112</a></sup> In July 2017 the FCC required makers and sellers to include a disclosure with 600 MHz devices saying so, the same approach it took after auctioning the 700 MHz band.<sup class="fn"><a href="#src-113" data-n="113">113</a></sup> Some slivers survived:</p>
+<table>
+<thead>
+<tr>
+<th>Range (MHz)</th>
+<th>Who may use it after July 13, 2020</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Below 608 (TV channels 2-36)</td>
+<td>Licensed and unlicensed mics, secondary to TV</td>
+</tr>
+<tr>
+<td>614-616 (guard band)</td>
+<td>Unlicensed mics</td>
+</tr>
+<tr>
+<td>653-657 (duplex gap)</td>
+<td>Licensed mics</td>
+</tr>
+<tr>
+<td>657-663 (duplex gap)</td>
+<td>Unlicensed mics</td>
+</tr>
+<tr>
+<td>698-806</td>
+<td>Nobody: prohibited since 2010</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: FCC.<sup class="fn"><a href="#src-112" data-n="112">112</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-114" data-n="114">114</a></sup></p>
+<h3 id="do-you-need-a-license-to-use-a-wireless-mic-in-the-us">Do you need a license to use a wireless mic in the US?<a class="anchor" href="#do-you-need-a-license-to-use-a-wireless-mic-in-the-us" aria-label="Link to this">#</a></h3>
+<p>Most users do not; licenses are reserved for specific categories. The FCC lists AM, FM and TV station licensees, broadcast networks, cable operators, and venue owners or professional sound companies that routinely run 50 or more wireless mics.<sup class="fn"><a href="#src-114" data-n="114">114</a></sup> That last group was added by an order adopted May 15, 2014, which expanded Part 74 - the section of FCC rules under which wireless mics can be licensed - to companies and large venues that "routinely use 50 or more wireless microphones," with license terms of up to 10 years; the rules took effect August 13, 2014.<sup class="fn"><a href="#src-115" data-n="115">115</a></sup> Everyone else operates unlicensed, at no more than 50 milliwatts in the TV bands and 20 milliwatts in the 600 MHz guard band and duplex gap.<sup class="fn"><a href="#src-114" data-n="114">114</a></sup> Unlicensed users can also go to 902-928 MHz, 1920-1930 MHz and parts of 2.4 and 5 GHz; licensees get portions of 900 MHz and 1435-1525 MHz, among others.<sup class="fn"><a href="#src-114" data-n="114">114</a></sup> None of this is legal advice; the FCC's pages are the current word.</p>
+<h3 id="how-do-the-uk-and-europe-handle-wireless-mic-spectrum">How do the UK and Europe handle wireless mic spectrum?<a class="anchor" href="#how-do-the-uk-and-europe-handle-wireless-mic-spectrum" aria-label="Link to this">#</a></h3>
+<p>In the UK and Europe, wireless mics fall under PMSE, programme making and special events, and they have lost ground the same way. In the UK, channel 69 (854-862 MHz) was the old home of high-power PMSE until it was cleared for new broadband services; Ofcom named channel 38 (606-614 MHz) as the replacement, with high power kept to 606-608 MHz to protect radio astronomy above it.<sup class="fn"><a href="#src-116" data-n="116">116</a></sup></p>
+<p>The 700 MHz band went next. An Ofcom decision in October 2016 pulled the clearance forward 18 months, and PMSE users were told they "will no longer have access to spectrum in the 700 MHz band from 1 May 2020," with a government-funded grant scheme, run by Ofcom, for equipment owners forced out early.<sup class="fn"><a href="#src-117" data-n="117">117</a></sup> Ofcom finished the clearance program in August 2020; wireless mic users in theater and TV production had to move to new bands.<sup class="fn"><a href="#src-118" data-n="118">118</a></sup></p>
+<p>Across the EU, Decision 2017/899, dated May 17, 2017, required member states to hand 694 to 790 MHz to wireless broadband by June 30, 2020, with up to two years' delay allowed, and kept broadcasting's priority in 470 to 694 MHz "at least until 2030."<sup class="fn"><a href="#src-119" data-n="119">119</a></sup> What comes after 2030 is open. A European Commission report dated July 23, 2026 found a uniform EU-wide answer impractical for now, noted terrestrial TV households falling from about 52.1 million in 2015 to 34.9 million in 2024, and recorded that "most Member States indicate a requirement to use the entire sub-700 MHz band for audio PMSE."<sup class="fn"><a href="#src-120" data-n="120">120</a></sup> Mobile industry stakeholders asked for a primary mobile allocation, and the band is on the provisional agenda for WRC-31, the World Radiocommunication Conference that is expected to review it.<sup class="fn"><a href="#src-120" data-n="120">120</a></sup></p>
+<h3 id="what-does-digital-wireless-change">What does digital wireless change?<a class="anchor" href="#what-does-digital-wireless-change" aria-label="Link to this">#</a></h3>
+<p>Mostly, it packs more channels into less spectrum. Shure's Axient Digital, launched at the NAB Show in 2017, has a High Density mode that raises the channel count from 17 to 47 in a 6 MHz US TV channel and from 23 to 63 in an 8 MHz European one.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup> Shure quotes 2 ms of latency from mic transducer to analog output, and AES-256 encryption.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup> Sennheiser introduced its Digital 9000 in 2012 and the Digital 6000 series in 2017.<sup class="fn"><a href="#src-100" data-n="100">100</a></sup> At Eurovision 2023, Britannia Row's head of engineering, Josh Lloyd, said it let the team "squeeze a lot of channels into reduced spectrum."<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></p>
+<h3 id="how-many-wireless-mics-does-a-broadway-show-use">How many wireless mics does a Broadway show use?<a class="anchor" href="#how-many-wireless-mics-does-a-broadway-show-use" aria-label="Link to this">#</a></h3>
+<p>Dozens, and every one is a coordination problem in a district with dozens of theaters running every night.<sup class="fn"><a href="#src-123" data-n="123">123</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Show</th>
+<th>Year reported</th>
+<th>Wireless reported</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wicked, second North American tour</td>
+<td>2011</td>
+<td>44 Sennheiser SK 5212 bodypacks for the whole cast</td>
+</tr>
+<tr>
+<td>David Byrne's American Utopia, Hudson Theatre</td>
+<td>2019</td>
+<td>48 channels of Shure Axient Digital mics, about 66 packs in daily use</td>
+</tr>
+<tr>
+<td>Moulin Rouge! The Musical, Australia</td>
+<td>2023</td>
+<td>Sennheiser Digital 6000: 36 channels on the spec list, 38 by David Greasley's count</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: SVG, Mix, AudioTechnology.<sup class="fn"><a href="#src-103" data-n="103">103</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-123" data-n="123">123</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-96" data-n="96">96</a></sup></p>
+<p>American Utopia had no cabling on stage, 11 musicians moving the whole show, and a border of hundreds of hanging metal chains that made avoiding dropouts harder.<sup class="fn"><a href="#src-123" data-n="123">123</a></sup> Its rechargeable lithium-ion batteries were loosely estimated to have saved 21,000 AA cells.<sup class="fn"><a href="#src-123" data-n="123">123</a></sup></p>
+<h3 id="how-is-wireless-handled-at-the-super-bowl-and-eurovision">How is wireless handled at the Super Bowl and Eurovision?<a class="anchor" href="#how-is-wireless-handled-at-the-super-bowl-and-eurovision" aria-label="Link to this">#</a></h3>
+<p>At the Super Bowl, the NFL runs it like air traffic control. In 2015 Karl Voss, the league's lead game day coordinator, told Radio World that about 3,500 frequencies served about 10,000 radios; the league has run coordination at the game since 1996, with 10 to 15 coordinators on site during it.<sup class="fn"><a href="#src-124" data-n="124">124</a></sup> Voss dated broadcasters' first use of wireless mics at the game to Super Bowl XXIII in 1989.<sup class="fn"><a href="#src-124" data-n="124">124</a></sup> Unauthorized radios get caught at the checkpoints into secure areas, and Voss said "Ninety-five percent of the people follow the process once they understand it."<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></p>
+<p>For Super Bowl LVII in Glendale, Arizona in 2023, nearly 1,000 channels were coordinated in a city with no vacant TV channels - the "white space" wireless mics usually live in - and requests had to be in the NFL's portal at least five days before kickoff.<sup class="fn"><a href="#src-111" data-n="111">111</a></sup> Professional Wireless Systems RF engineer Cameron Stuckey summed up the job: "There's zero margin of error."<sup class="fn"><a href="#src-111" data-n="111">111</a></sup> At Super Bowl LIV in 2020, Jennifer Lopez and most halftime performers used Shure Axient Digital while Shakira and Bad Bunny ran Sennheiser mics in the 600 MHz range under an STA, a special temporary authority from the FCC.<sup class="fn"><a href="#src-125" data-n="125">125</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-111" data-n="111">111</a></sup> For Super Bowl LVIII in Las Vegas in 2024, Shure reported almost 80 in-ear receiver packs for the halftime principals, band and dancers.<sup class="fn"><a href="#src-126" data-n="126">126</a></sup> At Super Bowl LIX in New Orleans in 2025, Shure says Kendrick Lamar's halftime set used its newly released Axient Digital PSM in-ears, in Professional Wireless Systems' 28th year working the game with ATK Audiotek.<sup class="fn"><a href="#src-127" data-n="127">127</a></sup></p>
+<p>Eurovision is the European equivalent. The 2023 contest in Liverpool, hosted by the UK on behalf of Ukraine, ran on Shure Axient Digital mics and PSM 1000 in-ears supplied through Britannia Row, across 37 delegations and five weeks of production.<sup class="fn"><a href="#src-122" data-n="122">122</a></sup> Head of sound Robert Edwards said the system "performed flawlessly during the entire production period of five weeks."<sup class="fn"><a href="#src-122" data-n="122">122</a></sup> Ofcom allocated 878 frequencies to 17 users across the city for that contest.<sup class="fn"><a href="#src-128" data-n="128">128</a></sup> The rest of a production that size is mapped at <a href="https://showfile.cold.fyi/">showfile.cold.fyi</a>.</p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Can wireless mics still use the 600 MHz band in the US?</dt><dd>Not most of it. Since July 13, 2020 mics must stay out of 617-652 and 663-698 MHz; licensed mics may use 653-657 MHz and unlicensed mics 614-616 and 657-663 MHz.</dd><dt>Do you need a license for a wireless mic in the US?</dt><dd>Most users operate unlicensed under FCC power limits. Licenses are for broadcast station licensees, networks, cable operators, and sound companies or venues that routinely use 50 or more wireless mics. General information only; the FCC&#x27;s pages are the current word.</dd><dt>How many frequencies are used at the Super Bowl?</dt><dd>In 2015 the NFL&#x27;s lead game day coordinator counted about 3,500 frequencies serving about 10,000 radios. For Super Bowl LVII in 2023, nearly 1,000 channels were coordinated.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=mic.cold.fyi%20-%20wireless">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/stage/"><span>Previous</span>The mic on stage</a><a class="nx" href="/broadcast/"><span>Next</span>Radio, TV and the podcast mic</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-96" value="96"><a href="https://www.audiotechnology.com/features/moulin-rouge-the-musical-live" rel="noopener" target="_blank">AudioTechnology: Moulin Rouge! The Musical Live</a></li><li id="src-100" value="100"><a href="https://newsroom.sennheiser.com/our-history-296698" rel="noopener" target="_blank">Sennheiser: Our History</a></li><li id="src-102" value="102"><a href="https://www.shure.com/en-US/insights/diy-wireless-part-3-receivers" rel="noopener" target="_blank">Shure: DIY Wireless, Part 3: Receivers</a></li><li id="src-103" value="103"><a href="https://www.sportsvideo.org/2011/07/19/broadway-smash-wicked-takes-sennheisers-wireless-receivers-and-transmitters-along-for-its-second-north-american-tour/" rel="noopener" target="_blank">Sports Video Group: Broadway Smash Wicked Takes Sennheiser&#x27;s Wireless Receivers and Transmitters Along for its Second North American Tour</a></li><li id="src-104" value="104"><a href="https://www.shure.com/en-US/insights/the-vagabond-88-microphone-wireless-wizardry-before-its-time" rel="noopener" target="_blank">Shure: How Shure Developed the Vagabond &quot;88&quot; as its First Wireless Microphone</a></li><li id="src-105" value="105"><a href="https://www.mixonline.com/technology/sennheiser-celebrates-50-years-wireless-microphones-382643" rel="noopener" target="_blank">Mix: Sennheiser Celebrates 50 Years of Wireless Microphones</a></li><li id="src-106" value="106"><a href="https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion" rel="noopener" target="_blank">Shure: All About Wireless: Intermodulation Distortion</a></li><li id="src-107" value="107"><a href="https://www.fcc.gov/general/wireless-microphone" rel="noopener" target="_blank">FCC: Wireless Microphones</a></li><li id="src-108" value="108"><a href="https://www.federalregister.gov/documents/2010/01/22/2010-1216/revisions-to-rules-authorizing-the-operation-of-low-power-auxiliary-stations-in-the-698-806-mhz-band" rel="noopener" target="_blank">Federal Register: Revisions to Rules Authorizing the Operation of Low Power Auxiliary Stations in the 698-806 MHz Band</a></li><li id="src-109" value="109"><a href="https://www.rcrwireless.com/20170331/5g/fcc-600-mhz-incentive-auction-closes-nearly-19-8b" rel="noopener" target="_blank">RCR Wireless News: FCC 600 MHz incentive auction closes at nearly $19.8B</a></li><li id="src-110" value="110"><a href="https://www.govinfo.gov/content/pkg/FR-2017-05-24/html/2017-10628.htm" rel="noopener" target="_blank">Federal Register (FCC): Incentive Auction Task Force and Media Bureau Announce Procedures for the Post-Incentive Auction Broadcast Transition</a></li><li id="src-111" value="111"><a href="https://www.sportsvideo.org/2023/01/18/super-bowl-lvii-phoenix-state-farm-stadium-raise-rf-coordination-to-new-level/" rel="noopener" target="_blank">Sports Video Group: Super Bowl LVII: Phoenix, State Farm Stadium Raise RF Coordination to New Level</a></li><li id="src-112" value="112"><a href="https://www.fcc.gov/node/228899" rel="noopener" target="_blank">FCC: Transition Period for 600 MHz Band Operations</a></li><li id="src-113" value="113"><a href="https://www.tvtechnology.com/news/fcc-issues-600-mhz-wireless-mic-cessation-disclosure" rel="noopener" target="_blank">TV Tech: FCC Issues 600 MHz Wireless Mic Cessation Disclosure</a></li><li id="src-114" value="114"><a href="https://www.fcc.gov/sites/default/files/operation_of_wireless_microphones.pdf" rel="noopener" target="_blank">FCC: Operation of Wireless Microphones</a></li><li id="src-115" value="115"><a href="https://www.govinfo.gov/content/pkg/FR-2014-07-14/pdf/2014-14865.pdf" rel="noopener" target="_blank">Federal Register: Revisions to Rules Regarding Low Power Auxiliary Stations, Including Wireless Microphones</a></li><li id="src-116" value="116"><a href="https://www.ofcom.org.uk/spectrum/radio-equipment/pmse-channel-38" rel="noopener" target="_blank">Ofcom: Programme Making and Special Events - high power PMSE applications in the lower two megahertz of Channel 38 (606-614 MHz)</a></li><li id="src-117" value="117"><a href="https://www.ofcom.org.uk/spectrum/frequencies/support-pmse-equipment-owners" rel="noopener" target="_blank">Ofcom: Statement: PMSE clearing the 700 MHz band</a></li><li id="src-118" value="118"><a href="https://www.ofcom.org.uk/news-centre/2020/completion-of-the-700-mhz-clearance-programme" rel="noopener" target="_blank">Ofcom: The biggest Ofcom project you&#x27;ve probably never heard of</a></li><li id="src-119" value="119"><a href="https://www.europarl.europa.eu/legislative-train/theme-connected-digital-single-market/file-spectrum-coordination" rel="noopener" target="_blank">European Parliament Legislative Train: Decision on Spectrum coordination</a></li><li id="src-120" value="120"><a href="https://data.consilium.europa.eu/doc/document/ST-12267-2026-INIT/en/pdf" rel="noopener" target="_blank">Council of the European Union: Report from the Commission on the use of the 470-694 MHz (sub-700 MHz) frequency band in the EU</a></li><li id="src-121" value="121"><a href="https://www.shure.com/en-US/newsroom/shure-introduces-axient-digital-wireless-system" rel="noopener" target="_blank">Shure: Shure Introduces Axient Digital Wireless System</a></li><li id="src-122" value="122"><a href="https://www.shure.com/en-US/newsroom/shure-axient-r-digital-runs-the-show-at-eurovision-song-contest-2023" rel="noopener" target="_blank">Shure: Shure Axient Digital Runs the Show at Eurovision Song Contest 2023</a></li><li id="src-123" value="123"><a href="https://www.mixonline.com/live-sound/wrangling-american-utopias-rf-on-broadway" rel="noopener" target="_blank">Mix: Wrangling the RF of David Byrne&#x27;s American Utopia</a></li><li id="src-124" value="124"><a href="https://www.tvtechnology.com/news/super-bowl-rf-3500-frequencies-for-10000-radios" rel="noopener" target="_blank">TV Tech (Radio World): Super Bowl RF: 3,500 Frequencies for 10,000 Radios</a></li><li id="src-125" value="125"><a href="https://www.prosoundweb.com/plan-plan-plan-again-inside-the-wireless-frequency-coordination-effort-at-super-bowl-liv/2/" rel="noopener" target="_blank">ProSoundWeb: Plan, Plan &amp; Plan Again: Inside The Wireless Frequency Coordination Effort At Super Bowl LIV</a></li><li id="src-126" value="126"><a href="https://www.shure.com/en-us/newsroom/shure-wireless-key-to-halftime-show-and-captures-the-big-game-s-biggest-moments" rel="noopener" target="_blank">Shure: Shure Wireless &quot;Key to Halftime Show&quot; and Captures the Big Game&#x27;s Biggest Moments</a></li><li id="src-127" value="127"><a href="https://www.shure.com/es-ES/noticias/shure-wireless-powers-super-bowl-lix" rel="noopener" target="_blank">Shure: Shure Wireless Powers Super Bowl LIX</a></li><li id="src-128" value="128"><a href="https://www.ofcom.org.uk/news-centre/2023/looking-ahead-to-a-summer-of-spectrum" rel="noopener" target="_blank">Ofcom: Looking ahead to a summer of spectrum</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, label, broadcaster or brand named here. General information. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 237 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=mic.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("mic-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["ty", "#types"], ["mi", "#mics"], ["mo", "#moments"], ["ma", "#makers"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the pickup pattern: a mic seen from above, a singer you can drag, and the level the mic hears */
+  var pc = $("ppc");
+  if (pc) {
+    var g = pc.getContext("2d"), W = pc.width, C = W / 2, R = W * .4, pat = "card", sx = C, sy = C - R * .55, drag = false;
+    var dbo = $("pp-db"), bar = $("pp-bar");
+    var P = { card: function (t) { return .5 + .5 * Math.cos(t); }, super: function (t) { return .37 + .63 * Math.cos(t); }, fig8: function (t) { return Math.cos(t); }, omni: function () { return 1; } };
+    function css(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim() || "#ff4a3f"; }
+    function level() {
+      var dx = sx - C, dy = sy - C, d = Math.max(18, Math.hypot(dx, dy)), th = Math.atan2(dx, -dy);
+      var gain = Math.abs(P[pat](th));
+      var db = 20 * Math.log10(Math.max(1e-4, gain)) + 20 * Math.log10((R * .55) / d) - 6;
+      return Math.max(-60, Math.min(6, db));
+    }
+    function draw() {
+      g.clearRect(0, 0, W, W);
+      var red = css("--beam");
+      /* range rings */
+      g.strokeStyle = "rgba(201,204,209,.16)"; g.lineWidth = 1;
+      for (var k = 1; k <= 4; k++) { g.beginPath(); g.arc(C, C, R * k / 4, 0, Math.PI * 2); g.stroke(); }
+      g.beginPath(); g.moveTo(C, C - R); g.lineTo(C, C + R); g.moveTo(C - R, C); g.lineTo(C + R, C); g.stroke();
+      /* pattern */
+      g.beginPath();
+      for (var a = 0; a <= 360; a += 2) {
+        var t = a * Math.PI / 180, r = Math.abs(P[pat](t)) * R, x = C + Math.sin(t) * r, y = C - Math.cos(t) * r;
+        a ? g.lineTo(x, y) : g.moveTo(x, y);
+      }
+      g.closePath(); g.fillStyle = "rgba(255,74,63,.16)"; g.fill(); g.strokeStyle = red; g.lineWidth = 2.5; g.stroke();
+      if (pat === "fig8" || pat === "super") {
+        g.font = "600 13px 'IBM Plex Mono',monospace"; g.fillStyle = "rgba(201,204,209,.55)"; g.textAlign = "center";
+        g.fillText(pat === "fig8" ? "out of phase" : "rear lobe", C, C + R * (pat === "fig8" ? .62 : .42));
+      }
+      /* mic from above */
+      g.fillStyle = "#c9ccd1"; g.beginPath(); g.arc(C, C, 15, 0, Math.PI * 2); g.fill();
+      g.fillStyle = "#2a2d33"; g.fillRect(C - 6, C + 10, 12, 34);
+      g.strokeStyle = "#6b7079"; g.lineWidth = 1;
+      for (var q = -9; q <= 9; q += 4.5) { g.beginPath(); g.moveTo(C - 13, C + q); g.lineTo(C + 13, C + q); g.stroke(); }
+      /* singer */
+      g.fillStyle = "#f4f0ea"; g.beginPath(); g.arc(sx, sy, 13, 0, Math.PI * 2); g.fill();
+      g.strokeStyle = red; g.lineWidth = 2; g.beginPath(); g.arc(sx, sy, 20, 0, Math.PI * 2); g.stroke();
+      var db = level(), pct = Math.max(0, Math.min(100, (db + 60) / 66 * 100));
+      bar.style.width = pct.toFixed(1) + "%"; bar.parentNode.style.setProperty("--mw", bar.parentNode.clientWidth + "px");
+      dbo.textContent = (db <= -59.5 ? "-60" : (db > 0 ? "+" : "") + db.toFixed(0)) + " dB";
+    }
+    function at(e) { var b = pc.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * W, y = (e.clientY - b.top) / b.height * W, dx = x - C, dy = y - C, d = Math.hypot(dx, dy), m = R * 1.05; if (d > m) { x = C + dx / d * m; y = C + dy / d * m; } sx = x; sy = y; draw(); }
+    pc.addEventListener("pointerdown", function (e) { drag = true; pc.setPointerCapture(e.pointerId); at(e); });
+    pc.addEventListener("pointermove", function (e) { if (drag) at(e); });
+    pc.addEventListener("pointerup", function () { drag = false; });
+    pc.addEventListener("keydown", function (e) { var st = 12; if (e.key === "ArrowLeft") sx -= st; else if (e.key === "ArrowRight") sx += st; else if (e.key === "ArrowUp") sy -= st; else if (e.key === "ArrowDown") sy += st; else return; e.preventDefault(); draw(); });
+    pc.tabIndex = 0;
+    document.querySelectorAll(".pp-pat button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        pat = b.getAttribute("data-p");
+        document.querySelectorAll(".pp-pat button").forEach(function (o) { o.setAttribute("aria-checked", o === b ? "true" : "false"); });
+        draw();
+      });
+    });
+    window.addEventListener("resize", draw);
+    draw();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

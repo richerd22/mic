@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why is the Shure SM58 so common on stage?",
+  "a": "Shure built it for broadcast in 1966, nearly dropped it in 1970, then found a market with live sound engineers in Las Vegas. Its Unidyne III cartridge and end-address cardioid design improved gain before feedback, which suited louder systems and bigger venues.",
+  "section": "stage"
+ },
+ {
+  "q": "What is the difference between the SM57 and SM58?",
+  "a": "They use the same Unidyne III cartridge. The SM58 has a ball grille that works as a pop filter for vocals; the SM57 has a smaller grille preferred for instruments.",
+  "section": "stage"
+ },
+ {
+  "q": "Why do sound engineers say check, one two?",
+  "a": "Each word exercises a different part of the frequency range: check the upper mids, one the low mids, two the highs and lows. The voice is a sound source the engineer knows well.",
+  "section": "stage"
+ },
+ {
+  "q": "When were in-ear monitors first used on tour?",
+  "a": "Todd Rundgren's 1985 Utopia tour was the first wedgeless stage, with the band on Marty Garcia's Future Sonics Ear Monitors. Earlier custom in-ears had been made for Stevie Wonder in the late 1970s.",
+  "section": "stage"
+ },
+ {
+  "q": "Where do theater actors wear their microphones?",
+  "a": "Often on the forehead just in front of the hairline, where the distance to the mouth stays constant. Shows also use ear hangers, wig-hidden mics and boom headsets.",
+  "section": "stage"
+ },
+ {
+  "q": "Can wireless mics still use the 600 MHz band in the US?",
+  "a": "Not most of it. Since July 13, 2020 mics must stay out of 617-652 and 663-698 MHz; licensed mics may use 653-657 MHz and unlicensed mics 614-616 and 657-663 MHz.",
+  "section": "wireless"
+ },
+ {
+  "q": "Do you need a license for a wireless mic in the US?",
+  "a": "Most users operate unlicensed under FCC power limits. Licenses are for broadcast station licensees, networks, cable operators, and sound companies or venues that routinely use 50 or more wireless mics. General information only; the FCC's pages are the current word.",
+  "section": "wireless"
+ },
+ {
+  "q": "How many frequencies are used at the Super Bowl?",
+  "a": "In 2015 the NFL's lead game day coordinator counted about 3,500 frequencies serving about 10,000 radios. For Super Bowl LVII in 2023, nearly 1,000 channels were coordinated.",
+  "section": "wireless"
+ }
+]

@@ -1,0 +1,80 @@
+{
+ "title": "The Mic: how microphones work - dynamic, condenser and ribbon mics, the SM58, the U47, wireless, podcasting, karaoke and the mic drop",
+ "description": "An independent, cited field guide to the microphone: how mics turn sound into electricity, their history from the telephone to the condenser, studio mics, how the mic changed singing, the stage and the SM58, wireless and spectrum, broadcast and podcasts, karaoke, mic culture and the mics in every phone.",
+ "paths": [
+  {
+   "who": "Curious how it works",
+   "title": "The capsule",
+   "blurb": "Diaphragms, magnets, patterns and the first mics.",
+   "slugs": [
+    "basics",
+    "history",
+    "everywhere"
+   ]
+  },
+  {
+   "who": "Records music",
+   "title": "The booth",
+   "blurb": "Studio mics, the voice and the stage.",
+   "slugs": [
+    "studio",
+    "voice",
+    "stage"
+   ]
+  },
+  {
+   "who": "Talks for a living",
+   "title": "On air",
+   "blurb": "Broadcast, podcasts, wireless and spectrum.",
+   "slugs": [
+    "broadcast",
+    "wireless",
+    "makers"
+   ]
+  },
+  {
+   "who": "Has held one at 2 a.m.",
+   "title": "The open mic",
+   "blurb": "Karaoke, the MC and the mic drop.",
+   "slugs": [
+    "karaoke",
+    "culture",
+    "voice"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How does a microphone work?",
+   "a": "A thin diaphragm moves with the sound, and that movement is turned into an electrical signal - by a coil moving past a magnet in a dynamic mic, by a changing gap between two charged plates in a condenser, or by a thin metal ribbon in a ribbon mic."
+  },
+  {
+   "q": "What is the difference between a dynamic and a condenser mic?",
+   "a": "A dynamic mic uses a moving coil and a magnet and needs no power. A condenser uses a charged capacitor, carries its own electronics and needs phantom power or a battery."
+  },
+  {
+   "q": "What is phantom power?",
+   "a": "DC power sent up the same cable that carries the audio, usually 48 volts, to run a condenser mic. DPA credits Neumann with inventing it in 1966; Schoeps dates its first phantom-powered mics to 1963 and 1964."
+  },
+  {
+   "q": "What does cardioid mean?",
+   "a": "A heart-shaped pickup pattern: the mic hears best from the front, less from the sides and least from behind, which helps keep a stage monitor out of a vocal mic."
+  },
+  {
+   "q": "What is the proximity effect?",
+   "a": "The bass that builds up as a source moves closer to a directional mic. Singers and radio voices use it on purpose; engineers manage it with distance or a bass roll-off."
+  },
+  {
+   "q": "When did the SM58 come out?",
+   "a": "Shure introduced the SM58 in 1966, a year after the SM57; both use the Unidyne III cartridge Ernie Seeler designed in the late 1950s."
+  },
+  {
+   "q": "Who invented karaoke?",
+   "a": "Two Japanese men built working versions within four years of each other: Shigeichi Negishi's Music Box in 1967 and Daisuke Inoue's 8JUKE in 1971. Japan's government magazine calls the 8JUKE the first karaoke machine."
+  },
+  {
+   "q": "What microphone is in a phone?",
+   "a": "Usually a MEMS mic - a tiny microphone built on a silicon chip. Knowles, which first shipped its SiSonic MEMS mics in 2003, says it had shipped more than 10 billion by 2017."
+  }
+ ]
+}

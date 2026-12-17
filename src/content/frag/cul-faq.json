@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who invented the mic drop?",
+  "a": "No one has settled it. Eddie Murphy says his 1988 Coming to America character did it first, but a December 1977 Sex Pistols clip shows John Lydon dropping the mic earlier.",
+  "section": "culture"
+ },
+ {
+  "q": "What does MC stand for?",
+  "a": "Master of ceremonies. In hip-hop since the 1970s it means the vocalist who raps over the DJ, with slang readings like Microphone Controller and Move the Crowd.",
+  "section": "culture"
+ },
+ {
+  "q": "Why is the Shure 55 called the Elvis mic?",
+  "a": "Shure says Elvis Presley used the 55S whenever possible, including on \"That's All Right\" at Sun in 1954.",
+  "section": "culture"
+ },
+ {
+  "q": "What is a mic check at a protest?",
+  "a": "It starts the human microphone: a crowd repeats a speaker's short phrases so people far away can hear. Occupy Wall Street made it famous in 2011, when protesters had no permit for amplified sound.",
+  "section": "culture"
+ },
+ {
+  "q": "How can I tell if an app is using my phone's microphone?",
+  "a": "On iPhone with iOS 14 or later an orange dot appears. Android shows a status-bar icon and dot, and Quick Settings shows which app is using it.",
+  "section": "everywhere"
+ },
+ {
+  "q": "How many microphones does a smart speaker have?",
+  "a": "The Amazon Echo uses a seven-microphone array and Apple's original HomePod a six-microphone array, paired with beamforming or echo cancellation to hear across a room.",
+  "section": "everywhere"
+ },
+ {
+  "q": "Who owns Neumann?",
+  "a": "Neumann has been part of the Sennheiser Group since 1991. Sennheiser's consumer headphone business was sold to Sonova in 2022.",
+  "section": "makers"
+ },
+ {
+  "q": "Where are Shure SM58 microphones made?",
+  "a": "Shure lists the SM58 among products made at its plants in Juarez, Mexico, where it has manufactured since 1984.",
+  "section": "makers"
+ }
+]

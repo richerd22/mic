@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Dynamic (moving coil)",
+  "how": "A diaphragm and voice coil move in a magnet's field, generating the signal.",
+  "pattern": "Cardioid in single-element designs since the 1939 Unidyne",
+  "used_for": "Live vocals, loud instruments, broadcast",
+  "since": "1877 (Siemens patent); 1931 (Western Electric 618A)",
+  "source_url": "https://www.shure.com/es-MX/articulos/the-history-of-moving-coil-dynamic-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "name": "Large-diaphragm condenser",
+  "how": "A diaphragm of about 1 inch or more and a charged backplate form a capacitor; side-addressed.",
+  "pattern": "Cardioid in the U 87 A, narrowing above 8 kHz and near omni at 125 Hz",
+  "used_for": "Vocals, spoken word, solo instruments",
+  "since": "1928 (Neumann CMV 3, the first mass-produced condenser by Neumann's account)",
+  "source_url": "https://www.neumann.com/en-de/knowledge-base/neumann-im-homestudio/homestudio-academy/difference-between-large-and-small-diaphragm-microphones"
+ },
+ {
+  "name": "Small-diaphragm condenser",
+  "how": "A diaphragm of half an inch or less in a slim, end-addressed pencil body.",
+  "pattern": "Cardioid in the KM 184, holding its shape up to 16 kHz",
+  "used_for": "Classical recording, choirs, ensembles, orchestras",
+  "since": "1950s and 1960s (feasible once mic tubes and low-noise transistors arrived); Neumann KM 53 in 1953",
+  "source_url": "https://www.neumann.com/en-de/knowledge-base/neumann-im-homestudio/homestudio-academy/difference-between-large-and-small-diaphragm-microphones"
+ },
+ {
+  "name": "Ribbon",
+  "how": "A corrugated aluminum strip a few microns thick moves between magnet pole pieces.",
+  "pattern": "Figure-8 in classic designs",
+  "used_for": "Film soundstages, radio, live sound",
+  "since": "1931 (RCA 44A)",
+  "source_url": "https://www.mixonline.com/technology/1931-harry-f-olson-and-les-anderson-rca-model-44-ribbon-microphone-383622"
+ },
+ {
+  "name": "Electret condenser",
+  "how": "A condenser whose film diaphragm carries a permanent charge, so no polarizing voltage is needed.",
+  "pattern": "Not stated",
+  "used_for": "Telephones, hearing aids, camcorders, tape recorders",
+  "since": "1962 (Sessler and West patent filed)",
+  "source_url": "https://lemelson.mit.edu/resources/gerhard-sessler-and-james-west"
+ },
+ {
+  "name": "MEMS",
+  "how": "A silicon diaphragm over a perforated backplate forms a capacitor; an ASIC charge pump supplies bias.",
+  "pattern": "Not stated",
+  "used_for": "Phones, laptops, gaming systems, headsets",
+  "since": "2003 (Knowles first shipped)",
+  "source_url": "https://www.businesswirechina.com/en/news/1720.html"
+ },
+ {
+  "name": "Carbon",
+  "how": "Sound pressure on carbon granules changes their resistance, modulating a battery current.",
+  "pattern": "Not stated",
+  "used_for": "Telephones for about a century, early PA, military",
+  "since": "1878 (Hughes, Edison)",
+  "source_url": "https://www.shure.com/en-EU/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "name": "Crystal (piezoelectric)",
+  "how": "A diaphragm bends a Rochelle salt crystal, which produces a voltage.",
+  "pattern": "Not stated",
+  "used_for": "Public address, home recording, two-way radio, blues harmonica",
+  "since": "1933 (Astatic, commercial)",
+  "source_url": "https://shure.com/en-us/insights/the-history-of-crystal-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "name": "Boundary (PZM)",
+  "how": "A miniature condenser faces a hard surface just above it, so direct and reflected sound add in phase.",
+  "pattern": "Hemispherical",
+  "used_for": "Mounted on or just above a sound-reflecting surface",
+  "since": "1979 (patent filed by Long and Wickersham)",
+  "source_url": "https://patents.google.com/patent/US4361736"
+ },
+ {
+  "name": "Shotgun",
+  "how": "A condenser capsule behind a slotted interference tube that cancels off-axis sound.",
+  "pattern": "Lobar at high frequencies, hypercardioid below",
+  "used_for": "Film sets, sports, press, booms and camera mounts",
+  "since": "Not stated",
+  "source_url": "https://www.shure.com/en-ASIA/insights/choosing-a-shotgun-microphone-the-long-and-short-of-it"
+ },
+ {
+  "name": "Lavalier",
+  "how": "A small clip-on mic worn on clothing or hidden in hair.",
+  "pattern": "Omni, cardioid or supercardioid",
+  "used_for": "Interviews, presentations, video, speaking on stage, theater",
+  "since": "Not stated",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-choose-the-best-lavalier-microphone"
+ },
+ {
+  "name": "Contact",
+  "how": "Picks up the vibrations of the sounding object itself rather than air.",
+  "pattern": "Not applicable",
+  "used_for": "Instruments and objects where airborne sound is unwanted",
+  "since": "Not stated",
+  "source_url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook/Microphone.html"
+ },
+ {
+  "name": "Line microphone (Olson, RCA)",
+  "how": "A long directional design Harry F. Olson patented, which his memoir calls the line or shotgun microphone.",
+  "pattern": "Directional",
+  "used_for": "Not stated",
+  "since": "1941 (Olson patent)",
+  "source_url": "https://www.nasonline.org/wp-content/uploads/2024/06/olson-harry.pdf"
+ },
+ {
+  "name": "Multi-pattern tube condenser",
+  "how": "A tube condenser whose capsule's pattern is switched electrically.",
+  "pattern": "Cardioid and omni, switched electrically",
+  "used_for": "Studio vocals and instruments",
+  "since": "1949 (Neumann U 47)",
+  "source_url": "https://www.neumann.com/en-de/products/historical/u-47"
+ }
+]

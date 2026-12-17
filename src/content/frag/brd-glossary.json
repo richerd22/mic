@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Proximity effect",
+  "definition": "A rise in low-frequency response as a sound source moves closer to a directional microphone; strongest on figure-8, weaker on cardioid, absent on omni.",
+  "section": "broadcast",
+  "source_url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/what-is-the-proximity-effect"
+ },
+ {
+  "term": "Pressure-gradient microphone",
+  "definition": "The class of microphone, including figure-8 and cardioid designs, in which proximity effect occurs; omnidirectional mics do not show it.",
+  "section": "broadcast",
+  "source_url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/what-is-the-proximity-effect"
+ },
+ {
+  "term": "Ribbon (velocity) microphone",
+  "definition": "A mic whose element is a thin metal ribbon in a magnetic field; most ribbons, including the RCA 44-BX, are figure-8.",
+  "section": "broadcast",
+  "source_url": "https://coutant.org/rca44bx/"
+ },
+ {
+  "term": "Figure-8 (bidirectional)",
+  "definition": "A pickup pattern equally sensitive front and back and least sensitive at the sides, top and bottom, which can help reduce loudspeaker feedback.",
+  "section": "broadcast",
+  "source_url": "https://coutant.org/rca44bx/"
+ },
+ {
+  "term": "Variable-D",
+  "definition": "Electro-Voice's design for reducing proximity effect so a talker can work close without piling on bass, used in the RE20.",
+  "section": "broadcast",
+  "source_url": "https://www.electrovoice.com/products/microphone-family-pages/broadcast-interview"
+ },
+ {
+  "term": "Presence boost",
+  "definition": "A treble lift that can be switched in on mics such as the Shure SM7 to bring voices forward; the SM7's switches give flat, bass roll-off, presence boost, or both.",
+  "section": "broadcast",
+  "source_url": "https://www.shure.com/en-EU/insights/50-years-in-the-making-the-rise-of-the-mighty-sm7b"
+ },
+ {
+  "term": "Bass roll-off",
+  "definition": "A low-cut switch that reduces response at the bottom end; on the SM7 it works below 300 Hz.",
+  "section": "broadcast",
+  "source_url": "https://www.shure.com/en-EU/insights/50-years-in-the-making-the-rise-of-the-mighty-sm7b"
+ },
+ {
+  "term": "Lavalier",
+  "definition": "A small mic clipped to clothing; the name comes from early mics hung around a performer's neck like a pendant.",
+  "section": "broadcast",
+  "source_url": "https://thebroadcastbridge.com/content/entry/10160/lavalier-microphones-keep-getting-smaller-and-better"
+ },
+ {
+  "term": "Electret condenser",
+  "definition": "A condenser capsule that carries its own charge; Sony's ECM-50, a peanut-sized electret lavalier usually dated to 1969, shrank the TV mic.",
+  "section": "broadcast",
+  "source_url": "https://thebroadcastbridge.com/content/entry/10160/lavalier-microphones-keep-getting-smaller-and-better"
+ },
+ {
+  "term": "Shotgun microphone",
+  "definition": "A highly directional mic with a slotted interference tube in front of the capsule that cancels sound arriving from the sides.",
+  "section": "broadcast",
+  "source_url": "https://www.sennheiser.com/en-dk/stories/the-pulse/the-pulse-stories/50-years-of-the-sennheiser-mkh-416-the-legendary-mic-celebrates-its-golden-anniversary"
+ },
+ {
+  "term": "ADR",
+  "definition": "Automated dialogue replacement: re-recording an actor's lines in post-production.",
+  "section": "broadcast",
+  "source_url": "https://www.sennheiser.com/en-dk/stories/the-pulse/the-pulse-stories/50-years-of-the-sennheiser-mkh-416-the-legendary-mic-celebrates-its-golden-anniversary"
+ },
+ {
+  "term": "LUFS",
+  "definition": "Loudness units relative to full scale, the unit of measured loudness; EBU R 128 normalizes broadcast audio to -23 LUFS.",
+  "section": "broadcast",
+  "source_url": "https://tech.ebu.ch/loudness"
+ },
+ {
+  "term": "Loudness normalization",
+  "definition": "Adjusting playback so programs hit the same measured loudness; Spotify's default target is -14 LUFS.",
+  "section": "broadcast",
+  "source_url": "https://support.spotify.com/artists/article/loudness-normalization/"
+ },
+ {
+  "term": "CALM Act",
+  "definition": "US law under which the FCC requires TV commercials to have the same average volume as the programs around them, effective December 13, 2012.",
+  "section": "broadcast",
+  "source_url": "https://www.fcc.gov/general/loud-commercials-0"
+ },
+ {
+  "term": "Karaoke",
+  "definition": "From Japanese kara (empty) and okesutora (orchestra): singing live over a recorded backing track.",
+  "section": "karaoke",
+  "source_url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone"
+ },
+ {
+  "term": "Karaoke box",
+  "definition": "A private soundproofed karaoke room rented by the hour; the first, in the mid-1980s, were converted shipping containers.",
+  "section": "karaoke",
+  "source_url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/201806/201806_12_en.html"
+ },
+ {
+  "term": "Noraebang",
+  "definition": "Korean for \"song room\": Korea's karaoke room. The first opened in Busan in 1991.",
+  "section": "karaoke",
+  "source_url": "https://www.koreajoongangdaily.com/lifestyle/sing-sing-a-song-noraebang-turns-20/10858216"
+ },
+ {
+  "term": "8-track cartridge",
+  "definition": "The tape format of the first karaoke machines; Negishi's 1967 Music Box played four 8-track tapes of instrumentals.",
+  "section": "karaoke",
+  "source_url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone"
+ },
+ {
+  "term": "CD+Graphics (CDG)",
+  "definition": "CD+G: audio CDs that carry lyrics as simple on-screen graphics. Much cheaper than laserdisc, they took over karaoke in the mid-1990s.",
+  "section": "karaoke",
+  "source_url": "https://99percentinvisible.org/episode/670-karaoke-videos/"
+ }
+]

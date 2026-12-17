@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1925",
+  "label": "Shure founded",
+  "detail": "S.N. Shure starts the Shure Radio Company in Chicago, selling radio parts kits.",
+  "source_url": "https://www.shure.com/en-US/newsroom/shure-celebrates-100-years-of-audio-innovation",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1928",
+  "label": "Neumann founded in Berlin",
+  "detail": "Georg Neumann's company starts in Berlin; it joins the Sennheiser Group in 1991.",
+  "source_url": "https://www.neumann.com/en-us/about-us",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1945",
+  "label": "Sennheiser founded",
+  "detail": "Fritz Sennheiser founds Laboratorium Wennebostel in a farmhouse near Hanover.",
+  "source_url": "https://www.sennheiser.com/en-ie/about-us/our-history",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1962-04-17",
+  "label": "Audio-Technica founded",
+  "detail": "Hideo Matsushita founds Audio-Technica in a Shinjuku apartment; its first product is the AT-1 cartridge.",
+  "source_url": "https://audio-technica.com/en-gb/our-story",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1963-08-28",
+  "label": "March on Washington",
+  "detail": "King speaks to about 250,000 people; the sabotaged sound system is repaired by the Army Corps of Engineers.",
+  "source_url": "https://constitutioncenter.org/blog/10-fascinating-facts-about-the-i-have-a-dream-speech",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1973-08-11",
+  "label": "Sedgwick Avenue party",
+  "detail": "Kool Herc and Coke La Rock get on the mic with shout-outs, a foundation of MCing.",
+  "source_url": "https://www.rollingstone.com/music/music-features/kool-herc-hip-hop-50-august-11-1973-1234802035/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1984-08-11",
+  "label": "Reagan's sound check",
+  "detail": "A joke during a voice-level test before a radio address is recorded by networks.",
+  "source_url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d263",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1988",
+  "label": "Randy Watson's mic drop",
+  "detail": "Eddie Murphy's character drops the mic in Coming to America; Murphy calls it the first.",
+  "source_url": "https://www.vice.com/en/article/did-eddie-murphy-invent-the-mic-drop/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2011-10",
+  "label": "Occupy's human mic",
+  "detail": "Without an amplification permit, protesters repeat speakers phrase by phrase after a shout of \"Mic check!\"",
+  "source_url": "https://www.aljazeera.com/features/2011/10/10/ows-the-human-mic",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-04-30",
+  "label": "Obama out",
+  "detail": "Obama ends his last White House Correspondents' Dinner by dropping the mic.",
+  "source_url": "https://www.pbs.org/newshour/politics/watch-obama-drops-the-mic-at-final-white-house-correspondents-dinner",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-06",
+  "label": "beyerdynamic sold",
+  "detail": "Cosonic buys beyerdynamic for 122 million euros ($139 million).",
+  "source_url": "https://www.musicbusinessworldwide.com/headphone-maker-beyerdynamic-sold-to-chinas-cosonic-for-139m/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-03",
+  "label": "Royer Labs sold",
+  "detail": "Sounds Great Holdings, a new private equity firm, buys Royer Labs; terms not disclosed.",
+  "source_url": "https://www.mixonline.com/business/royer-labs-acquired",
+  "era": "2000-now"
+ }
+]

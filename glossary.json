@@ -1,0 +1,512 @@
+[
+ {
+  "term": "3-to-1 rule",
+  "definition": "Spacing multiple mics at least three times as far apart as each is from its source, to reduce comb filtering.",
+  "section": "studio",
+  "source_url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "term": "8-track cartridge",
+  "definition": "The tape format of the first karaoke machines; Negishi's 1967 Music Box played four 8-track tapes of instrumentals.",
+  "section": "karaoke",
+  "source_url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone"
+ },
+ {
+  "term": "Active noise cancellation",
+  "definition": "An outward-facing mic and an inward mic measure the noise, and the earbud plays back a signal that cancels it.",
+  "section": "everywhere",
+  "source_url": "https://apple.com/newsroom/2019/10/apple-reveals-new-airpods-pro-available-october-30"
+ },
+ {
+  "term": "ADR",
+  "definition": "Automated dialogue replacement: re-recording an actor's lines in post-production.",
+  "section": "broadcast",
+  "source_url": "https://www.sennheiser.com/en-dk/stories/the-pulse/the-pulse-stories/50-years-of-the-sennheiser-mkh-416-the-legendary-mic-celebrates-its-golden-anniversary"
+ },
+ {
+  "term": "ASIC",
+  "definition": "Application-specific integrated circuit: a custom chip packaged with the MEMS die in a MEMS microphone.",
+  "section": "everywhere",
+  "source_url": "https://www.edge-ai-vision.com/2022/10/an-analysis-of-consumer-mems-microphones/"
+ },
+ {
+  "term": "Auto-Tune",
+  "definition": "Pitch-correction software released by Antares in spring 1997, used both to fix notes and, since Cher's Believe in 1998, as an audible effect.",
+  "section": "voice",
+  "source_url": "https://www.grammy.com/news/dr-andy-hildebrand-honored-recording-academy-special-merit-award"
+ },
+ {
+  "term": "Basket house",
+  "definition": "A pay-what-you-wish venue where performers passed a basket, popular in Greenwich Village because of New York's stricter licensing rules.",
+  "section": "culture",
+  "source_url": "https://blogs.loc.gov/folklife/2014/04/coffeehouses-folk-music-culture-and-counterculture/"
+ },
+ {
+  "term": "Bass roll-off",
+  "definition": "A low-cut switch that reduces response at the bottom end; on the SM7 it works below 300 Hz.",
+  "section": "broadcast",
+  "source_url": "https://www.shure.com/en-EU/insights/50-years-in-the-making-the-rise-of-the-mighty-sm7b"
+ },
+ {
+  "term": "Beamforming",
+  "definition": "Combining several microphones in an array so it responds more strongly to sound from chosen directions.",
+  "section": "everywhere",
+  "source_url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "term": "Bodypack",
+  "definition": "A small wireless transmitter worn on the body and wired to a lavalier or headset mic.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/diy-wireless-part-3-receivers"
+ },
+ {
+  "term": "Broadside array",
+  "definition": "Microphones in a line perpendicular to the wanted sound, summed; it cuts sound from the sides but not the rear.",
+  "section": "everywhere",
+  "source_url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "term": "CALM Act",
+  "definition": "US law under which the FCC requires TV commercials to have the same average volume as the programs around them, effective December 13, 2012.",
+  "section": "broadcast",
+  "source_url": "https://www.fcc.gov/general/loud-commercials-0"
+ },
+ {
+  "term": "Capsule",
+  "definition": "The part of a microphone that converts sound into an electrical signal, such as the K 47 in the U 47 or the CK-12 in the C12.",
+  "section": "studio",
+  "source_url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "term": "Carbon transmitter",
+  "definition": "An early mic in which sound pressure on carbon varies its electrical resistance; its response runs about 300 to 3,000 Hz.",
+  "section": "history",
+  "source_url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook/Microphone.html"
+ },
+ {
+  "term": "Cardioid",
+  "definition": "A heart-shaped, one-directional pickup pattern; the SM58 is cardioid, which helps reduce feedback and background noise.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-in/newsroom/the-shure-sm58-remains-the-sound-of-live-music"
+ },
+ {
+  "term": "CD+Graphics (CDG)",
+  "definition": "CD+G: audio CDs that carry lyrics as simple on-screen graphics. Much cheaper than laserdisc, they took over karaoke in the mid-1990s.",
+  "section": "karaoke",
+  "source_url": "https://99percentinvisible.org/episode/670-karaoke-videos/"
+ },
+ {
+  "term": "Comb filtering",
+  "definition": "Tonal coloring caused when the same sound reaches a recording by two paths at slightly different times, such as two nearby mics.",
+  "section": "studio",
+  "source_url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "term": "Comping",
+  "definition": "Building a final vocal from pieces of several takes; Future skips it: when he does a take, that's the take.",
+  "section": "voice",
+  "source_url": "https://www.soundonsound.com/techniques/inside-track-future-draco"
+ },
+ {
+  "term": "Condenser microphone",
+  "definition": "A mic in which a conductive diaphragm sits close to an electrically charged backplate; sound changes the spacing between them, producing the signal. It needs phantom power or a battery.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Crooning",
+  "definition": "A soft, close, conversational singing style of the late 1920s and 1930s, made possible by the microphone and radio.",
+  "section": "voice",
+  "source_url": "https://daily.jstor.org/the-gender-politics-of-the-first-boy-bands"
+ },
+ {
+  "term": "Diversity reception",
+  "definition": "A receiver with two antennas that switches silently to whichever one delivers better audio, to avoid dropouts.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/diy-wireless-part-3-receivers"
+ },
+ {
+  "term": "Duplex gap",
+  "definition": "A stretch left open inside the US 600 MHz mobile band; 653-657 MHz is for licensed mics and 657-663 MHz for unlicensed.",
+  "section": "wireless",
+  "source_url": "https://www.fcc.gov/node/228899"
+ },
+ {
+  "term": "Dynamic microphone",
+  "definition": "A moving-coil mic: a diaphragm attached to a voice coil moves within a magnet's field and generates the signal, with no power needed.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Electret",
+  "definition": "A dielectric film, such as Teflon, that keeps a permanent electrical polarization, letting a condenser-type mic work without an external polarizing voltage.",
+  "section": "basics",
+  "source_url": "https://lemelson.mit.edu/resources/gerhard-sessler-and-james-west"
+ },
+ {
+  "term": "Electret condenser",
+  "definition": "A condenser capsule that carries its own charge; Sony's ECM-50, a peanut-sized electret lavalier usually dated to 1969, shrank the TV mic.",
+  "section": "broadcast",
+  "source_url": "https://thebroadcastbridge.com/content/entry/10160/lavalier-microphones-keep-getting-smaller-and-better"
+ },
+ {
+  "term": "Electrical recording",
+  "definition": "Recording through a microphone and amplifier instead of an acoustic horn, adopted by Columbia and Victor in summer 1925.",
+  "section": "voice",
+  "source_url": "https://adpprod2.library.ucsb.edu/index.php/resources/detail/120"
+ },
+ {
+  "term": "End-address mic",
+  "definition": "A mic you speak into from the end rather than the side; Shure's 545 of 1959 was its first unidirectional model built that way.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-ASIA/insights/the-unidyne-iii-and-ernie-seeler"
+ },
+ {
+  "term": "Endfire array",
+  "definition": "Microphones in line with the wanted sound, with the rear signal delayed, inverted and summed to form cardioid-type patterns.",
+  "section": "everywhere",
+  "source_url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "term": "Far-field voice processing",
+  "definition": "Picking up speech from across a room, as the Echo's seven-microphone array does with beamforming and echo cancellation.",
+  "section": "everywhere",
+  "source_url": "https://press.aboutamazon.com/uk/2017/4/amazon-makes-the-high-performance-7-mic-voice-processing-technology-from-amazon-echo-available-to-third-party-device-makers"
+ },
+ {
+  "term": "Feedback",
+  "definition": "A loop in which loudspeaker sound re-enters a mic and is amplified again, producing a ring, howl or screech.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "term": "Figure-8 (bidirectional)",
+  "definition": "A pattern equally sensitive front and rear, about 90 degrees each, and least sensitive at the sides.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics?sfid=htst"
+ },
+ {
+  "term": "Floor wedge",
+  "definition": "An angled monitor speaker on the stage floor aimed at a performer; Bill Hanley is credited with the idea, which came to him in 1969.",
+  "section": "stage",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Foldback",
+  "definition": "Sound fed back to performers on stage so they can hear themselves; an early recognized use was a 1961 Judy Garland show.",
+  "section": "stage",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Frequency coordination",
+  "definition": "Choosing a set of wireless frequencies that avoid TV stations, each other and intermodulation products.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion"
+ },
+ {
+  "term": "Gain before feedback",
+  "definition": "How loud a mic can be turned up before the system starts to ring; directional mics and fewer open mics increase it.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "term": "Guard band",
+  "definition": "Spectrum left as a buffer between services; in the US, unlicensed mics may use the 614-616 MHz guard band.",
+  "section": "wireless",
+  "source_url": "https://www.fcc.gov/node/228899"
+ },
+ {
+  "term": "Hardware microphone disconnect",
+  "definition": "A circuit that cuts a device's microphone when the lid or case is closed, independent of software.",
+  "section": "everywhere",
+  "source_url": "https://support.apple.com/guide/security/secbbd20b00b/web"
+ },
+ {
+  "term": "High Density mode",
+  "definition": "A Shure Axient Digital setting that fits up to 47 channels in a 6 MHz TV channel or 63 in an 8 MHz one.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/newsroom/shure-introduces-axient-digital-wireless-system"
+ },
+ {
+  "term": "Hootenanny",
+  "definition": "What Greenwich Village coffeehouses such as Gerde's Folk City called their open mic events.",
+  "section": "culture",
+  "source_url": "https://dsps.lib.uiowa.edu/downtownpopunderground/place/gerdes-folk-city/"
+ },
+ {
+  "term": "Hot mic",
+  "definition": "A live microphone that records or broadcasts remarks the speaker believed were private.",
+  "section": "culture",
+  "source_url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d263"
+ },
+ {
+  "term": "Human microphone (people's mic)",
+  "definition": "A crowd repeating a speaker's words phrase by phrase so people far away can hear, started with a shout of \"Mic check!\"",
+  "section": "culture",
+  "source_url": "https://www.aljazeera.com/features/2011/10/10/ows-the-human-mic"
+ },
+ {
+  "term": "Hypercardioid",
+  "definition": "A pattern with a 105-degree front pickup angle and its null at 110 degrees, narrower at the front than a supercardioid.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics?sfid=htst"
+ },
+ {
+  "term": "In-ear monitor (IEM)",
+  "definition": "Earpieces carrying a personal monitor mix in place of floor speakers; Todd Rundgren's 1985 Utopia tour was the first wedgeless stage.",
+  "section": "stage",
+  "source_url": "https://www.mixonline.com/technology/1985-future-sonics-ear-monitors-first-ear-monitoring-system-383726"
+ },
+ {
+  "term": "Interference tube",
+  "definition": "The slotted tube in front of a shotgun mic's capsule; off-axis sound entering the slots arrives out of phase and cancels.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-ASIA/insights/choosing-a-shotgun-microphone-the-long-and-short-of-it"
+ },
+ {
+  "term": "Intermodulation (IM)",
+  "definition": "Unwanted extra frequencies created when several radio signals pass through nonlinear circuits; third-order products sit at twice one frequency minus another.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion"
+ },
+ {
+  "term": "Karaoke",
+  "definition": "From Japanese kara (empty) and okesutora (orchestra): singing live over a recorded backing track.",
+  "section": "karaoke",
+  "source_url": "https://spectrum.ieee.org/karaoke-machine-ieee-milestone"
+ },
+ {
+  "term": "Karaoke box",
+  "definition": "A private soundproofed karaoke room rented by the hour; the first, in the mid-1980s, were converted shipping containers.",
+  "section": "karaoke",
+  "source_url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/201806/201806_12_en.html"
+ },
+ {
+  "term": "Lavalier",
+  "definition": "A small clip-on or lapel mic; the name comes from the French for a pendant necklace.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-choose-the-best-lavalier-microphone"
+ },
+ {
+  "term": "Line check",
+  "definition": "Speaking into each mic before a show; engineers say check, one two because the sounds cover different frequency ranges.",
+  "section": "stage",
+  "source_url": "https://www.prosoundweb.com/on-three-you-lift-methods-behind-the-madness/"
+ },
+ {
+  "term": "Loudness normalization",
+  "definition": "Adjusting playback so programs hit the same measured loudness; Spotify's default target is -14 LUFS.",
+  "section": "broadcast",
+  "source_url": "https://support.spotify.com/artists/article/loudness-normalization/"
+ },
+ {
+  "term": "LUFS",
+  "definition": "Loudness units relative to full scale, the unit of measured loudness; EBU R 128 normalizes broadcast audio to -23 LUFS.",
+  "section": "broadcast",
+  "source_url": "https://tech.ebu.ch/loudness"
+ },
+ {
+  "term": "MC (emcee)",
+  "definition": "Master of ceremonies; in hip-hop since the 1970s, a vocalist who raps over a DJ's mixing and scratching.",
+  "section": "culture",
+  "source_url": "https://www.blackpast.org/aah/mc-emcee-master-ceremonies"
+ },
+ {
+  "term": "MEMS microphone",
+  "definition": "A silicon microphone in which a compliant diaphragm and a rigid perforated backplate form a capacitor, paired with an ASIC that supplies bias and buffers the signal.",
+  "section": "basics",
+  "source_url": "https://www.knowles.com/docs/default-source/default-document-library/sisonic-design-guide.pdf?sfvrsn=6"
+ },
+ {
+  "term": "Mic drop",
+  "definition": "An emphatic gesture closing a notable performance, often by literally dropping the microphone; Merriam-Webster added it in September 2023.",
+  "section": "culture",
+  "source_url": "https://www.merriam-webster.com/wordplay/what-does-mic-drop-mean"
+ },
+ {
+  "term": "Modeling microphone",
+  "definition": "A mic whose dual-capsule outputs are processed in software to imitate other microphones, with the choice changeable after recording.",
+  "section": "studio",
+  "source_url": "https://www.uaudio.com/blogs/press/universal-audio-announces-asset-purchase-agreement-with-townsend-labs-inc"
+ },
+ {
+  "term": "Noraebang",
+  "definition": "Korean for \"song room\": Korea's karaoke room. The first opened in Busan in 1991.",
+  "section": "karaoke",
+  "source_url": "https://www.koreajoongangdaily.com/lifestyle/sing-sing-a-song-noraebang-turns-20/10858216"
+ },
+ {
+  "term": "Open mic",
+  "definition": "A night when any performer who signs up gets a turn on stage; most folk coffeehouses hold one, or a concert, at least one evening a week.",
+  "section": "culture",
+  "source_url": "https://blogs.loc.gov/folklife/2014/04/coffeehouses-folk-music-culture-and-counterculture/"
+ },
+ {
+  "term": "OTC hearing aid",
+  "definition": "A US category of hearing aid for adults with perceived mild to moderate hearing loss, sold without exam, prescription or fitting.",
+  "section": "everywhere",
+  "source_url": "https://www.nidcd.nih.gov/about/nidcd-director-message/fdas-new-category-hearing-aids-advances-hearing-health-care"
+ },
+ {
+  "term": "Part 74",
+  "definition": "The FCC rule part under which wireless mics can be licensed; since 2014 it includes sound companies and venues that routinely use 50 or more.",
+  "section": "wireless",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2014-07-14/pdf/2014-14865.pdf"
+ },
+ {
+  "term": "Phantom power",
+  "definition": "DC power sent to a condenser mic down its own cable; Neumann introduced 48-volt phantom powering in 1966.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/technology/1967-neumann-u87-383659"
+ },
+ {
+  "term": "Phantom power (P48)",
+  "definition": "The standard DC supply for condenser mics over XLR: +48 volts, plus or minus 4 volts, on pins 2 and 3, with pin 1 at 0 volts, defined in IEC 61938.",
+  "section": "basics",
+  "source_url": "https://dpamicrophones.com/mic-university/know-the-basics-about-phantom-power"
+ },
+ {
+  "term": "Piezoelectric (crystal) microphone",
+  "definition": "A mic in which a bent crystal, originally Rochelle salt, produces a voltage; Rochelle salt was vulnerable to heat and humidity.",
+  "section": "history",
+  "source_url": "https://shure.com/en-us/insights/the-history-of-crystal-microphones-and-artifacts-from-the-shure-archives"
+ },
+ {
+  "term": "Plosive",
+  "definition": "A consonant such as P or B that releases a blast of air, which can thump or overload a microphone at close range.",
+  "section": "voice",
+  "source_url": "https://www.soundonsound.com/sound-advice/pop-shields-why-you-need-them"
+ },
+ {
+  "term": "PMSE",
+  "definition": "Programme making and special events: the UK and European term for wireless mics, in-ears and similar production radio.",
+  "section": "wireless",
+  "source_url": "https://www.ofcom.org.uk/spectrum/radio-equipment/pmse-channel-38"
+ },
+ {
+  "term": "Polar pattern",
+  "definition": "The shape of a mic's pickup - cardioid, omni or figure-8; the AKG C12 could select nine.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/technology/1953-akg-c12-multipattern-tube-microphone-383591"
+ },
+ {
+  "term": "Pop filter (pop shield)",
+  "definition": "A fabric or metal mesh screen set a few inches in front of a mic that breaks up plosive air blasts while letting sound through.",
+  "section": "voice",
+  "source_url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/how-to-protect-your-microphone-against-pops"
+ },
+ {
+  "term": "Presence boost",
+  "definition": "A treble lift that can be switched in on mics such as the Shure SM7 to bring voices forward; the SM7's switches give flat, bass roll-off, presence boost, or both.",
+  "section": "broadcast",
+  "source_url": "https://www.shure.com/en-EU/insights/50-years-in-the-making-the-rise-of-the-mighty-sm7b"
+ },
+ {
+  "term": "Presence peak",
+  "definition": "A built-in boost in a mic's upper frequencies, like the 4 kHz peak AKG gave the D112 for kick drum attack.",
+  "section": "studio",
+  "source_url": "https://www.soundonsound.com/reviews/akg-d12vr"
+ },
+ {
+  "term": "Pressure zone microphone (PZM)",
+  "definition": "A boundary mic with a miniature condenser mounted face-down just above a surface, so direct and reflected sound add in phase.",
+  "section": "basics",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/audio/pzm.html"
+ },
+ {
+  "term": "Pressure-gradient microphone",
+  "definition": "The class of microphone, including figure-8 and cardioid designs, in which proximity effect occurs; omnidirectional mics do not show it.",
+  "section": "broadcast",
+  "source_url": "https://www.neumann.com/en-be/knowledge-base/neumann-im-homestudio/homestudio-academy/what-is-the-proximity-effect"
+ },
+ {
+  "term": "Privacy indicator",
+  "definition": "A status-bar icon or dot showing that an app is using the microphone or camera.",
+  "section": "everywhere",
+  "source_url": "https://source.android.com/docs/core/permissions/privacy-indicators"
+ },
+ {
+  "term": "Proximity effect",
+  "definition": "The bass boost a directional microphone adds as the source moves closer, noticeable within about 2 feet.",
+  "section": "voice",
+  "source_url": "https://music.arts.uci.edu/dobrian/w14/music151/shuremicrophonetechniques.pdf"
+ },
+ {
+  "term": "Punch-in",
+  "definition": "Recording over one section of a take, starting just before a mistake and stopping just after, a fix that dates from the early magnetic tape era.",
+  "section": "voice",
+  "source_url": "https://www.bmi.com/news/entry/punch-in-primer"
+ },
+ {
+  "term": "Ribbon (velocity) microphone",
+  "definition": "A mic whose element is a thin metal ribbon in a magnetic field; most ribbons, including the RCA 44-BX, are figure-8.",
+  "section": "broadcast",
+  "source_url": "https://coutant.org/rca44bx/"
+ },
+ {
+  "term": "Ribbon microphone",
+  "definition": "A mic built around a ribbon element rather than a diaphragm and coil; RCA's bidirectional 44A of 1931 is the classic example.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/technology/1931-harry-f-olson-and-les-anderson-rca-model-44-ribbon-microphone-383622"
+ },
+ {
+  "term": "Ringing out",
+  "definition": "Raising a system's level until it feeds back, cutting that frequency about 3 dB on a graphic EQ, and repeating.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "term": "Self-noise",
+  "definition": "The signal a microphone produces by itself with no sound source present, usually stated as an A-weighted equivalent noise level in dB.",
+  "section": "basics",
+  "source_url": "https://www.dpamicrophones.com/mic-university/the-basics-about-noise-in-mics"
+ },
+ {
+  "term": "Shotgun microphone",
+  "definition": "A highly directional mic with a slotted interference tube in front of the capsule that cancels sound arriving from the sides.",
+  "section": "broadcast",
+  "source_url": "https://www.sennheiser.com/en-dk/stories/the-pulse/the-pulse-stories/50-years-of-the-sennheiser-mkh-416-the-legendary-mic-celebrates-its-golden-anniversary"
+ },
+ {
+  "term": "Supercardioid",
+  "definition": "A pattern with a 115-degree front pickup angle and its null at 125 degrees.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Transducer",
+  "definition": "A device that converts one form of energy into another; a microphone converts acoustic energy into electrical energy.",
+  "section": "basics",
+  "source_url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+ },
+ {
+  "term": "Tube (valve) microphone",
+  "definition": "A condenser mic with a vacuum tube amplifier inside, such as the U 47 with its Telefunken VF 14 tube.",
+  "section": "studio",
+  "source_url": "https://www.neumann.com/en/products/historical/u-47"
+ },
+ {
+  "term": "Unidyne",
+  "definition": "Shure's family of unidirectional moving-coil cartridges; the Unidyne III went into the SM57 and SM58.",
+  "section": "makers",
+  "source_url": "https://www.shure.com/en-US/About-Us/History"
+ },
+ {
+  "term": "Unidyne III",
+  "definition": "The Shure dynamic cartridge developed by Ernie Seeler, introduced in the Model 545 in 1959 and used in the SM57 and SM58.",
+  "section": "studio",
+  "source_url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "term": "Uniphase",
+  "definition": "Benjamin Bauer's acoustic network, begun in 1937, that gave a single moving-coil element a cardioid pattern in Shure's Unidyne.",
+  "section": "history",
+  "source_url": "https://www.shure.com/en-US/insights/10-things-might-not-know-sm58"
+ },
+ {
+  "term": "Variable-D",
+  "definition": "Electro-Voice's design for reducing proximity effect so a talker can work close without piling on bass, used in the RE20.",
+  "section": "broadcast",
+  "source_url": "https://www.electrovoice.com/products/microphone-family-pages/broadcast-interview"
+ }
+]

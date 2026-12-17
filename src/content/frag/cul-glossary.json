@@ -1,0 +1,110 @@
+[
+ {
+  "term": "MC (emcee)",
+  "definition": "Master of ceremonies; in hip-hop since the 1970s, a vocalist who raps over a DJ's mixing and scratching.",
+  "section": "culture",
+  "source_url": "https://www.blackpast.org/aah/mc-emcee-master-ceremonies"
+ },
+ {
+  "term": "Mic drop",
+  "definition": "An emphatic gesture closing a notable performance, often by literally dropping the microphone; Merriam-Webster added it in September 2023.",
+  "section": "culture",
+  "source_url": "https://www.merriam-webster.com/wordplay/what-does-mic-drop-mean"
+ },
+ {
+  "term": "Open mic",
+  "definition": "A night when any performer who signs up gets a turn on stage; most folk coffeehouses hold one, or a concert, at least one evening a week.",
+  "section": "culture",
+  "source_url": "https://blogs.loc.gov/folklife/2014/04/coffeehouses-folk-music-culture-and-counterculture/"
+ },
+ {
+  "term": "Hootenanny",
+  "definition": "What Greenwich Village coffeehouses such as Gerde's Folk City called their open mic events.",
+  "section": "culture",
+  "source_url": "https://dsps.lib.uiowa.edu/downtownpopunderground/place/gerdes-folk-city/"
+ },
+ {
+  "term": "Basket house",
+  "definition": "A pay-what-you-wish venue where performers passed a basket, popular in Greenwich Village because of New York's stricter licensing rules.",
+  "section": "culture",
+  "source_url": "https://blogs.loc.gov/folklife/2014/04/coffeehouses-folk-music-culture-and-counterculture/"
+ },
+ {
+  "term": "Human microphone (people's mic)",
+  "definition": "A crowd repeating a speaker's words phrase by phrase so people far away can hear, started with a shout of \"Mic check!\"",
+  "section": "culture",
+  "source_url": "https://www.aljazeera.com/features/2011/10/10/ows-the-human-mic"
+ },
+ {
+  "term": "Hot mic",
+  "definition": "A live microphone that records or broadcasts remarks the speaker believed were private.",
+  "section": "culture",
+  "source_url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d263"
+ },
+ {
+  "term": "MEMS microphone",
+  "definition": "A microphone built on a silicon chip, usually capacitive, with a movable membrane beside one or two backplates.",
+  "section": "everywhere",
+  "source_url": "https://www.edge-ai-vision.com/2022/10/an-analysis-of-consumer-mems-microphones/"
+ },
+ {
+  "term": "ASIC",
+  "definition": "Application-specific integrated circuit: a custom chip packaged with the MEMS die in a MEMS microphone.",
+  "section": "everywhere",
+  "source_url": "https://www.edge-ai-vision.com/2022/10/an-analysis-of-consumer-mems-microphones/"
+ },
+ {
+  "term": "Beamforming",
+  "definition": "Combining several microphones in an array so it responds more strongly to sound from chosen directions.",
+  "section": "everywhere",
+  "source_url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "term": "Broadside array",
+  "definition": "Microphones in a line perpendicular to the wanted sound, summed; it cuts sound from the sides but not the rear.",
+  "section": "everywhere",
+  "source_url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "term": "Endfire array",
+  "definition": "Microphones in line with the wanted sound, with the rear signal delayed, inverted and summed to form cardioid-type patterns.",
+  "section": "everywhere",
+  "source_url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf"
+ },
+ {
+  "term": "Far-field voice processing",
+  "definition": "Picking up speech from across a room, as the Echo's seven-microphone array does with beamforming and echo cancellation.",
+  "section": "everywhere",
+  "source_url": "https://press.aboutamazon.com/uk/2017/4/amazon-makes-the-high-performance-7-mic-voice-processing-technology-from-amazon-echo-available-to-third-party-device-makers"
+ },
+ {
+  "term": "Active noise cancellation",
+  "definition": "An outward-facing mic and an inward mic measure the noise, and the earbud plays back a signal that cancels it.",
+  "section": "everywhere",
+  "source_url": "https://apple.com/newsroom/2019/10/apple-reveals-new-airpods-pro-available-october-30"
+ },
+ {
+  "term": "Privacy indicator",
+  "definition": "A status-bar icon or dot showing that an app is using the microphone or camera.",
+  "section": "everywhere",
+  "source_url": "https://source.android.com/docs/core/permissions/privacy-indicators"
+ },
+ {
+  "term": "Hardware microphone disconnect",
+  "definition": "A circuit that cuts a device's microphone when the lid or case is closed, independent of software.",
+  "section": "everywhere",
+  "source_url": "https://support.apple.com/guide/security/secbbd20b00b/web"
+ },
+ {
+  "term": "OTC hearing aid",
+  "definition": "A US category of hearing aid for adults with perceived mild to moderate hearing loss, sold without exam, prescription or fitting.",
+  "section": "everywhere",
+  "source_url": "https://www.nidcd.nih.gov/about/nidcd-director-message/fdas-new-category-hearing-aids-advances-hearing-health-care"
+ },
+ {
+  "term": "Unidyne",
+  "definition": "Shure's family of unidirectional moving-coil cartridges; the Unidyne III went into the SM57 and SM58.",
+  "section": "makers",
+  "source_url": "https://www.shure.com/en-US/About-Us/History"
+ }
+]

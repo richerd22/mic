@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Shure: 10 Things You Might Not Know About the SM58",
+  "url": "https://www.shure.com/en-us/insights/10-things-might-not-know-sm58",
+  "why": "Shure's corporate historian on how the SM58 nearly died and why it didn't."
+ },
+ {
+  "title": "ProSoundWeb: Hear At Last: A History Of Stage Monitoring",
+  "url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/",
+  "why": "A working monitor engineer's history from foldback to in-ears."
+ },
+ {
+  "title": "Shure: How to Control Feedback in a Sound System",
+  "url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system",
+  "why": "Plain causes and fixes for feedback, including how to ring out a system."
+ },
+ {
+  "title": "FCC: Operation of Wireless Microphones",
+  "url": "https://www.fcc.gov/sites/default/files/operation_of_wireless_microphones.pdf",
+  "why": "The FCC's own list of where US wireless mics can operate after 2020."
+ },
+ {
+  "title": "Shure: All About Wireless: Intermodulation Distortion",
+  "url": "https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion",
+  "why": "Why wireless frequencies have to be calculated, not just picked."
+ },
+ {
+  "title": "TV Tech: Super Bowl RF: 3,500 Frequencies for 10,000 Radios",
+  "url": "https://www.tvtechnology.com/news/super-bowl-rf-3500-frequencies-for-10000-radios",
+  "why": "Inside the NFL's game-day frequency coordination."
+ }
+]

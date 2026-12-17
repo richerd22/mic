@@ -1,0 +1,116 @@
+[
+ {
+  "term": "End-address mic",
+  "definition": "A mic you speak into from the end rather than the side; Shure's 545 of 1959 was its first unidirectional model built that way.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-ASIA/insights/the-unidyne-iii-and-ernie-seeler"
+ },
+ {
+  "term": "Cardioid",
+  "definition": "A heart-shaped, one-directional pickup pattern; the SM58 is cardioid, which helps reduce feedback and background noise.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-in/newsroom/the-shure-sm58-remains-the-sound-of-live-music"
+ },
+ {
+  "term": "Presence peak",
+  "definition": "A rise in a mic's upper-mid response; Ernie Seeler considered it a flaw, and it became the signature sound of the Unidyne III family.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-ASIA/insights/the-unidyne-iii-and-ernie-seeler"
+ },
+ {
+  "term": "Gain before feedback",
+  "definition": "How loud a mic can be turned up before the system starts to ring; directional mics and fewer open mics increase it.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "term": "Feedback",
+  "definition": "A loop in which loudspeaker sound re-enters a mic and is amplified again, producing a ring, howl or screech.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "term": "Ringing out",
+  "definition": "Raising a system's level until it feeds back, cutting that frequency about 3 dB on a graphic EQ, and repeating.",
+  "section": "stage",
+  "source_url": "https://www.shure.com/en-US/insights/how-to-control-feedback-in-a-sound-system"
+ },
+ {
+  "term": "Foldback",
+  "definition": "Sound fed back to performers on stage so they can hear themselves; an early recognized use was a 1961 Judy Garland show.",
+  "section": "stage",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "Floor wedge",
+  "definition": "An angled monitor speaker on the stage floor aimed at a performer; Bill Hanley is credited with the idea, which came to him in 1969.",
+  "section": "stage",
+  "source_url": "https://www.prosoundweb.com/hear-at-last-a-history-of-stage-monitoring/"
+ },
+ {
+  "term": "In-ear monitor (IEM)",
+  "definition": "Earpieces carrying a personal monitor mix in place of floor speakers; Todd Rundgren's 1985 Utopia tour was the first wedgeless stage.",
+  "section": "stage",
+  "source_url": "https://www.mixonline.com/technology/1985-future-sonics-ear-monitors-first-ear-monitoring-system-383726"
+ },
+ {
+  "term": "Line check",
+  "definition": "Speaking into each mic before a show; engineers say check, one two because the sounds cover different frequency ranges.",
+  "section": "stage",
+  "source_url": "https://www.prosoundweb.com/on-three-you-lift-methods-behind-the-madness/"
+ },
+ {
+  "term": "Bodypack",
+  "definition": "A small wireless transmitter worn on the body and wired to a lavalier or headset mic.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/diy-wireless-part-3-receivers"
+ },
+ {
+  "term": "Diversity reception",
+  "definition": "A receiver with two antennas that switches silently to whichever one delivers better audio, to avoid dropouts.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/diy-wireless-part-3-receivers"
+ },
+ {
+  "term": "Intermodulation (IM)",
+  "definition": "Unwanted extra frequencies created when several radio signals pass through nonlinear circuits; third-order products sit at twice one frequency minus another.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion"
+ },
+ {
+  "term": "Frequency coordination",
+  "definition": "Choosing a set of wireless frequencies that avoid TV stations, each other and intermodulation products.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/insights/all-about-wireless-intermodulation-distortion"
+ },
+ {
+  "term": "Duplex gap",
+  "definition": "A stretch left open inside the US 600 MHz mobile band; 653-657 MHz is for licensed mics and 657-663 MHz for unlicensed.",
+  "section": "wireless",
+  "source_url": "https://www.fcc.gov/node/228899"
+ },
+ {
+  "term": "Guard band",
+  "definition": "Spectrum left as a buffer between services; in the US, unlicensed mics may use the 614-616 MHz guard band.",
+  "section": "wireless",
+  "source_url": "https://www.fcc.gov/node/228899"
+ },
+ {
+  "term": "Part 74",
+  "definition": "The FCC rule part under which wireless mics can be licensed; since 2014 it includes sound companies and venues that routinely use 50 or more.",
+  "section": "wireless",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2014-07-14/pdf/2014-14865.pdf"
+ },
+ {
+  "term": "PMSE",
+  "definition": "Programme making and special events: the UK and European term for wireless mics, in-ears and similar production radio.",
+  "section": "wireless",
+  "source_url": "https://www.ofcom.org.uk/spectrum/radio-equipment/pmse-channel-38"
+ },
+ {
+  "term": "High Density mode",
+  "definition": "A Shure Axient Digital setting that fits up to 47 channels in a 6 MHz TV channel or 63 in an 8 MHz one.",
+  "section": "wireless",
+  "source_url": "https://www.shure.com/en-US/newsroom/shure-introduces-axient-digital-wireless-system"
+ }
+]

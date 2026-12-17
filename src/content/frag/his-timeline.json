@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1876-03-10",
+  "label": "Bell's notebook: Mr. Watson, come here",
+  "detail": "Alexander Graham Bell records speaking through his instrument to Thomas A. Watson in the next room.",
+  "source_url": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/collection-highlights/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1877-04",
+  "label": "Berliner files for his loose-contact transmitter",
+  "detail": "Emile Berliner files a patent for his microphone, mouthpiece added.",
+  "source_url": "https://loc.gov/loc/lcib/1106/berliner.html",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1878",
+  "label": "Hughes unveils the carbon microphone",
+  "detail": "David Edward Hughes shows his loose-contact carbon microphone and declines to patent it.",
+  "source_url": "https://lemelson.mit.edu/resources/david-hughes",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1916",
+  "label": "Wente patents the condenser",
+  "detail": "Bell Labs' E.C. Wente patents a telephone transmitter that leads to the condenser cartridge.",
+  "source_url": "https://www.shure.com/en-US/insights/the-history-of-condenser-microphones-and-artifacts-from-the-shure-archives",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1928",
+  "label": "The Neumann bottle",
+  "detail": "Neumann, founded in Berlin, introduces the CMV 3, which it calls the first mass-produced condenser mic.",
+  "source_url": "https://www.neumann.com/en-de/products/historical/cmv-3",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1931",
+  "label": "RCA 44A ribbon",
+  "detail": "Harry F. Olson and Les Anderson's bidirectional ribbon mic replaces the PB-31.",
+  "source_url": "https://www.mixonline.com/technology/1931-harry-f-olson-and-les-anderson-rca-model-44-ribbon-microphone-383622",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1939-04",
+  "label": "Shure Unidyne Model 55",
+  "detail": "What Shure calls the first single-element unidirectional moving-coil mic debuts at $42.50.",
+  "source_url": "https://www.shure.com/es-MX/articulos/the-history-of-moving-coil-dynamic-microphones-and-artifacts-from-the-shure-archives",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1949",
+  "label": "Neumann U 47",
+  "detail": "The first Neumann mic after World War II, with electrically switched cardioid and omni patterns.",
+  "source_url": "https://www.neumann.com/en-de/products/historical/u-47",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1953",
+  "label": "AKG C12",
+  "detail": "A large-diaphragm condenser with nine remote-switched patterns.",
+  "source_url": "https://pro.harman.com/insights/?p=11075",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1962-05-22",
+  "label": "Electret patent filed",
+  "detail": "James West and Gerhard Sessler of Bell Labs file the electret microphone patent.",
+  "source_url": "https://aps.org/apsnews/2023/04/electret-microphone",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1966",
+  "label": "Shure SM58",
+  "detail": "The SM58 arrives a year after the SM57, both built on the Unidyne III cartridge.",
+  "source_url": "https://www.shure.com/en-US/insights/10-things-might-not-know-sm58",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2003",
+  "label": "Knowles ships its first MEMS mic",
+  "detail": "Knowles ships its first SiSonic MEMS microphone; it ships its billionth in 2009.",
+  "source_url": "https://www.businesswirechina.com/en/news/1720.html",
+  "era": "2000-now"
+ }
+]

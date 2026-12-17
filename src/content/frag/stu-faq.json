@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What microphone did Frank Sinatra use at Capitol?",
+  "a": "His engineer John Palladino and Sound On Sound name the Neumann U 47. Neumann says the famous Sinatra mic was actually a U 48, the cardioid and figure-8 version of the same design.",
+  "section": "voice"
+ },
+ {
+  "q": "What mic was Michael Jackson's Thriller recorded on?",
+  "a": "Bruce Swedien and Quincy Jones used a Shure SM7 for most of Michael Jackson's Thriller vocals in 1982. An AKG C414 EB recorded the violins on Billie Jean.",
+  "section": "studio"
+ },
+ {
+  "q": "Why is the Shure SM57 used on snare drums?",
+  "a": "It is a dynamic that is hard to overload, so it survives a hard-hit drum at close range. Ribbons and many condensers will not take a heavy hitter, Shure says.",
+  "section": "studio"
+ },
+ {
+  "q": "What is the difference between the Neumann U 67 and U 87?",
+  "a": "The U 67 (1960) is a tube mic; the U 87 (1967) is its solid-state successor with an acoustically matching capsule. Today's U 87 Ai descends from 1986 changes that removed the batteries and raised the output.",
+  "section": "studio"
+ },
+ {
+  "q": "Why are vintage microphones so expensive?",
+  "a": "Originals are scarce, key parts like tubes went out of production, and prices track condition, rarity, famous owners and respected modifications. Reverb's top single-mic sale, as of its June 2022 list, was a Telefunken ELA M 250E at $35,000 in December 2020.",
+  "section": "studio"
+ },
+ {
+  "q": "How far should a pop filter be from the microphone?",
+  "a": "Neumann recommends at least 10 cm (4 inches), angled slightly. There needs to be still air between the screen and the capsule for it to work.",
+  "section": "voice"
+ },
+ {
+  "q": "When was Auto-Tune invented?",
+  "a": "Antares released the first version of Auto-Tune in spring 1997. Cher's Believe, released October 19, 1998, was the first hit to use it as an audible effect.",
+  "section": "voice"
+ },
+ {
+  "q": "How did the microphone create crooning?",
+  "a": "Electrical recording in 1925 and radio let soft voices carry, so singers could sing close and quiet instead of projecting. Bing Crosby became the style's biggest star.",
+  "section": "voice"
+ }
+]

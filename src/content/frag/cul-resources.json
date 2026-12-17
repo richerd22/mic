@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Library of Congress: Coffeehouses: Folk Music, Culture, and Counterculture",
+  "url": "https://blogs.loc.gov/folklife/2014/04/coffeehouses-folk-music-culture-and-counterculture/",
+  "why": "The roots of the open mic, from basket houses to weekly nights."
+ },
+ {
+  "title": "Slate: A history of the mic drop",
+  "url": "https://www.slate.com/blogs/browbeat/2013/01/25/a_history_of_the_mic_drop_when_did_people_start_dropping_the_mic.html",
+  "why": "A dated run of mic drops through comedy, rap and politics."
+ },
+ {
+  "title": "Office of the Historian: Editorial note on Reagan's 1984 sound check",
+  "url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d263",
+  "why": "The government record of Reagan's 1984 hot mic, with the Soviet response."
+ },
+ {
+  "title": "Apple Platform Security: Hardware microphone disconnect",
+  "url": "https://support.apple.com/guide/security/secbbd20b00b/web",
+  "why": "A maker's own account of how a mic is physically cut off."
+ },
+ {
+  "title": "InvenSense AN-1140: Microphone Array Beamforming",
+  "url": "https://www.mouser.lt/pdfDocs/Microphone-Array-Beamforming-3.pdf",
+  "why": "A clear engineering primer on how small mic arrays steer their pickup."
+ },
+ {
+  "title": "WHO: Deafness and hearing loss",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+  "why": "Current global figures on hearing loss, the reason hearing aid mics matter."
+ }
+]
