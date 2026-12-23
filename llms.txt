@@ -2,7 +2,7 @@
 
 > An independent, cited field guide to the microphone: how mics turn sound into electricity, their history from the telephone to the condenser, studio mics, how the mic changed singing, the stage and the SM58, wireless and spectrum, broadcast and podcasts, karaoke, mic culture and the mics in every phone.
 
-Independent cited field guide, 23,228 words, 237 sources, updated December 2026. Independent. Not affiliated with any maker, label, broadcaster or brand. General information. General information, not legal advice.
+Independent cited field guide, 23,228 words, 237 sources, updated December 2026. Independent. Not affiliated with any maker, label, broadcaster or brand. General information, not legal advice.
 
 ## Sections
 - [How a microphone works](https://mic.cold.fyi/basics/): A microphone is a transducer, a device that turns one kind of energy into another: a diaphragm, a thin skin that moves with the air, drives a matching electrical signal. Dynamic mics do it with a coil and a magnet, condensers with a charged capacitor that needs power, ribbons with a strip of foil a few microns thick, and the electret and MEMS (silicon-chip) capsules in phones are condensers that carry their own charge or make it on a chip. From there, four specs decide how a mic behaves in a real room: its polar pattern, or which directions it hears; proximity effect, the bass that builds up close; sensitivity, how much signal it gives; and self-noise, the faint signal it makes on its own.
