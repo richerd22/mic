@@ -1,0 +1,111 @@
+{
+ "name": "The Mic",
+ "titles": {
+  "basics": "How microphones work: dynamic, condenser, ribbon, cardioid",
+  "broadcast": "Radio, TV and podcast mics: RE20, SM7B, boom, lavalier",
+  "culture": "The mic drop, the MC, the open mic and the hot mic",
+  "everywhere": "The microphones in phones, speakers and earbuds",
+  "history": "Who invented the microphone, from carbon to the SM58",
+  "stage": "Live vocal mics: SM58, feedback, in-ears, theater mics",
+  "studio": "Classic studio microphones: U 47, U 87, C12, SM57",
+  "voice": "How the microphone changed singing",
+  "wireless": "Wireless mics, frequencies and licenses",
+  "karaoke": "Who invented karaoke, and how it spread"
+ },
+ "noticed": [
+  [
+   "He dropped it and walked off",
+   "/culture/#who-invented-the-mic-drop"
+  ],
+  [
+   "It squealed",
+   "/stage/#what-causes-microphone-feedback-and-how-do-engineers-stop-it"
+  ],
+  [
+   "Check, one two",
+   "/stage/#why-do-sound-engineers-say-check-one-two"
+  ],
+  [
+   "Every podcast has the same mic",
+   "/broadcast/#why-does-everyone-use-the-shure-sm7b"
+  ],
+  [
+   "The DJ sounds like a god",
+   "/broadcast/#why-do-radio-djs-sound-so-deep"
+  ],
+  [
+   "My phone heard me",
+   "/everywhere/#is-my-phone-s-microphone-always-listening-and-how-can-i-tell-when-it-i"
+  ],
+  [
+   "There's a mic hidden in her hair",
+   "/stage/#where-do-broadway-and-theater-actors-wear-their-mics"
+  ],
+  [
+   "He's whispering but it fills the room",
+   "/voice/#why-does-close-miking-sound-so-intimate"
+  ],
+  [
+   "That one looks like Elvis",
+   "/culture/#why-is-the-shure-55-called-the-elvis-mic"
+  ],
+  [
+   "They thought it was off",
+   "/culture/#what-is-a-hot-mic-and-what-are-the-famous-ones"
+  ],
+  [
+   "The crowd repeats every line",
+   "/culture/#what-is-the-human-microphone-or-mic-check-at-protests"
+  ],
+  [
+   "A song you shouldn't sing in Manila",
+   "/karaoke/#why-is-my-way-tied-to-karaoke-deaths-in-the-philippines"
+  ]
+ ],
+ "headings": {
+  "history": {
+   "what-changed-in-the-1950s-and-1960s": "What changed in microphones in the 1950s and 1960s?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "stage": [
+   {
+    "at": "what-causes-microphone-feedback-and-how-do-engineers-stop-it",
+    "name": "The Stack",
+    "url": "https://stack.cold.fyi/desk/#why-does-a-microphone-squeal",
+    "text": "Why does a microphone squeal?"
+   },
+   {
+    "at": "why-do-sound-engineers-say-check-one-two",
+    "name": "The Rider",
+    "url": "https://rider.cold.fyi/tech/#what-goes-in-the-monitor-section-wedges-mixes-or-in-ears",
+    "text": "What goes in the monitor section - wedges, mixes or in-ears?"
+   }
+  ],
+  "voice": [
+   {
+    "at": "when-did-auto-tune-become-part-of-the-vocal-chain",
+    "name": "The Jingle",
+    "url": "https://jingle.cold.fyi/session/#how-does-the-sonovox-make-instruments-talk",
+    "text": "How does the Sonovox make instruments talk?"
+   }
+  ],
+  "broadcast": [
+   {
+    "at": "why-do-radio-djs-sound-so-deep",
+    "name": "The Jingle",
+    "url": "https://jingle.cold.fyi/voices/#why-do-radio-stations-use-deep-voiced-announcers",
+    "text": "Why do radio stations use deep-voiced announcers?"
+   }
+  ],
+  "wireless": [
+   {
+    "at": "how-is-wireless-handled-at-the-super-bowl-and-eurovision",
+    "name": "The Airwaves",
+    "url": "https://airwaves.cold.fyi/show-wireless/#who-coordinates-frequencies-at-the-super-bowl",
+    "text": "Who coordinates frequencies at the Super Bowl?"
+   }
+  ]
+ }
+}
